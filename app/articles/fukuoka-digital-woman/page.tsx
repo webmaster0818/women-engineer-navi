@@ -4,12 +4,12 @@ import Breadcrumb from "../../components/Breadcrumb";
 export const metadata: Metadata = {
   title: "福岡県 でじたる女子プロジェクトとは？内容・費用・現在の募集状況【2026年】",
   description:
-    "福岡県「でじたる女子プロジェクト」を公式情報をもとに解説。無料でSAP・RPAを学べた支援の内容と、2026年10月28日時点の募集状況（公式サイトに「本事業は終了しました」と表示）と、いま申し込める福岡県の女性向け支援（キャリア・リデザイン福岡 第4クール・11月30日締切）まで整理します。",
+    "福岡県「でじたる女子プロジェクト」を公式情報をもとに解説。無料でSAP・RPAを学べた支援の内容と、2026年11月29日時点の募集状況（公式サイトに「本事業は終了しました」と表示）と、いま申し込める福岡県の女性向け支援（キャリア・リデザイン福岡 第4クール・11月30日締切）まで整理します。",
   alternates: { canonical: "/articles/fukuoka-digital-woman/" },
   openGraph: { images: ["/og-default.png"],
     title: "福岡県 でじたる女子プロジェクトとは？内容・費用・現在の募集状況【2026年】",
     description:
-      "福岡県「でじたる女子（でじたる女性）プロジェクト」の事業内容（無料・SAP/RPA・約4か月・PC貸与）と、2026年10月28日時点の募集状況（公式サイトに「本事業は終了しました」と表示・次期は未確認）、いま申し込める福岡県の女性向け支援を一次情報で解説。",
+      "福岡県「でじたる女子（でじたる女性）プロジェクト」の事業内容（無料・SAP/RPA・約4か月・PC貸与）と、2026年11月29日時点の募集状況（公式サイトに「本事業は終了しました」と表示・次期は未確認）、いま申し込める福岡県の女性向け支援を一次情報で解説。",
     url: "https://women-engineer.com/articles/fukuoka-digital-woman/",
     type: "article",
     siteName: "CareeHUB for woman",
@@ -22,7 +22,7 @@ const structuredData = {
   "@type": "Article",
   headline: "福岡県 でじたる女子プロジェクトとは？内容・費用・現在の募集状況【2026年】",
   datePublished: "2026-07-18",
-  dateModified: "2026-10-28",
+  dateModified: "2026-11-29",
   author: {
     "@type": "Organization",
     name: "CareeHUB for woman",
@@ -34,7 +34,7 @@ const structuredData = {
     url: "https://women-engineer.com",
   },
   description:
-    "福岡県「でじたる女子（でじたる女性）プロジェクト」（福岡県女性デジタル人材育成・就業支援事業）の内容・対象者・費用と、2026年10月28日時点の募集状況（公式サイトに「本事業は終了しました」と表示）、代替の支援制度を解説。",
+    "福岡県「でじたる女子（でじたる女性）プロジェクト」（福岡県女性デジタル人材育成・就業支援事業）の内容・対象者・費用と、2026年11月29日時点の募集状況（公式サイトに「本事業は終了しました」と表示）、代替の支援制度を解説。",
   mainEntityOfPage: {
     "@type": "WebPage",
     "@id": "https://women-engineer.com/articles/fukuoka-digital-woman/",
@@ -90,7 +90,7 @@ const faqData = {
       name: "福岡県の事業で、いま申し込めるものはありますか？",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "2026年10月28日時点では、福岡県の「キャリア・リデザイン福岡（働く女性キャリア・リデザイン応援プロジェクト）」が第4クールの参加者を募集しています。対象は県内企業で新たなキャリアを目指す、働いている女性またはキャリア中断中の女性で、参加費は無料、申込締切は2026年11月30日（月）正午です（企業と出会う「ドラフト会議」は2027年1月21日・福岡市科学館で対面開催）。参加には福岡県ママと女性の就業支援センターへの登録が必要です。ITスキルの研修ではなく、自己分析セミナー・個別面談・企業との出会いを中心にしたキャリア支援です。なお、県の女性IT人材育成事業「My work step プログラム」も、県のポータルサイトで令和7年度までの3年間で終了した事業と案内されています（出典: 福岡県庁・キャリア・リデザイン福岡公式サイト・福岡県女性の活躍推進ポータルサイト、2026年10月28日確認）。",
+        text: "2026年11月29日時点では、福岡県の「キャリア・リデザイン福岡（働く女性キャリア・リデザイン応援プロジェクト）」が第4クールの参加者を募集しています。対象は県内企業で新たなキャリアを目指す、働いている女性またはキャリア中断中の女性で、参加費は無料、申込締切は2026年11月30日（月）正午です（企業と出会う「ドラフト会議」は2027年1月21日・福岡市科学館で対面開催）。参加には福岡県ママと女性の就業支援センターへの登録が必要です。ITスキルの研修ではなく、自己分析セミナー・個別面談・企業との出会いを中心にしたキャリア支援です。なお、県の女性IT人材育成事業「My work step プログラム」も、県のポータルサイトで令和7年度までの3年間で終了した事業と案内されています（出典: 福岡県庁・キャリア・リデザイン福岡公式サイト・福岡県女性の活躍推進ポータルサイト、2026年10月28日確認）。",
       },
     },
   ],
@@ -134,7 +134,7 @@ export default function ArticlePage() {
                 事業内容・費用と現在の募集状況・代わりに使える制度【2026年】
               </span>
             </h1>
-            <p className="mt-4 text-text-light">最終更新: 2026年10月28日</p>
+            <p className="mt-4 text-text-light">最終更新: 2026年11月29日</p>
           </div>
         </div>
       </section>
@@ -151,7 +151,7 @@ export default function ArticlePage() {
               </li>
               <li className="flex items-start gap-2">
                 <span style={{ color: "#7c3a55" }} className="mt-1 font-bold">&#10003;</span>
-                <span><strong>今申し込める？</strong> <strong>申し込めません。</strong>公式サイトには「本事業は終了しました」と表示されており（2026年10月28日確認）、令和8年度（2026年度）の募集情報は確認できませんでした。次期実施は未定です。</span>
+                <span><strong>今申し込める？</strong> <strong>申し込めません。</strong>公式サイトには「本事業は終了しました」と表示されており（2026年11月29日確認）、令和8年度（2026年度）の募集情報は確認できませんでした。次期実施は未定です。</span>
               </li>
               <li className="flex items-start gap-2">
                 <span style={{ color: "#7c3a55" }} className="mt-1 font-bold">&#10003;</span>
@@ -478,10 +478,10 @@ export default function ArticlePage() {
         <div className="mx-auto max-w-4xl px-4">
           <h2 className="text-xl font-bold mb-4">出典・参考資料</h2>
           <ul className="space-y-2 text-sm text-text-light">
-            <li>出典: 福岡県でじたる女性プロジェクト 公式サイト（ふくおかでじたる女子コンソーシアム） <a href="https://digital-women.maia.co.jp/fukuoka/" target="_blank" rel="noopener noreferrer" className="underline" style={{ color: "#7c3a55" }}>https://digital-women.maia.co.jp/fukuoka/</a>（2026年10月28日確認）</li>
+            <li>出典: 福岡県でじたる女性プロジェクト 公式サイト（ふくおかでじたる女子コンソーシアム） <a href="https://digital-women.maia.co.jp/fukuoka/" target="_blank" rel="noopener noreferrer" className="underline" style={{ color: "#7c3a55" }}>https://digital-women.maia.co.jp/fukuoka/</a>（2026年11月29日確認）</li>
             <li>出典: 福岡県報道発表「『福岡県でじたる女性プロジェクト』第３期生を募集します！」（2025年5月19日） <a href="https://www.pref.fukuoka.lg.jp/press-release/degital-josei.html" target="_blank" rel="noopener noreferrer" className="underline" style={{ color: "#7c3a55" }}>https://www.pref.fukuoka.lg.jp/press-release/degital-josei.html</a>（2026年10月28日確認）</li>
             <li>出典: 福岡県女性活躍推進課 <a href="https://www.pref.fukuoka.lg.jp/soshiki/5200416/" target="_blank" rel="noopener noreferrer" className="underline" style={{ color: "#7c3a55" }}>https://www.pref.fukuoka.lg.jp/soshiki/5200416/</a>（2026年7月18日確認・本事業の令和8年度掲載なし）</li>
-            <li>出典: 福岡県庁「働く女性キャリア・リデザイン応援プロジェクト『キャリア・リデザイン福岡』」 <a href="https://www.pref.fukuoka.lg.jp/contents/career-redesign.html" target="_blank" rel="noopener noreferrer" className="underline" style={{ color: "#7c3a55" }}>https://www.pref.fukuoka.lg.jp/contents/career-redesign.html</a>（2026年10月28日確認）</li>
+            <li>出典: 福岡県庁「働く女性キャリア・リデザイン応援プロジェクト『キャリア・リデザイン福岡』」 <a href="https://www.pref.fukuoka.lg.jp/contents/career-redesign.html" target="_blank" rel="noopener noreferrer" className="underline" style={{ color: "#7c3a55" }}>https://www.pref.fukuoka.lg.jp/contents/career-redesign.html</a>（2026年11月29日確認）</li>
             <li>出典: キャリア・リデザイン福岡 公式サイト「第４クール（対面開催）エントリー受付中」 <a href="https://career-redesign-fuk.net/second-third-entry/" target="_blank" rel="noopener noreferrer" className="underline" style={{ color: "#7c3a55" }}>https://career-redesign-fuk.net/second-third-entry/</a>（2026年10月28日確認）</li>
             <li>出典: 福岡県女性の活躍推進ポータルサイト「【７年度終了事業】福岡県女性IT人材育成事業【My work step プログラム】」 <a href="https://joseikatsuyakuoentai.pref.fukuoka.jp/approaches/detail/89" target="_blank" rel="noopener noreferrer" className="underline" style={{ color: "#7c3a55" }}>https://joseikatsuyakuoentai.pref.fukuoka.jp/approaches/detail/89</a>（2026年10月28日確認）</li>
           </ul>
