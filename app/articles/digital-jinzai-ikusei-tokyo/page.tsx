@@ -23,7 +23,7 @@ const structuredData = {
   "@type": "Article",
   headline: "デジカレTOKYO（デジタル人材育成支援事業）の費用・評判は？女性向け2事業との違い【2026年】",
   datePublished: "2026-11-16",
-  dateModified: "2026-11-16",
+  dateModified: "2026-12-02",
   author: {
     "@type": "Organization",
     name: "CareeHUB for woman",
@@ -75,7 +75,7 @@ const faqData = {
       name: "女性ITエンジニア育成事業や女性デジタルカレッジ事業とは何が違いますか？",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "デジカレTOKYOは女性限定ではなく、原則35歳以下で求職中または非正規雇用で就業中の方が対象です。訓練期間は1.5か月または2か月で、現在は12月生を募集しています。一方、女性ITエンジニア育成事業は女性限定の約6か月の訓練で令和8年度の募集は終了しており、女性デジタルカレッジ事業は結婚・出産・育児等で退職して再就職を目指す女性向けで無料託児が付きます。年齢・期間・託児の有無・募集時期が異なるため、このページの比較表で確認してください。",
+        text: "デジカレTOKYOは女性限定ではなく、原則35歳以下で求職中または非正規雇用で就業中の方が対象です。訓練期間は1.5か月または2か月で、2026年12月2日時点では1月生（今年度最終募集・申込締切12月25日）を募集しています。一方、女性ITエンジニア育成事業は女性限定の約6か月の訓練で令和8年度の募集は終了しており、女性デジタルカレッジ事業は結婚・出産・育児等で退職して再就職を目指す女性向けで無料託児が付きます。年齢・期間・託児の有無・募集時期が異なるため、このページの比較表で確認してください。",
       },
     },
     {
@@ -127,7 +127,7 @@ export default function ArticlePage() {
                 対象・3コース・選考の流れと、女性限定2事業との違い【2026年】
               </span>
             </h1>
-            <p className="mt-4 text-text-light">最終更新: 2026年11月16日</p>
+            <p className="mt-4 text-text-light">最終更新: 2026年12月2日</p>
           </div>
         </div>
       </section>
@@ -151,11 +151,10 @@ export default function ArticlePage() {
           </div>
 
           <div className="mt-6 rounded-xl p-5" style={{ backgroundColor: "#fff6ef", border: "2px solid #c15f47" }}>
-            <h2 className="text-base font-bold mb-3" style={{ color: "#c15f47" }}>最新の募集状況（2026年11月16日 公式サイト確認）</h2>
+            <h2 className="text-base font-bold mb-3" style={{ color: "#c15f47" }}>最新の募集状況（2026年12月2日 公式サイト確認）</h2>
             <ul className="space-y-2 text-sm leading-relaxed">
-              <li><strong>12月生を募集中</strong>です。</li>
-              <li>デジタル人材育成コース（1.5か月・新宿キャンパス）: 申込締切 11月30日／入校日 12月2日</li>
-              <li>インフラ・AWSコース／プログラミング・Javaコース（2か月・オンライン校）: 申込締切 11月30日／入校日 12月2日</li>
+              <li><strong>1月生を募集中</strong>です。公式サイトでは「今年度最終募集」と案内されています（12月生の申込は11月30日で締切）。</li>
+                            <li>1月生は2か月コース（インフラ・AWSコース／プログラミング・Javaコース・オンライン校／新宿キャンパス）: 申込締切 12月25日（金）／入校日 1月5日。1.5か月のデジタル人材育成コースは、公式トップの1月生の案内には記載がありません。</li>
               <li>公式サイトには「定員に達した場合は早期終了の可能性もございます。締め切り日は状況により変更になる場合もございます」と注記されています。</li>
             </ul>
             <p className="mt-3 text-xs text-text-light">日程は期ごとに変わります。申込前に必ず公式サイトで最新の締切と入校日を確認してください。</p>
@@ -377,8 +376,8 @@ export default function ArticlePage() {
                   <td className="px-3 py-3">無料</td>
                 </tr>
                 <tr>
-                  <td className="px-3 py-3 font-bold">募集状況<br />（2026年11月16日確認）</td>
-                  <td className="px-3 py-3"><strong>12月生 募集中</strong></td>
+                  <td className="px-3 py-3 font-bold">募集状況<br />（2026年12月2日確認）</td>
+                  <td className="px-3 py-3"><strong>1月生 募集中（今年度最終・12/25締切）</strong></td>
                   <td className="px-3 py-3">令和8年度の募集は終了</td>
                   <td className="px-3 py-3">各コースの公式サイトで確認</td>
                 </tr>
