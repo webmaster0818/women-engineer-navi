@@ -22,7 +22,7 @@ const structuredData = {
   "@type": "Article",
   headline: "転職のコーディングテスト対策ガイド｜出題形式・難易度・対策ロードマップ【2026年】",
   datePublished: "2026-04-29",
-  dateModified: "2026-11-11",
+  dateModified: "2026-12-03",
   author: { "@type": "Organization", name: "CareeHUB for woman", url: "https://women-engineer.com" },
   publisher: { "@type": "Organization", name: "CareeHUB for woman", url: "https://women-engineer.com" },
   description:
@@ -56,6 +56,14 @@ const faqData = {
       acceptedAnswer: {
         "@type": "Answer",
         text: "企業・プラットフォームの指示に従うのが鉄則です。2026年は方針が二極化しており、HireRooのようにAIツールの利用を前提に「AIと協働して解く力」ごと評価するサービスがある一方、Track Testは受験中の操作を記録するアクションログ機能やWebカメラモニタリング機能でAI利用や不正を検出する仕組みを提供しています。許可されていない環境での無断利用は不正行為とみなされ不合格や選考辞退扱いになるリスクがあるため、受験案内のルールを必ずご確認ください。",
+      },
+    },
+    {
+      "@type": "Question",
+      name: "コーディングテストは調べながら受験できますか？",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "受験する企業のルールによって異なります。HireRooの場合、解答画面のGoogle検索とChatGPTは採用企業が利用を許可しているテストにのみ表示され、表示されていなければそのテストでは使用できません。Track Testには、別のタブを見ていた時間や貼り付けたコードを記録するアクションログがあり、面接で選考官から確認される場合があります。受験案内に書かれていないときは、受験前に採用企業へ確認してください（出典: HireRooヘルプセンター、ギブリーのプレスリリース2023年7月3日、いずれも2026年12月3日確認）。",
       },
     },
     {
@@ -136,7 +144,7 @@ export default function CodingTestPage() {
               転職のコーディングテスト対策ガイド
               <span className="block text-lg font-medium text-text-light mt-2 md:text-xl">出題形式・難易度・対策ロードマップを実データで解説【2026年】</span>
             </h1>
-            <p className="mt-4 text-text-light">最終更新: 2026年11月11日</p>
+            <p className="mt-4 text-text-light">最終更新: 2026年12月3日</p>
           </div>
         </div>
       </section>
@@ -505,8 +513,22 @@ export default function CodingTestPage() {
               <li>本番の前にデモテストを何回でも受けられます。デモには本番で出題される形式の問題が自動で選ばれます。</li>
               <li>解答画面のGoogle検索とChatGPTは、企業が許可している場合にのみ表示されます。使用履歴は記録される場合があります。</li>
             </ul>
+            <h3 className="text-lg font-bold text-text">調べながら受験できるか</h3>
+            <ul className="list-disc pl-6 space-y-2">
+              <li>HireRooでは、Google検索やChatGPTのタブが表示されていなければ、そのテストでは使用が許可されていません。使用可否が分からないときの問い合わせ先は採用企業です。</li>
+              <li>Track Testのアクションログには、コードの貼り付け、別タブへ移動していた時間、セッション情報などが記録されます。選考官がログを確認し、面接などで受験者に直接確認する使い方が公式に案内されています。</li>
+            </ul>
+            <h3 className="text-lg font-bold text-text">面接官の前でコードを書く形式（ライブコーディング）</h3>
+            <p>HireRooのライブコーディングは、次の流れで進みます。</p>
+            <ul className="list-disc pl-6 space-y-2">
+              <li>企業から共有された試験リンクを開き、注意事項を確認して氏名を入力します。企業側が開始するまでは待機画面が表示されます。</li>
+              <li>出題はコーディング形式とシステムデザイン形式のいずれか、または両方です。コーディング形式では言語を自分で選べます。</li>
+              <li>書いた内容は面接官の画面にもすぐ反映され、カーソルの位置も共有されます。</li>
+              <li>ビデオ通話を使う場合は、ブラウザからカメラとマイクへのアクセスを許可します。バーチャル背景の機能はありません。</li>
+              <li>終了の操作は面接官が行います。</li>
+            </ul>
           </div>
-          <p className="text-xs text-text-light mt-3">出典（いずれも2026年11月11日確認）: <a href="https://help.tracks.run/ja/articles/10831614" target="_blank" rel="noopener noreferrer" className="underline">Track「Web カメラ監視機能について」</a>、<a href="https://help.tracks.run/ja/articles/2594450" target="_blank" rel="noopener noreferrer" className="underline">Track「試験を受ける手順」</a>、<a href="https://support.hireroo.io/recruiters/how-to-choose-questions" target="_blank" rel="noopener noreferrer" className="underline">HireRoo「テストの問題選定方法」</a>、<a href="https://support.hireroo.io/candidates/demonstrate-test" target="_blank" rel="noopener noreferrer" className="underline">HireRoo「デモ環境で試す」</a>、<a href="https://support.hireroo.io/candidates/how-to-use-google-search-and-chatgpt-during-the-test" target="_blank" rel="noopener noreferrer" className="underline">HireRoo「解答中にGoogle検索・ChatGPTを使う方法」</a></p>
+          <p className="text-xs text-text-light mt-3">出典（2026年11月11日確認）: <a href="https://help.tracks.run/ja/articles/10831614" target="_blank" rel="noopener noreferrer" className="underline">Track「Web カメラ監視機能について」</a>、<a href="https://help.tracks.run/ja/articles/2594450" target="_blank" rel="noopener noreferrer" className="underline">Track「試験を受ける手順」</a>、<a href="https://support.hireroo.io/recruiters/how-to-choose-questions" target="_blank" rel="noopener noreferrer" className="underline">HireRoo「テストの問題選定方法」</a>、<a href="https://support.hireroo.io/candidates/demonstrate-test" target="_blank" rel="noopener noreferrer" className="underline">HireRoo「デモ環境で試す」</a>、<a href="https://support.hireroo.io/candidates/how-to-use-google-search-and-chatgpt-during-the-test" target="_blank" rel="noopener noreferrer" className="underline">HireRoo「解答中にGoogle検索・ChatGPTを使う方法」</a>（12月3日に再確認）。2026年12月3日確認: <a href="https://tracks.run/news/20230703/" target="_blank" rel="noopener noreferrer" className="underline">ギブリー「アクションログ」プレスリリース（2023年7月3日）</a>、<a href="https://support.hireroo.io/candidates/how-to-proceed-with-live-coding" target="_blank" rel="noopener noreferrer" className="underline">HireRoo「ライブコーディングの進め方」</a></p>
         </div>
       </section>
 
