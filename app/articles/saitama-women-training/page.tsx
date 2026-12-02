@@ -22,7 +22,7 @@ const structuredData = {
   "@type": "Article",
   headline: "埼玉県 女性のデジタル人材育成講座（推進事業）を解説｜無料・在職中も可・申込【2026年11月】",
   datePublished: "2026-07-05",
-  dateModified: "2026-12-01",
+  dateModified: "2026-12-02",
   author: {
     "@type": "Organization",
     name: "CareeHUB for woman",
@@ -126,7 +126,7 @@ export default function ArticlePage() {
                 対象者・費用・申込方法と東京都事業・国の制度との違い【2026年】
               </span>
             </h1>
-            <p className="mt-4 text-text-light">最終更新: 2026年12月1日</p>
+            <p className="mt-4 text-text-light">最終更新: 2026年12月2日</p>
           </div>
         </div>
       </section>
@@ -162,6 +162,7 @@ export default function ArticlePage() {
               <li className="flex items-start gap-2"><span style={{ color: "#c15f47" }} className="mt-0.5 font-bold">◆</span><span><strong>自営型テレワーク講座（新設）:</strong> 8月受講生から視聴可能。基礎・応用講座と同一フォームで申込できます。</span></li>
               <li className="flex items-start gap-2"><span style={{ color: "#c15f47" }} className="mt-0.5 font-bold">◆</span><span><strong>実践講座:</strong> 1期（Officeテクニカル/WEBクリエイター）は2026年8月17日〜9月14日の日程で終了しています。2期（生成AI活用/デジタルデザイン）は2026年11月9日〜12月7日の日程で実施中で、申込は2026年10月5日〜10月20日（延長後の締切・23時59分）に受け付けられ、締め切られました。2期はZoomの面接（15分）があり、結果は11月2日にメールで通知されます。応募できるのは令和6〜8年度に対象の基礎・応用コースを修了した方で、1期を受講した方も応募できます（2026年10月5日の公式お知らせ）。</span></li>
               <li className="flex items-start gap-2"><span style={{ color: "#c15f47" }} className="mt-0.5 font-bold">◆</span><span><strong>修了式:</strong> 公式サイトのお知らせ（2026年11月26日付）で「第2回修了式の申込を開始しました（修了していない方も参加可能！）」と案内されています。日程・申込方法は公式サイトでご確認ください。</span></li>
+              <li className="flex items-start gap-2"><span style={{ color: "#c15f47" }} className="mt-0.5 font-bold">◆</span><span><strong>追加募集:</strong> 公式サイトのお知らせ（2026年12月1日付）に「【追加募集決定】1月26日（月）9:30より、追加募集のお申し込み受付を開始します。」とあります。どの講座の追加募集かは、このお知らせの見出しからは確認できません（2026年12月2日確認）。</span></li>
             </ul>
             <p className="text-xs text-text-light mt-3">
               ※募集状況・日程は変動します。最新情報は必ず<a href="https://woman-jobtraining-pref-saitama.com/" target="_blank" rel="noopener noreferrer" className="underline" style={{ color: "#7c3a55" }}>公式サイト</a>でご確認ください。
