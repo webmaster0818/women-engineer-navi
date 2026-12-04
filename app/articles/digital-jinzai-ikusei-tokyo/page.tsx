@@ -23,7 +23,7 @@ const structuredData = {
   "@type": "Article",
   headline: "デジカレTOKYO（デジタル人材育成支援事業）の費用・評判は？女性向け2事業との違い【2026年】",
   datePublished: "2026-11-16",
-  dateModified: "2026-12-02",
+  dateModified: "2026-12-04",
   author: {
     "@type": "Organization",
     name: "CareeHUB for woman",
@@ -127,7 +127,7 @@ export default function ArticlePage() {
                 対象・3コース・選考の流れと、女性限定2事業との違い【2026年】
               </span>
             </h1>
-            <p className="mt-4 text-text-light">最終更新: 2026年12月2日</p>
+            <p className="mt-4 text-text-light">最終更新: 2026年12月4日</p>
           </div>
         </div>
       </section>
@@ -151,10 +151,11 @@ export default function ArticlePage() {
           </div>
 
           <div className="mt-6 rounded-xl p-5" style={{ backgroundColor: "#fff6ef", border: "2px solid #c15f47" }}>
-            <h2 className="text-base font-bold mb-3" style={{ color: "#c15f47" }}>最新の募集状況（2026年12月2日 公式サイト確認）</h2>
+            <h2 className="text-base font-bold mb-3" style={{ color: "#c15f47" }}>最新の募集状況（2026年12月4日 公式サイト確認）</h2>
             <ul className="space-y-2 text-sm leading-relaxed">
               <li><strong>1月生を募集中</strong>です。公式サイトでは「今年度最終募集」と案内されています（12月生の申込は11月30日で締切）。</li>
                             <li>1月生は2か月コース（インフラ・AWSコース／プログラミング・Javaコース・オンライン校／新宿キャンパス）: 申込締切 12月25日（金）／入校日 1月5日。1.5か月のデジタル人材育成コースは、公式トップの1月生の案内には記載がありません。</li>
+              <li>説明会・見学の今年度最終回（公式サイトのお知らせ・2026年12月4日確認）: オンライン説明会 12月9日（水）11:00〜11:30「年度内最後の開催です！」、新宿のオープンキャンパス 12月12日（土）10:00〜16:00「予約なしで来場OK！」。</li>
               <li>公式サイトには「定員に達した場合は早期終了の可能性もございます。締め切り日は状況により変更になる場合もございます」と注記されています。</li>
             </ul>
             <p className="mt-3 text-xs text-text-light">日程は期ごとに変わります。申込前に必ず公式サイトで最新の締切と入校日を確認してください。</p>
@@ -376,7 +377,7 @@ export default function ArticlePage() {
                   <td className="px-3 py-3">無料</td>
                 </tr>
                 <tr>
-                  <td className="px-3 py-3 font-bold">募集状況<br />（2026年12月2日確認）</td>
+                  <td className="px-3 py-3 font-bold">募集状況<br />（2026年12月4日確認）</td>
                   <td className="px-3 py-3"><strong>1月生 募集中（今年度最終・12/25締切）</strong></td>
                   <td className="px-3 py-3">令和8年度の募集は終了</td>
                   <td className="px-3 py-3">各コースの公式サイトで確認</td>
