@@ -22,7 +22,7 @@ const structuredData = {
   "@type": "Article",
   headline: "ひとり親のIT資格取得に使える給付金｜高等職業訓練促進給付金のデジタル分野とWebデザイン講座の扱い【2026年】",
   datePublished: "2026-07-05",
-  dateModified: "2026-11-25",
+  dateModified: "2026-12-09",
   author: {
     "@type": "Organization",
     name: "CareeHUB for woman",
@@ -142,7 +142,7 @@ export default function ArticlePage() {
                 高等職業訓練促進給付金のデジタル分野とWebデザイン講座の扱い【2026年】
               </span>
             </h1>
-            <p className="mt-4 text-text-light">最終更新: 2026年11月25日</p>
+            <p className="mt-4 text-text-light">最終更新: 2026年12月9日</p>
           </div>
         </div>
       </section>
@@ -427,8 +427,19 @@ export default function ArticlePage() {
             <p className="text-sm leading-relaxed">
               会社に勤めたまま学ぶ時間を確保したい場合は、雇用保険の「教育訓練休暇給付金」もあります。厚生労働省の案内では、一定の条件を満たす雇用保険の一般被保険者が、就業規則等に基づき<strong>連続した30日以上の無給の教育訓練休暇</strong>を取得する場合に、基本手当に相当する給付として賃金の一定割合が支給される制度です。利用には<strong>事業主と合意したうえで休暇を取得する必要</strong>があり、勤務先に休暇制度があることが前提です。支給要件の詳細は厚生労働省のパンフレットを確認し、ハローワークに問い合わせてください。
             </p>
+            <p className="text-sm font-bold mt-4">パンフレット「教育訓練休暇給付金のご案内」に書かれている主な条件</p>
+            <ul className="text-sm leading-relaxed list-disc pl-5 mt-2 space-y-1">
+              <li>休暇開始前2年間に、被保険者期間が12か月以上あること</li>
+              <li>休暇開始前に、雇用保険に加入していた期間が5年以上あること（基本手当などを受けたことがある場合、通算できない期間が生じることがあります）</li>
+              <li>給付日数は加入期間で決まり、5年以上10年未満は90日、10年以上20年未満は120日、20年以上は150日</li>
+              <li>給付を受けられる期間は休暇開始日から1年間で、その範囲内なら休暇を分けて取っても支給対象</li>
+              <li>高年齢被保険者・短期雇用特例被保険者・日雇労働被保険者は対象外</li>
+            </ul>
+            <p className="text-sm leading-relaxed mt-3">
+              パンフレットの支給額のイメージは、額面月収25万円で給付月額約17万円、35万円で約19.5万円、45万円で約22.5万円です。実際の額は休暇前の賃金や年齢などで変わると書かれています。
+            </p>
             <p className="text-xs text-text-light mt-3">
-              出典: 厚生労働省「教育訓練休暇給付金」 <a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/koyou/koyouhoken/kyukakyufukin.html" target="_blank" rel="noopener noreferrer" className="underline" style={{ color: "#7c3a55" }}>https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/koyou/koyouhoken/kyukakyufukin.html</a>（2026年11月25日確認）
+              出典: 厚生労働省「教育訓練休暇給付金」 <a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/koyou/koyouhoken/kyukakyufukin.html" target="_blank" rel="noopener noreferrer" className="underline" style={{ color: "#7c3a55" }}>https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/koyou/koyouhoken/kyukakyufukin.html</a>、パンフレット「教育訓練休暇給付金のご案内」 <a href="https://www.mhlw.go.jp/content/001543278.pdf" target="_blank" rel="noopener noreferrer" className="underline" style={{ color: "#7c3a55" }}>PDF</a>（いずれも2026年12月9日確認）
             </p>
           </div>
           <div className="rounded-xl border bg-white p-6 mt-6" style={{ borderColor: "#d9c7b8" }}>
