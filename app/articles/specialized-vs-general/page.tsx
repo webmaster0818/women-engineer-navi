@@ -289,6 +289,33 @@ export default function ArticlePage() {
               を読むと全体像がつかみやすくなります。
             </p>
           </div>
+
+          <div className="rounded-xl border p-6 mt-8" style={{ borderColor: "#d9c7b8" }}>
+            <h3 className="text-lg font-bold mb-3" style={{ color: "#7c3a55" }}>
+              IT特化型の例：ユニゾンキャリア
+            </h3>
+            <p className="text-text-light leading-relaxed text-sm mb-3">
+              IT・Web専門をうたうエージェントの一例です。公式サイトで確認できた内容だけを記載しています（2026年12月14日確認）。
+            </p>
+            <ul className="space-y-2 text-sm text-text-light">
+              <li>・運営は<strong>株式会社ユニゾン・テクノロジー</strong>。IT・Web専門の転職エージェントです</li>
+              <li>・<strong>エンジニア経験者と未経験者の両方</strong>を支援（公式のよくある質問では、ITコンサルタントの求人は主にエンジニアの実務経験者向けと案内されています）</li>
+              <li>・<strong>登録から入社まで求職者は無料</strong>。紹介料は採用企業が負担すると公式のよくある質問に記載があります</li>
+              <li>・支援の流れは、Web面談 → 求人紹介 → 職務経歴書・スキルシートの添削 → 企業ごとの面接対策 → 年収などの条件交渉 → 入社前後のフォロー、と公式に示されています</li>
+            </ul>
+            <p className="text-text-light leading-relaxed text-sm mt-3">
+              <strong>有料職業紹介事業の許可番号と、女性向けの支援体制については、当サイトでまだ確認していません。</strong>この章で説明したとおり、許可の有無は厚生労働省の人材サービス総合サイトで検索できます。女性ならではの条件（産育休の実績・時短・リモートなど）を重視する場合は、
+              <a href="#sec7" className="underline" style={{ color: "#7c3a55" }}>女性エンジニアが確認したい「第3の軸」</a>
+              の観点を面談で確かめてください。
+            </p>
+            <p className="text-xs text-gray-500 mt-3">
+              出典：
+              <a href="https://unison-career.jp/job-change/" target="_blank" rel="noopener noreferrer nofollow" className="underline" style={{ color: "#7c3a55" }}>ユニゾンキャリア 公式サイト（転職支援）</a>
+              ／
+              <a href="https://unison-career.jp/job-change/faq/" target="_blank" rel="noopener noreferrer nofollow" className="underline" style={{ color: "#7c3a55" }}>よくある質問</a>
+              （いずれも2026年12月14日確認）
+            </p>
+          </div>
         </div>
       </section>
 
