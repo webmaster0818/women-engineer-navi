@@ -382,6 +382,29 @@ export default function ArticlePage() {
           <p className="text-text-light leading-relaxed mt-6 text-sm">
             離職中で雇用保険を受給できない方は求職者支援制度＋ハローワーク、在職中で転職前提の方は経産省リスキリング支援、本格的な長期講座なら専門実践教育訓練給付、と<strong>自分の就業状態から逆引きする</strong>のが早道です。ブランクからの学び直しに使う場合の制度比較は<a href="/articles/return-to-work/" className="underline" style={{ color: "#7c3a55" }}>復職ガイドの支援制度の章</a>でも解説しています。
           </p>
+
+          <div className="rounded-xl border p-6 mt-8" style={{ borderColor: "#d9c7b8" }}>
+            <h3 className="text-lg font-bold mb-3" style={{ color: "#7c3a55" }}>給付金の対象コースがある民間スクールの例：侍エンジニア（SAMURAI ENGINEER）</h3>
+            <p className="text-text-light leading-relaxed text-sm mb-3">
+              給付金の対象コースを持つ民間スクールの一例です。公式サイトで確認できた内容だけを記載しています（2026年12月14日確認）。
+            </p>
+            <ul className="space-y-2 text-sm text-text-light">
+              <li>・公式サイトは「プログラミングスクールで日本初の専属マンツーマン指導」と表示。運営会社として<strong>株式会社SAMURAI</strong>の記載があります</li>
+              <li>・<strong>給付金</strong>：Webエンジニア転職コースなど転職向けのコースを「最大80%OFF」、資格対策コース・生成AI関連のコースを「最大70%OFF」と表示。制度は「リスキリングを通じたキャリアアップ支援給付金」「専門実践教育訓練給付金」が案内されています</li>
+              <li>・<strong>女性向け優待プログラム</strong>があります。内容は<strong>シングルマザー向けに全コース一律25%OFF</strong>で、公式ページに申し込み条件・対象・注意事項の記載があります（女性全員が25%OFFになるという案内ではありません）</li>
+              <li>・申し込み前に<strong>無料カウンセリング</strong>。転職コースには「転職活動をした結果内定が出なかった場合は全額返金いたします」の記載があります</li>
+            </ul>
+            <p className="text-text-light leading-relaxed text-sm mt-3">
+              本記事の「スクール選び7つのチェックポイント」のとおり、<strong>給付金の対象講座かどうか・総額・中途解約の条件は申し込み前に必ず公式で確認してください</strong>。当サイトは受講していないため、授業の質や転職実績は評価していません。
+            </p>
+            <p className="text-xs text-gray-500 mt-3">
+              出典：
+              <a href="https://sejuku.net/" target="_blank" rel="noopener noreferrer nofollow" className="underline" style={{ color: "#7c3a55" }}>侍エンジニア 公式サイト</a>
+              ／
+              <a href="https://www.sejuku.net/courses/sdgs/woman/" target="_blank" rel="noopener noreferrer nofollow" className="underline" style={{ color: "#7c3a55" }}>女性向け優待プログラム</a>
+              （いずれも2026年12月14日確認）
+            </p>
+          </div>
         </div>
       </section>
 

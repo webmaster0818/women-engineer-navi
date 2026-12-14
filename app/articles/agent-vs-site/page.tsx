@@ -402,6 +402,29 @@ export default function ArticlePage() {
             </a>
             の3章も参照してください。
           </p>
+
+          <div className="rounded-xl border p-6 mt-8" style={{ borderColor: "#d9c7b8" }}>
+            <h3 className="text-lg font-bold mb-3" style={{ color: "#7c3a55" }}>
+              許可番号を公開しているIT特化エージェントの例：キッカケエージェント
+            </h3>
+            <p className="text-text-light leading-relaxed text-sm mb-3">
+              許可番号をサイト上で公開しているIT特化エージェントの一例です。公式サイトで確認できた内容だけを記載しています（2026年12月14日確認）。
+            </p>
+            <ul className="space-y-2 text-sm text-text-light">
+              <li>・公式サイトは「エンジニア特化のIT転職エージェント」と表示。運営は<strong>Kikkake Creation Inc.（株式会社キッカケクリエイション）</strong></li>
+              <li>・<strong>有料職業紹介事業許可番号 13-ユ-312698</strong> をサイトのフッターに記載。上記の人材サービス総合サイトで照合できます</li>
+              <li>・<strong>登録は完全無料</strong>（この章で説明したとおり、エージェントは採用企業から手数料を受け取る仕組みです）</li>
+              <li>・公式サイトに求人検索があり、紹介企業の例が社名つきで掲載されています</li>
+            </ul>
+            <p className="text-text-light leading-relaxed text-sm mt-3">
+              なお当サイトは、<a href="/articles/negotiation/" className="underline" style={{ color: "#7c3a55" }}>年収交渉の記事</a>で同社（キッカケクリエイション）が公表した「ITエンジニアの年収交渉に関する実態調査」を出典として引用しています。<strong>女性向けのサポート体制について公式サイトで確認できた記載はないため、当サイトでは評価していません。</strong>
+            </p>
+            <p className="text-xs text-gray-500 mt-3">
+              出典：
+              <a href="https://kikkakeagent.co.jp/" target="_blank" rel="noopener noreferrer nofollow" className="underline" style={{ color: "#7c3a55" }}>キッカケエージェント 公式サイト</a>
+              （2026年12月14日確認）
+            </p>
+          </div>
         </div>
       </section>
 
