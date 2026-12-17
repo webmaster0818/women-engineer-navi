@@ -23,7 +23,7 @@ const structuredData = {
   "@type": "Article",
   headline: "デジカレTOKYO（デジタル人材育成支援事業）の費用・評判は？女性向け2事業との違い【2026年】",
   datePublished: "2026-11-16",
-  dateModified: "2026-12-15",
+  dateModified: "2026-12-17",
   author: {
     "@type": "Organization",
     name: "CareeHUB for woman",
@@ -127,7 +127,7 @@ export default function ArticlePage() {
                 対象・3コース・選考の流れと、女性限定2事業との違い【2026年】
               </span>
             </h1>
-            <p className="mt-4 text-text-light">最終更新: 2026年12月15日</p>
+            <p className="mt-4 text-text-light">最終更新: 2026年12月17日</p>
           </div>
         </div>
       </section>
@@ -377,7 +377,7 @@ export default function ArticlePage() {
                   <td className="px-3 py-3">無料</td>
                 </tr>
                 <tr>
-                  <td className="px-3 py-3 font-bold">募集状況<br />（2026年12月15日確認）</td>
+                  <td className="px-3 py-3 font-bold">募集状況<br />（2026年12月17日確認）</td>
                   <td className="px-3 py-3"><strong>1月生 募集中（今年度最終・12/25締切）</strong></td>
                   <td className="px-3 py-3">令和8年度の募集は終了</td>
                   <td className="px-3 py-3">各コースの公式サイトで確認</td>
