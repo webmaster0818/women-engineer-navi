@@ -22,7 +22,7 @@ const structuredData = {
   "@type": "Article",
   headline: "東京都 女性ITエンジニア育成事業の口コミ・評判は？内容・費用・申込方法【2026年】",
   datePublished: "2026-06-12",
-  dateModified: "2026-11-16",
+  dateModified: "2026-12-18",
   author: {
     "@type": "Organization",
     name: "CareeHUB for woman",
@@ -150,7 +150,7 @@ export default function ArticlePage() {
                 内容・費用・申込方法と応募前に知るべきポイント【2026年】
               </span>
             </h1>
-            <p className="mt-4 text-text-light">最終更新: 2026年11月12日</p>
+            <p className="mt-4 text-text-light">最終更新: 2026年12月18日</p>
           </div>
         </div>
       </section>
@@ -423,6 +423,16 @@ export default function ArticlePage() {
             <p>
               なお、同じ東京都の事業でも、再就職を目指す女性向けの託児付き職業訓練は別事業です。そちらの口コミ・評判の調べ方と募集状況は<a href="/articles/women-digital-college/#kuchikomi" className="underline" style={{ color: "#7c3a55" }}>女性デジタルカレッジ事業の口コミ・評判</a>のページにまとめています。35歳以下が対象の職業訓練（デジタル人材育成支援事業・デジカレTOKYO）も別事業で、口コミ・体験記の探し方は<a href="/articles/digital-jinzai-ikusei-tokyo/#digikare" className="underline" style={{ color: "#7c3a55" }}>デジカレTOKYOの口コミ・評判</a>で紹介しています。デジカレTOKYOも受講料・テキスト代は無料ですが、説明会のあとに面談と選考があります。選考の倍率や定員は公式サイトに掲載されていません（2026年11月10日確認）。費用の内訳と選考の流れは<a href="/articles/digital-jinzai-ikusei-tokyo/#digikare-hiyou" className="underline" style={{ color: "#7c3a55" }}>デジカレTOKYOの費用と選考の流れ</a>をご覧ください。
             </p>
+          </div>
+          <div className="rounded-xl border bg-white p-6 mt-6" style={{ borderColor: "#d9c7b8" }}>
+            <h3 className="text-lg font-bold mb-3" style={{ color: "#7c3a55" }}>公開されている受講体験記（note）</h3>
+            <p className="text-sm text-text-light leading-relaxed mb-3">
+              この事業の参加者が自分の体験を書いた記事のうち、2026年12月18日に公開を確認できたものです。本文は各著者の個人の体験で、当サイトでは転載・要約していません。公開時期によって運営事業者やカリキュラムが現在と違う場合があります。
+            </p>
+            <ul className="space-y-2 text-sm text-text-light">
+              <li>・<a href="https://note.com/calm_poppy8880/n/nda58bd003322" target="_blank" rel="noopener noreferrer" className="underline" style={{ color: "#7c3a55" }}>東京都女性ITエンジニア育成事業に参加して</a>（hachi さん・note・2026年3月16日公開）</li>
+              <li>・<a href="https://note.com/legit_frog9772/n/nafb2a65d12c4" target="_blank" rel="noopener noreferrer" className="underline" style={{ color: "#7c3a55" }}>【体験談】東京都女性ITエンジニア育成事業に参加してみて [1]</a>（kumi さん・note・2025年2月27日公開）</li>
+            </ul>
           </div>
           <div className="rounded-xl border bg-white p-6 mt-6" style={{ borderColor: "#d9c7b8" }}>
             <h3 className="text-lg font-bold mb-4" style={{ color: "#7c3a55" }}>応募前に公式で確認したい7つのチェックポイント</h3>
