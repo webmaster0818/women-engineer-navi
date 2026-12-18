@@ -23,7 +23,7 @@ const structuredData = {
   "@type": "Article",
   headline: "デジカレTOKYO（デジタル人材育成支援事業）の費用・評判は？女性向け2事業との違い【2026年】",
   datePublished: "2026-11-16",
-  dateModified: "2026-12-17",
+  dateModified: "2026-12-18",
   author: {
     "@type": "Organization",
     name: "CareeHUB for woman",
@@ -127,7 +127,7 @@ export default function ArticlePage() {
                 対象・3コース・選考の流れと、女性限定2事業との違い【2026年】
               </span>
             </h1>
-            <p className="mt-4 text-text-light">最終更新: 2026年12月17日</p>
+            <p className="mt-4 text-text-light">最終更新: 2026年12月18日</p>
           </div>
         </div>
       </section>
@@ -151,7 +151,7 @@ export default function ArticlePage() {
           </div>
 
           <div className="mt-6 rounded-xl p-5" style={{ backgroundColor: "#fff6ef", border: "2px solid #c15f47" }}>
-            <h2 className="text-base font-bold mb-3" style={{ color: "#c15f47" }}>最新の募集状況（2026年12月15日 公式サイト確認）</h2>
+            <h2 className="text-base font-bold mb-3" style={{ color: "#c15f47" }}>最新の募集状況（2026年12月18日 公式サイト確認）</h2>
             <ul className="space-y-2 text-sm leading-relaxed">
               <li><strong>1月生を募集中</strong>です。公式サイトでは「今年度最終募集」と案内されています（12月生の申込は11月30日で締切）。</li>
                             <li>1月生は2か月コース（インフラ・AWSコース／プログラミング・Javaコース・オンライン校／新宿キャンパス）: 申込締切 12月25日（金）／入校日 1月5日。1.5か月のデジタル人材育成コースは、公式トップの1月生の案内には記載がありません。</li>
@@ -414,7 +414,7 @@ export default function ArticlePage() {
               説明会と無料相談が用意されているので、条件や雰囲気に不安があれば先に相談するのが確実です。公式サイトには問い合わせ先として 0120-522-633（受付時間 平日9:00〜18:00、土日祝・年末年始を除く）が記載されています。
             </p>
             <p className="text-xs">
-              出典: <a href="https://digital-tokyo.metro.tokyo.lg.jp/" target="_blank" rel="noopener noreferrer" className="underline" style={{ color: "#7c3a55" }}>デジカレTOKYO 公式サイト「VOICE 受講生の声」「FAQ」</a>（2026年11月16日確認）
+              出典: <a href="https://digital-tokyo.metro.tokyo.lg.jp/" target="_blank" rel="noopener noreferrer" className="underline" style={{ color: "#7c3a55" }}>デジカレTOKYO 公式サイト「VOICE 受講生の声」「FAQ」</a>（2026年11月16日確認。公式のお知らせでは2026年12月17日に「受講生の声」が更新されています＝2026年12月18日確認）
             </p>
           </div>
         </div>
