@@ -4,7 +4,7 @@ import Breadcrumb from "../../components/Breadcrumb";
 export const metadata: Metadata = {
   title: "女性データサイエンティスト転職ガイド｜年収・必要スキル・未経験からの道筋【2026年】",
   description:
-    "女性データサイエンティストの転職ガイド。平均年収556万円（doda）・厚労省job tagでは611.9万円という実データをもとに、必要なスキル3領域（統計・エンジニアリング・ビジネス）、統計検定・DS検定、データアナリストとの違い、未経験からの段階的キャリアルートを出典付きで解説します。",
+    "女性データサイエンティストの転職ガイド。女性比率は9.9%（協会の2026年調査）、平均年収は556万円（doda）。女性比率の推移、必要なスキル3領域、統計検定・DS検定、データアナリストとの違い、未経験からの段階的キャリアルートを出典付きで解説します。",
   alternates: { canonical: "/articles/data-scientist/" },
   openGraph: { images: ["/og-default.png"],
     title: "女性データサイエンティスト転職ガイド｜年収・必要スキル・未経験からの道筋【2026年】",
@@ -22,7 +22,7 @@ const structuredData = {
   "@type": "Article",
   headline: "女性データサイエンティスト転職ガイド｜年収・必要スキル・未経験からの道筋【2026年】",
   datePublished: "2026-04-27",
-  dateModified: "2026-07-09",
+  dateModified: "2026-12-18",
   author: {
     "@type": "Organization",
     name: "CareeHUB for woman",
@@ -82,7 +82,7 @@ const faqData = {
       name: "女性のデータサイエンティストは少ないですか？働きやすいですか？",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "データサイエンティスト協会の調査では、日本のデータサイエンティストの女性比率は約1割（2019年調査で13%、2021年調査では男女比およそ9:1）とまだ少数派です。ただし職種としては、有効求人倍率11.88倍（厚労省job tag・令和6年度）という強い売り手市場で、分析業務はリモートワークと相性が良く、成果がアウトプットで可視化されるため時短勤務でも評価されやすいのが特徴です。女性が少ないからこそ採用・登用に積極的な企業も多く、長期的なキャリアを築きやすい職種といえます。",
+        text: "データサイエンティスト協会の調査では、会員の女性比率は9.9%（2026年調査・有効回答323人）とまだ少数派です。2019年の12.6%をピークに2024年は8.3%まで下がり、2026年に9.9%へ戻りました。ただし職種としては、有効求人倍率11.88倍（厚労省job tag・令和6年度）という強い売り手市場で、分析業務はリモートワークと相性が良く、成果がアウトプットで可視化されるため時短勤務でも評価されやすいのが特徴です。女性の採用や登用への姿勢は企業によって差があるため、応募前に女性の在籍状況や育休の取得実績を確認しておくと安心です。",
       },
     },
     {
@@ -144,7 +144,7 @@ export default function ArticlePage() {
                 年収・必要スキル・未経験からの道筋を実データで解説【2026年】
               </span>
             </h1>
-            <p className="mt-4 text-text-light">最終更新: 2026年7月9日</p>
+            <p className="mt-4 text-text-light">最終更新: 2026年12月18日</p>
           </div>
         </div>
       </section>
@@ -170,7 +170,7 @@ export default function ArticlePage() {
                 ・必要スキルは<strong>統計（データサイエンス力）×エンジニアリング×ビジネス理解</strong>の3領域。データサイエンティスト協会のスキル定義に対応
               </li>
               <li>
-                ・女性比率は約1割（データサイエンティスト協会調査）とまだ少数派だが、リモート・成果評価と相性が良く長く働きやすい
+                ・女性比率は<strong>9.9%</strong>（データサイエンティスト協会の会員調査・2026年版）とまだ少数派だが、リモートワークや成果での評価と相性が良い
               </li>
               <li>
                 ・未経験は<strong>データアナリスト→データサイエンティスト</strong>の段階的ルートが現実的。統計検定2級・DS検定が学習の指針になる
@@ -298,14 +298,40 @@ export default function ArticlePage() {
         <div className="mx-auto max-w-4xl px-4">
           <h2 className="text-2xl font-bold mb-6">女性データサイエンティストの現状と働きやすさ</h2>
           <div className="space-y-4 text-text-light leading-relaxed">
+            <h3 className="text-xl font-bold text-text">データサイエンティストの女性比率は9.9%（2026年調査）</h3>
             <p>
-              データサイエンティスト協会の会員調査によると、日本のデータサイエンティストの女性比率は<strong>2019年調査で13%</strong>、2021年11月の調査では<strong>男女比およそ9:1</strong>と、約1割にとどまっています。IT業界全体の女性比率（約2割）と比べても低く、ロールモデルが少ないのが現状です。
+              データサイエンティスト協会が個人会員に行った2026年の調査（有効回答323人）では、回答者の女性比率は<strong>9.9%</strong>、男性は88.5%でした。2019年の12.6%をピークに下がり続け、2024年の8.3%から少し戻った形です。
             </p>
+            <div className="overflow-x-auto">
+              <table className="w-full max-w-md text-sm border-collapse">
+                <thead>
+                  <tr style={{ backgroundColor: "#efe3d8" }}>
+                    <th className="border px-4 py-2 text-left" style={{ borderColor: "#d9c7b8" }}>調査年</th>
+                    <th className="border px-4 py-2 text-left" style={{ borderColor: "#d9c7b8" }}>回答者の女性比率</th>
+                  </tr>
+                </thead>
+                <tbody>
+                <tr><td className="border px-4 py-2 font-bold" style={{ borderColor: "#d9c7b8" }}>2015年</td><td className="border px-4 py-2" style={{ borderColor: "#d9c7b8" }}>6.3%</td></tr>
+                <tr style={{ backgroundColor: "#f0e7dd" }}><td className="border px-4 py-2 font-bold" style={{ borderColor: "#d9c7b8" }}>2016年</td><td className="border px-4 py-2" style={{ borderColor: "#d9c7b8" }}>8.8%</td></tr>
+                <tr><td className="border px-4 py-2 font-bold" style={{ borderColor: "#d9c7b8" }}>2018年</td><td className="border px-4 py-2" style={{ borderColor: "#d9c7b8" }}>11.0%</td></tr>
+                <tr style={{ backgroundColor: "#f0e7dd" }}><td className="border px-4 py-2 font-bold" style={{ borderColor: "#d9c7b8" }}>2019年</td><td className="border px-4 py-2" style={{ borderColor: "#d9c7b8" }}>12.6%</td></tr>
+                <tr><td className="border px-4 py-2 font-bold" style={{ borderColor: "#d9c7b8" }}>2020年</td><td className="border px-4 py-2" style={{ borderColor: "#d9c7b8" }}>11.4%</td></tr>
+                <tr style={{ backgroundColor: "#f0e7dd" }}><td className="border px-4 py-2 font-bold" style={{ borderColor: "#d9c7b8" }}>2021年</td><td className="border px-4 py-2" style={{ borderColor: "#d9c7b8" }}>10.5%</td></tr>
+                <tr><td className="border px-4 py-2 font-bold" style={{ borderColor: "#d9c7b8" }}>2022年</td><td className="border px-4 py-2" style={{ borderColor: "#d9c7b8" }}>9.3%</td></tr>
+                <tr style={{ backgroundColor: "#f0e7dd" }}><td className="border px-4 py-2 font-bold" style={{ borderColor: "#d9c7b8" }}>2023年</td><td className="border px-4 py-2" style={{ borderColor: "#d9c7b8" }}>8.6%</td></tr>
+                <tr><td className="border px-4 py-2 font-bold" style={{ borderColor: "#d9c7b8" }}>2024年</td><td className="border px-4 py-2" style={{ borderColor: "#d9c7b8" }}>8.3%</td></tr>
+                <tr style={{ backgroundColor: "#f0e7dd" }}><td className="border px-4 py-2 font-bold" style={{ borderColor: "#d9c7b8" }}>2026年</td><td className="border px-4 py-2" style={{ borderColor: "#d9c7b8" }}>9.9%</td></tr>
+                </tbody>
+              </table>
+            </div>
             <p className="text-sm">
-              出典: 一般社団法人データサイエンティスト協会「Data of DataScientest vol.1」・会員向け調査（2026年6月参照）
+              出典: 一般社団法人データサイエンティスト協会「<a href="https://speakerdeck.com/datascientistsociety/person_research2026" target="_blank" rel="noopener noreferrer" className="underline" style={{ color: "#7c3a55" }}>データサイエンティストの就労意識 2015→2026 一般（個人）会員アンケートより</a>」（2026年12月18日確認）。協会の個人会員への調査のため、国内のデータサイエンティスト全体の比率とは異なる場合があります。2017年と2025年の数値は資料にありません。
             </p>
             <p>
-              一方で、これは「女性が活躍できない職種」という意味ではありません。むしろ深刻な人材不足（有効求人倍率11.88倍・厚労省job tag令和6年度）を背景に、女性データ人材の採用・育成に積極的な企業が増えており、少数派であることがかえって希少価値になりやすい局面です。働き方の面でも、次の特徴があります。
+              同じ調査では、データ分析業務での転職経験がない人は62%で、これまでで最も低くなりました。協会は、データ分析の仕事に就くまでの道として「社内の部署異動」と「他職種からの転職」が多く、新卒から専門職として育つ例は少ないとまとめています。途中から職種を変えて入る人が多い仕事だといえます。
+            </p>
+            <p>
+              一方で、これは「女性が活躍できない職種」という意味ではありません。有効求人倍率は11.88倍（厚労省job tag・令和6年度）と人手不足が続いていて、働き方の面でも次の特徴があります。
             </p>
           </div>
           <div className="grid gap-6 md:grid-cols-2 mt-6">
@@ -641,7 +667,7 @@ export default function ArticlePage() {
             <div className="rounded-xl border p-6" style={{ borderColor: "#d9c7b8" }}>
               <h3 className="text-lg font-bold mb-3" style={{ color: "#7c3a55" }}>④ 現実的な注意点</h3>
               <p className="text-sm text-text-light leading-relaxed">
-                注意点は3つ。(1)「データサイエンティスト」の求人タイトルでも実務は集計・レポーティング中心という場合があり、モデリングまで任せてもらえるかは求人ごとの見極めが必要、(2)3章で見たとおり女性比率は約1割（データサイエンティスト協会調査）とまだ少なく、職場によってはロールモデルが身近にいない、(3)完全未経験からの直行は難易度が高く、アナリスト経由の段階的ルート（8章）が現実的、という点です。年収や需給の具体的な数値は、<a href="/articles/salary-by-job/" className="underline" style={{ color: "#7c3a55" }}>職種別年収ガイド</a>・<a href="/articles/data/" className="underline" style={{ color: "#7c3a55" }}>女性エンジニアのデータ集</a>・<a href="/articles/demand/" className="underline" style={{ color: "#7c3a55" }}>需要と将来性のデータ</a>で出典付きで確認できます。
+                注意点は3つ。(1)「データサイエンティスト」の求人タイトルでも実務は集計・レポーティング中心という場合があり、モデリングまで任せてもらえるかは求人ごとの見極めが必要、(2)3章で見たとおり女性比率は9.9%（データサイエンティスト協会の2026年調査）とまだ少なく、職場によってはロールモデルが身近にいない、(3)完全未経験からの直行は難易度が高く、アナリスト経由の段階的ルート（8章）が現実的、という点です。年収や需給の具体的な数値は、<a href="/articles/salary-by-job/" className="underline" style={{ color: "#7c3a55" }}>職種別年収ガイド</a>・<a href="/articles/data/" className="underline" style={{ color: "#7c3a55" }}>女性エンジニアのデータ集</a>・<a href="/articles/demand/" className="underline" style={{ color: "#7c3a55" }}>需要と将来性のデータ</a>で出典付きで確認できます。
               </p>
             </div>
           </div>
@@ -701,7 +727,7 @@ export default function ArticlePage() {
             <ul className="space-y-1 text-xs text-text-light">
               <li>・doda「平均年収ランキング（職種別）」・パーソルキャリア「平均年収ランキング2025」（2026年6月参照）</li>
               <li>・厚生労働省 職業情報提供サイトjob tag「データサイエンティスト」（2026年6月参照）</li>
-              <li>・一般社団法人データサイエンティスト協会 スキルチェックリスト・DS検定公式ページ・会員向け調査（2026年6月参照）</li>
+              <li>・一般社団法人データサイエンティスト協会 スキルチェックリスト・DS検定公式ページ（2026年6月参照）、一般（個人）会員アンケート2026年版（2026年12月18日確認）</li>
               <li>・統計検定公式サイト（日本統計学会公式認定）（2026年6月参照）</li>
               <li>・経済産業省「IT人材需給に関する調査」（2026年6月参照）</li>
             </ul>
