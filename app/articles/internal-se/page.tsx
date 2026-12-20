@@ -448,6 +448,9 @@ export default function ArticlePage() {
               </p>
             </div>
           </div>
+          <p className="mt-6 text-text-light leading-relaxed">
+            担当範囲や一人で対応する体制かどうかは、面接で確認できます。質問例は<a href="/articles/reverse-questions/#sec-type" className="underline" style={{ color: "#7c3a55" }}>社内SEの面接で使える逆質問</a>にまとめています。
+          </p>
           <div className="mt-8 rounded-xl p-6 text-center" style={{ backgroundColor: "#efe3d8", border: "2px solid #7c3a55" }}>
             <p className="font-bold text-lg mb-2">自分に合った働き方から探すなら</p>
             <p className="text-sm text-text-light mb-4">8つの質問で相性の良い転職エージェントがわかる無料診断も活用してください。</p>

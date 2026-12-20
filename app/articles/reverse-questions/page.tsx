@@ -2,12 +2,12 @@ import type { Metadata } from "next";
 import Breadcrumb from "../../components/Breadcrumb";
 
 export const metadata: Metadata = {
-  title: "エンジニア面接の逆質問 例文集｜好印象・NG例・フェーズ別の聞き方ガイド",
+  title: "エンジニア面接の逆質問 例文集｜社内SE・SES面談・フェーズ別の聞き方",
   description:
-    "エンジニア転職の面接で使える逆質問の例文を、技術・チーム・評価・働き方のカテゴリ別、一次/最終/役員のフェーズ別で網羅。NG逆質問や、女性が産休育休・リモートを角を立てずに確認する聞き方、準備法まで実例豊富に解説します。",
+    "エンジニア転職の面接で使える逆質問の例文を、社内SE・SESなどの職種別、技術・チーム・評価・働き方のカテゴリ別、一次/最終/役員のフェーズ別にまとめました。NG例や、産休育休・リモートを角を立てずに確認する聞き方も載せています。",
   alternates: { canonical: "/articles/reverse-questions/" },
   openGraph: { images: ["/og-default.png"],
-    title: "エンジニア面接の逆質問 例文集｜好印象・NG例・フェーズ別の聞き方ガイド",
+    title: "エンジニア面接の逆質問 例文集｜社内SE・SES面談・フェーズ別の聞き方",
     description:
       "エンジニア転職の面接で評価される逆質問の例文を、カテゴリ別・フェーズ別で網羅。NG例や女性がキャリア継続を確認する聞き方、準備法まで実例豊富に解説。",
     url: "https://women-engineer.com/articles/reverse-questions/",
@@ -20,9 +20,9 @@ export const metadata: Metadata = {
 const structuredData = {
   "@context": "https://schema.org",
   "@type": "Article",
-  headline: "エンジニア面接の逆質問 例文集｜好印象・NG例・フェーズ別の聞き方ガイド",
+  headline: "エンジニア面接の逆質問 例文集｜社内SE・SES面談・フェーズ別の聞き方",
   datePublished: "2026-06-10",
-  dateModified: "2026-07-13",
+  dateModified: "2026-12-20",
   author: {
     "@type": "Organization",
     name: "CareeHUB for woman",
@@ -101,6 +101,14 @@ const faqData = {
         text: "制度の有無だけでなく『運用の実態』を引き出す質問が有効です。たとえば残業や繁忙期・オンコールの実際、コードレビューや相談のしやすさ（心理的安全性）、属人化していないか、産休育休からの復帰後にポジションや評価がどうなったかなど、チーム体制の持続可能性に踏み込む質問です。『長く技術者として貢献したいので』と前置きし、制度ではなく事例（実際に活躍している人の働き方）を尋ねると、答え方の具体性から実態が読み取れます。言葉を濁したり抽象論に終始したりする場合は、入社後のギャップにご注意ください。",
       },
     },
+    {
+      "@type": "Question",
+      name: "社内SEの面接では、どんな逆質問をすればいいですか？",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "担当する範囲（企画・開発と問い合わせ対応の割合）、内製と外注の割合、情報システム部門の人数、夜間や休日の対応の4点を確認してください。社内SEは会社によって仕事の中身が大きく違うため、この4点を聞くと入社後の働き方を具体的に想像できます。聞く順番は、仕事内容を先に、夜間や休日の対応を後にすると自然です。",
+      },
+    },
   ],
 };
 
@@ -139,10 +147,10 @@ export default function ArticlePage() {
             <h1 className="mt-4 text-3xl font-bold leading-tight md:text-4xl">
               エンジニア面接の逆質問 例文集
               <span className="block text-lg font-medium text-text-light mt-2 md:text-xl">
-                好印象な質問・NG例・フェーズ別の聞き方を実例で解説
+                社内SE・SES面談・フェーズ別の聞き方とNG例
               </span>
             </h1>
-            <p className="mt-4 text-text-light">最終更新: 2026年7月7日</p>
+            <p className="mt-4 text-text-light">最終更新: 2026年12月20日</p>
           </div>
         </div>
       </section>
@@ -160,10 +168,11 @@ export default function ArticlePage() {
               <li><a href="#sec5" className="hover:underline" style={{ color: "#7c3a55" }}>5. 女性がキャリア継続を角を立てず確認する聞き方</a></li>
               <li><a href="#sec-casual" className="hover:underline" style={{ color: "#7c3a55" }}>6. カジュアル面談での逆質問（本選考との違い）</a></li>
               <li><a href="#sec-team" className="hover:underline" style={{ color: "#7c3a55" }}>7. 働き方・チーム体制を見極める逆質問</a></li>
-              <li><a href="#sec6" className="hover:underline" style={{ color: "#7c3a55" }}>8. 逆質問の準備法（5STEP）</a></li>
-              <li><a href="#sec7" className="hover:underline" style={{ color: "#7c3a55" }}>9. 終わり方・締めのひと言</a></li>
-              <li><a href="#sec8" className="hover:underline" style={{ color: "#7c3a55" }}>10. おすすめ転職エージェント</a></li>
-              <li><a href="#sec9" className="hover:underline" style={{ color: "#7c3a55" }}>11. よくある質問</a></li>
+              <li><a href="#sec-type" className="hover:underline" style={{ color: "#7c3a55" }}>8. 職種別の逆質問（社内SE・SES）</a></li>
+              <li><a href="#sec6" className="hover:underline" style={{ color: "#7c3a55" }}>9. 逆質問の準備法（5STEP）</a></li>
+              <li><a href="#sec7" className="hover:underline" style={{ color: "#7c3a55" }}>10. 終わり方・締めのひと言</a></li>
+              <li><a href="#sec8" className="hover:underline" style={{ color: "#7c3a55" }}>11. おすすめ転職エージェント</a></li>
+              <li><a href="#sec9" className="hover:underline" style={{ color: "#7c3a55" }}>12. よくある質問</a></li>
             </ol>
           </div>
         </div>
@@ -503,6 +512,91 @@ export default function ArticlePage() {
               <strong style={{ color: "#7c3a55" }}>答え方から実態を読む</strong>　これらは「制度がありますか」ではなく<strong>「実際どうか」を事例で尋ねる</strong>のがコツです。スラスラと具体例を挙げられる企業は運用が根づいている可能性が高く、言葉を濁す・抽象論に終始する場合は入社後のギャップに注意。数字（復帰率・女性管理職比率）など本人に聞きづらい情報は、<a href="/articles/women-friendly-companies/" className="underline" style={{ color: "#7c3a55" }}>女性が働きやすいIT企業の選び方</a>の視点や、女性のキャリアに詳しい転職エージェントの活用で裏取りすると確実です。自分に合う企業やエージェントの当たりをつけたいときは、<a href="/diagnosis/" className="underline" style={{ color: "#7c3a55" }}>無料のエージェント診断</a>も役立ちます。
             </p>
           </div>
+        </div>
+      </section>
+
+      {/* sec-type 職種別の逆質問 */}
+      <section id="sec-type" className="py-10">
+        <div className="mx-auto max-w-4xl px-4">
+          <h2 className="text-2xl font-bold mb-6">職種別の逆質問（社内SE・SES）</h2>
+          <div className="space-y-4 text-text-light leading-relaxed">
+            <p>
+              社内SEとSESは、同じエンジニア職でも会社によって仕事の中身が大きく変わります。求人票だけでは分からない部分を、面接や面談で確認してください。
+            </p>
+          </div>
+
+          <h3 className="text-xl font-bold mt-8 mb-4" style={{ color: "#7c3a55" }}>社内SEの面接で使える逆質問</h3>
+          <p className="text-sm text-text-light leading-relaxed mb-4">
+            社内SEは、企画や開発を担う会社もあれば、問い合わせ対応や機器の管理が中心の会社もあります。最初に仕事の範囲を確かめると、入社後の食い違いを減らせます。
+          </p>
+          <div className="space-y-5">
+            <div className="rounded-xl border bg-white p-6" style={{ borderColor: "#d9c7b8" }}>
+              <h4 className="text-base font-bold mb-2" style={{ color: "#7c3a55" }}>担当する範囲</h4>
+              <p className="text-sm text-text-light leading-relaxed mb-2">「入社後に担当するのは、社内システムの企画・開発と、日々の問い合わせ対応では、どちらの割合が大きいですか？」</p>
+              <p className="text-xs text-text-light leading-relaxed"><strong>答えから分かること：</strong>企画や開発に関われるのか、ヘルプデスクや運用が中心なのか。</p>
+            </div>
+            <div className="rounded-xl border bg-white p-6" style={{ borderColor: "#d9c7b8" }}>
+              <h4 className="text-base font-bold mb-2" style={{ color: "#7c3a55" }}>内製と外注の割合</h4>
+              <p className="text-sm text-text-light leading-relaxed mb-2">「システム開発は、社内で作るものと外部の会社に依頼するものを、どのように分けていますか？」</p>
+              <p className="text-xs text-text-light leading-relaxed"><strong>答えから分かること：</strong>自分で手を動かす仕事か、外部の会社を管理する仕事か。</p>
+            </div>
+            <div className="rounded-xl border bg-white p-6" style={{ borderColor: "#d9c7b8" }}>
+              <h4 className="text-base font-bold mb-2" style={{ color: "#7c3a55" }}>情報システム部門の人数と体制</h4>
+              <p className="text-sm text-text-light leading-relaxed mb-2">「情報システム部門は何名で、どのように役割を分けていますか？ お休みの日の対応は、どなたが引き継ぎますか？」</p>
+              <p className="text-xs text-text-light leading-relaxed"><strong>答えから分かること：</strong>一人に業務が集中していないか。休暇や時短勤務を取りやすい体制か。</p>
+            </div>
+            <div className="rounded-xl border bg-white p-6" style={{ borderColor: "#d9c7b8" }}>
+              <h4 className="text-base font-bold mb-2" style={{ color: "#7c3a55" }}>夜間・休日の対応</h4>
+              <p className="text-sm text-text-light leading-relaxed mb-2">「システムの切り替えや障害の対応で、夜間や休日に作業する頻度はどのくらいですか？」</p>
+              <p className="text-xs text-text-light leading-relaxed"><strong>答えから分かること：</strong>休日出勤や呼び出しの実態。代わりの休みが取れているか。</p>
+            </div>
+            <div className="rounded-xl border bg-white p-6" style={{ borderColor: "#d9c7b8" }}>
+              <h4 className="text-base font-bold mb-2" style={{ color: "#7c3a55" }}>いま進めている課題</h4>
+              <p className="text-sm text-text-light leading-relaxed mb-2">「現在、社内の業務で優先的に改善したいと考えているシステムはどれですか？ 入社した場合、どの部分から関わることになりますか？」</p>
+              <p className="text-xs text-text-light leading-relaxed"><strong>答えから分かること：</strong>入社後の最初の仕事。会社がITにどのくらい力を入れているか。</p>
+            </div>
+          </div>
+          <p className="text-sm text-text-light leading-relaxed mt-4">
+            社内SEの仕事内容や年収は<a href="/articles/internal-se/" className="underline" style={{ color: "#7c3a55" }}>社内SEの解説記事</a>にまとめています。
+          </p>
+
+          <h3 className="text-xl font-bold mt-10 mb-4" style={{ color: "#7c3a55" }}>SESの面談で使える逆質問</h3>
+          <p className="text-sm text-text-light leading-relaxed mb-4">
+            SESでは、雇われる会社と実際に働く場所が別になることが多くあります。会社の制度に加えて、案件ごとの実態を聞いてください。
+          </p>
+          <div className="space-y-5">
+            <div className="rounded-xl border bg-white p-6" style={{ borderColor: "#d9c7b8" }}>
+              <h4 className="text-base font-bold mb-2" style={{ color: "#7c3a55" }}>案件の決まり方</h4>
+              <p className="text-sm text-text-light leading-relaxed mb-2">「案件を決めるとき、本人の希望はどの段階で確認していただけますか？ 希望と合わない場合は、お断りすることもできますか？」</p>
+              <p className="text-xs text-text-light leading-relaxed"><strong>答えから分かること：</strong>希望が反映される仕組みがあるか。</p>
+            </div>
+            <div className="rounded-xl border bg-white p-6" style={{ borderColor: "#d9c7b8" }}>
+              <h4 className="text-base font-bold mb-2" style={{ color: "#7c3a55" }}>案件と案件の間</h4>
+              <p className="text-sm text-text-light leading-relaxed mb-2">「案件が終わって次が決まるまでの期間は、どのような業務をしますか？ その間の給与の扱いも教えていただけますか？」</p>
+              <p className="text-xs text-text-light leading-relaxed"><strong>答えから分かること：</strong>待機中の給与と過ごし方。就業規則や雇用契約書でも同じ内容を確認します。</p>
+            </div>
+            <div className="rounded-xl border bg-white p-6" style={{ borderColor: "#d9c7b8" }}>
+              <h4 className="text-base font-bold mb-2" style={{ color: "#7c3a55" }}>働く場所とリモート</h4>
+              <p className="text-sm text-text-light leading-relaxed mb-2">「いま稼働している案件のうち、リモートで働いている方はどのくらいいらっしゃいますか？」</p>
+              <p className="text-xs text-text-light leading-relaxed"><strong>答えから分かること：</strong>会社の制度ではなく、案件ごとの実態。</p>
+            </div>
+            <div className="rounded-xl border bg-white p-6" style={{ borderColor: "#d9c7b8" }}>
+              <h4 className="text-base font-bold mb-2" style={{ color: "#7c3a55" }}>評価とフォロー</h4>
+              <p className="text-sm text-text-light leading-relaxed mb-2">「常駐先での仕事ぶりは、どなたが、どのように評価しますか？ 上司の方と話す機会は月に何回くらいありますか？」</p>
+              <p className="text-xs text-text-light leading-relaxed"><strong>答えから分かること：</strong>離れた場所で働いていても評価や相談の機会があるか。</p>
+            </div>
+            <div className="rounded-xl border bg-white p-6" style={{ borderColor: "#d9c7b8" }}>
+              <h4 className="text-base font-bold mb-2" style={{ color: "#7c3a55" }}>産休・育休からの復帰</h4>
+              <p className="text-sm text-text-light leading-relaxed mb-2">「産休や育休から復帰された方は、復帰後どのような案件で働いていらっしゃいますか？」</p>
+              <p className="text-xs text-text-light leading-relaxed"><strong>答えから分かること：</strong>時短勤務で入れる案件があるか。復帰の実例があるか。</p>
+            </div>
+          </div>
+          <p className="text-sm text-text-light leading-relaxed mt-4">
+            契約の仕組みや求人票の見分け方は<a href="/articles/ses-vs-jisha/" className="underline" style={{ color: "#7c3a55" }}>SESと自社開発の違い</a>で説明しています。
+          </p>
+          <p className="text-xs text-text-light leading-relaxed mt-4">
+            ※質問例は編集部が作成したものです。質問の内容が合否に与える影響を保証するものではありません。
+          </p>
         </div>
       </section>
 
