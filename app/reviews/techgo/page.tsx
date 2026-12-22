@@ -3,14 +3,14 @@ import Link from "next/link";
 import Breadcrumb from "../../components/Breadcrumb";
 
 export const metadata: Metadata = {
-  title: "テックゴー（TechGo）の口コミ・評判｜悪い評判・注意点と平均144万円年収アップの実態【2026年10月】",
+  title: "テックゴー（TechGo）の口コミ・評判｜悪い評判・注意点と平均144万円年収アップの実態【2026年12月】",
   description:
     "テックゴー（TechGo）の口コミ・評判を女性エンジニア目線でレビュー。公式の転職支援事例12件を集計すると全件が男性・28〜35歳でした。平均144万円の年収アップ実績、悪い評判につながりやすい注意点、無料キャリア面談の流れを公式情報をもとに解説します。",
   keywords:
     "テックゴー 口コミ, テックゴー 評判, TechGo 評判, テックゴー 無料キャリア面談, テックゴー 面談 流れ, テックゴー 断られた, テックゴー 女性 エンジニア",
   alternates: { canonical: "/reviews/techgo/" },
   openGraph: { images: ["/og-default.png"],
-    title: "テックゴー（TechGo）の口コミ・評判｜悪い評判・注意点と平均144万円年収アップの実態【2026年10月】",
+    title: "テックゴー（TechGo）の口コミ・評判｜悪い評判・注意点と平均144万円年収アップの実態【2026年12月】",
     description:
       "テックゴーの口コミ・評判を女性エンジニア目線でレビュー。公式の転職支援事例12件の集計、年収アップ実績、悪い評判につながりやすい注意点を公式情報をもとに解説。",
     url: "https://women-engineer.com/reviews/techgo/",
@@ -23,9 +23,9 @@ export const metadata: Metadata = {
 const structuredData = {
   "@context": "https://schema.org",
   "@type": "Article",
-  headline: "テックゴー（TechGo）の口コミ・評判｜悪い評判・注意点と平均144万円年収アップの実態【2026年10月】",
+  headline: "テックゴー（TechGo）の口コミ・評判｜悪い評判・注意点と平均144万円年収アップの実態【2026年12月】",
   datePublished: "2026-07-02",
-  dateModified: "2026-11-24",
+  dateModified: "2026-12-22",
   author: { "@type": "Organization", name: "CareeHUB for woman", url: "https://women-engineer.com" },
   publisher: { "@type": "Organization", name: "CareeHUB for woman", url: "https://women-engineer.com" },
   description: "テックゴーの口コミ・評判を女性エンジニア目線でレビュー。公式の転職支援事例12件の集計、年収アップ実績、注意点を公式情報をもとに解説。",
@@ -36,6 +36,30 @@ const faqData = {
   "@context": "https://schema.org",
   "@type": "FAQPage",
   mainEntity: [
+    {
+      "@type": "Question",
+      name: "テックゴーがやばいと言われるのは本当ですか？",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "運営する株式会社MyVisionは、有料職業紹介事業の許可（13-ユ-314719）を受けた会社です。利用者アンケート（キャリアアップステージ・2025年4月実施）で挙がった不満は、未経験で応募できる求人が少ないこと、転職の意欲が高くないと合わないことなどです。実務経験を活かした転職が目的かどうかで、合う・合わないが分かれます。",
+      },
+    },
+    {
+      "@type": "Question",
+      name: "テックゴーとMyVisionの違いは何ですか？",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "どちらも株式会社MyVisionが運営しています。MyVisionはコンサルティング業界への転職、テックゴーはITエンジニアの転職を扱います。テックゴーは、開発系のエンジニアへの支援を強化する目的で2025年に始まったサービスです（出典: キャリアアップステージの取材記事、2026年12月22日参照）。開発職のまま転職したい場合はテックゴー、コンサルタントを目指す場合はMyVisionが相談先になります。",
+      },
+    },
+    {
+      "@type": "Question",
+      name: "テックゴーでフリーランスの案件は紹介してもらえますか？",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "キャリアアップステージの記事では、2026年1月時点でフリーランス案件の紹介はしておらず、転職の求人のみを扱うと説明されています（2026年12月22日参照）。フリーランスの案件を探す場合は、案件紹介を専門にするサービスを使ってください。",
+      },
+    },
     {
       "@type": "Question",
       name: "テックゴーの利用は本当に無料ですか？",
@@ -123,7 +147,23 @@ export default function TechgoReviewPage() {
                 平均144万円年収アップの実力を検証
               </span>
             </h1>
-            <p className="mt-4 text-text-light">最終更新: 2026年11月24日（Googleマップの評価と、公式サイトの利用者の声・転職支援事例の件数を再確認）</p>
+            <p className="mt-4 text-text-light">最終更新: 2026年12月22日（第三者による利用者アンケートと集計を追加。公式サイトの実績値は2026年10月15日に確認した内容です）</p>
+          </div>
+        </div>
+      </section>
+
+      {/* 要点 */}
+      <section className="pt-8">
+        <div className="mx-auto max-w-4xl px-4">
+          <div className="rounded-xl p-6" style={{ backgroundColor: "#f4e7da", border: "1px solid #e4d2c4" }}>
+            <p className="font-bold mb-3" style={{ color: "#7c3a55" }}>テックゴーの評判の要点</p>
+            <ul className="text-sm text-text-light leading-relaxed space-y-2 list-disc pl-5">
+              <li>評価されているのは面接対策と担当者の対応。不満は「未経験で応募できる求人が少ない」「転職の意欲が高くないと合わない」などが挙がっています</li>
+              <li>名指しの口コミは16件と少なく、件数だけで良し悪しは判断できません（2026年12月5日時点・キャリア転職ナビ＋の集計）</li>
+              <li>年収アップ平均144万円は「年収が上がった人」だけの平均で、利用者全員の平均ではありません</li>
+              <li>公式の転職支援事例12件はすべて男性。女性の実績は公開情報では確認できません</li>
+            </ul>
+            <p className="text-xs text-text-light mt-3">くわしい内訳と出典は<a href="#third-party" className="underline" style={{ color: "#c15f47" }}>第三者の調査でわかる評判</a>にまとめています。</p>
           </div>
         </div>
       </section>
@@ -275,7 +315,7 @@ export default function TechgoReviewPage() {
         <div className="mx-auto max-w-4xl px-4">
           <h2 className="text-2xl font-bold mb-2">テックゴーの口コミ・評判</h2>
           <p className="text-xs leading-relaxed mb-8" style={{ color: "#8a7566" }}>
-            当サイトは、出典を示せない口コミの本文を掲載していません。ここに載せているのは、公式サイトで確認できた利用者の声（出典つき）と、公式情報から編集部が整理した注意点です。第三者の投稿は下記の口コミサイトでご確認ください。
+            当サイトは、出典を示せない口コミの本文を掲載していません。ここに載せているのは、公式サイトで確認できた利用者の声、他社の媒体が公開している調査の傾向、公式情報から編集部が整理した注意点です。
           </p>
           <p className="text-xs text-text-light mb-8">
             ※以下はテックゴー公式サイト「ご利用者の声」に掲載されている内容を要約・再構成したものです。出典元の原文とは異なります。掲載は2026年10月17日に公式サイトで再確認したものであり、変更される場合があります。
@@ -330,10 +370,46 @@ export default function TechgoReviewPage() {
               第三者の口コミサイトも2026年11月20日に調べましたが、評価・件数は確認できませんでした（みん評：当サイトの環境からページを取得できず／Qiita Job Change：テックゴーのページが存在しない／App Store：テックゴーのアプリなし）。
             </p>
             <p className="text-xs text-text-light mt-3">
-              そのため当ページでは、<strong>テックゴーというサービスに対する第三者の口コミの評価・件数・本文は掲載していません</strong>。上の「良い口コミ」は公式サイトに掲載された利用者の声の要約です。確認できる評点が見つかった時点で、出典と確認日を付けて掲載します。
+              そのため、<strong>テックゴーだけを対象にした口コミサイトの評点は掲載していません</strong>。上の「良い口コミ」は公式サイトに掲載された利用者の声の要約です。他社の媒体による調査は、次の<a href="#third-party" className="underline" style={{ color: "#c15f47" }}>第三者の調査でわかる評判</a>で紹介しています。
             </p>
             <p className="text-xs text-text-light mt-3">
               ※当ページ上部の総合評価は、公式サイトで確認できる情報をもとに編集部が項目別に判断した数値で、利用者アンケートにもとづくものではありません。
+            </p>
+          </div>
+
+          <h3 id="third-party" className="text-xl font-bold mb-4" style={{ color: "#7c3a55" }}>第三者の調査でわかる評判（2026年12月22日参照）</h3>
+          <div className="space-y-4 mb-8 text-sm text-text-light leading-relaxed">
+            <p>
+              他社の媒体が公開している調査を2つ確認しました。どちらも転職サービスの広告を含む記事で、当サイトが行った調査ではありません。口コミの本文は転載せず、傾向だけを紹介します。
+            </p>
+            <div className="overflow-x-auto">
+              <table className="w-full text-sm" style={{ border: "1px solid #d9c7b8" }}>
+                <thead>
+                  <tr style={{ backgroundColor: "#efe3d8" }}>
+                    <th className="p-3 text-left">調査</th>
+                    <th className="p-3 text-left">良い評判</th>
+                    <th className="p-3 text-left">悪い評判・注意点</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr style={{ borderTop: "1px solid #d9c7b8" }}>
+                    <td className="p-3 align-top"><strong>利用者アンケート</strong><br />キャリアアップステージ（株式会社アシロ）。2025年4月10日〜15日にランサーズで実施。回答人数の記載はなし</td>
+                    <td className="p-3 align-top">サポートが心強い／面接対策が充実している／ITコンサルの求人に強い</td>
+                    <td className="p-3 align-top">面談が丁寧な分、気軽には使いにくい／転職の意欲が低い人には合わない／未経験で応募できる求人が少ない</td>
+                  </tr>
+                  <tr style={{ borderTop: "1px solid #d9c7b8" }}>
+                    <td className="p-3 align-top"><strong>Googleマップの口コミの集計</strong><br />キャリア転職ナビ＋。運営会社MyVisionの口コミ849件（平均4.8）のうち、テックゴーと名指しした16件を集計（2026年12月5日時点）</td>
+                    <td className="p-3 align-top">星5が14件、星4が2件。担当者が親身（約8件）、面接対策が手厚い（約6件）、経歴の強みを整理してくれた（約5件）</td>
+                    <td className="p-3 align-top">名指しの口コミに星3以下はなし。短期間の活動だと面接対策が少なくなるという声が1件。会社全体の口コミには、担当者による差やスカウトの多さへの不満がある</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p>
+              2つの調査で共通するのは、面接対策への評価の高さです。一方で、アンケートでは未経験者向けの求人の少なさが不満に挙がっています。実務経験を活かして転職したい人には合いやすく、未経験から始めたい人は別のエージェントを主に使うほうが探しやすいといえます。
+            </p>
+            <p className="text-xs">
+              出典: <a href="https://tenshoku.asiro.co.jp/engineer/181324/" target="_blank" rel="noopener noreferrer nofollow" className="underline">キャリアアップステージ「テックゴーの評判を徹底解説」</a>／<a href="https://career-tensei.com/techgo_hyoban/" target="_blank" rel="noopener noreferrer nofollow" className="underline">キャリア転職ナビ＋「テックゴーの評判は？口コミ16件でわかった合うエンジニアと注意点」</a>（いずれも2026年12月22日参照）
             </p>
           </div>
 
@@ -342,7 +418,7 @@ export default function TechgoReviewPage() {
             {[
               {
                 reviewer: "第三者の口コミがまだ少ない",
-                text: "公式サイト以外の口コミサイト（みん評など）には、大手エージェントと比べてまとまった投稿がまだ少ない状況です。上記の利用者の声も公式サイト掲載のものである点を踏まえ、実際のサポートの相性は無料キャリア面談で確かめるのが確実です。",
+                text: "キャリア転職ナビ＋の集計では、テックゴーと名指しした口コミは16件でした（2026年12月5日時点）。サービスの開始が2025年と新しく、まとまった投稿はまだ少ない状況です。サポートの相性は、無料キャリア面談で確かめるのが確実です。",
               },
               {
                 reviewer: "未経験向けの育成サポートは打ち出していない",
