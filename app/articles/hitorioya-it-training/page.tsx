@@ -22,7 +22,7 @@ const structuredData = {
   "@type": "Article",
   headline: "ひとり親のIT資格取得に使える給付金｜高等職業訓練促進給付金のデジタル分野とWebデザイン講座の扱い【2026年】",
   datePublished: "2026-07-05",
-  dateModified: "2026-12-09",
+  dateModified: "2026-12-23",
   author: {
     "@type": "Organization",
     name: "CareeHUB for woman",
@@ -66,7 +66,7 @@ const faqData = {
       name: "オンライン（通信制）の講座でも高等職業訓練促進給付金は使えますか？",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "自治体によります。こども家庭庁の公式案内には通信制・オンライン講座の扱いの記載がなく、自治体の案内では原則を通学制としたうえで例外を設ける書き方が多く見られます。たとえばさいたま市は「通学が困難な場合など、特にやむを得ない場合や、働きながら資格取得を目指す場合は通信制の利用も可」、川崎市は「eラーニングのみの講座、通信制の講座の一部は、条件により対象とならない場合があります」と案内しています。申し込む前に、お住まいの自治体の窓口で確認してください（出典: さいたま市・川崎市の公式案内、2026年11月13日確認）。",
+        text: "講座の形式によって扱いが分かれます。国の通知（令和6年8月30日改正）では、修業形態は「原則として通学制若しくはオンライン学習によるもの又はこれらの組み合わせ」とされ、ここでいうオンライン学習は同時かつ双方向に行われる講座を指します。録画映像などで学ぶeラーニングを含む通信制の講座は「特にやむを得ない場合に認める」という扱いです。最終的な判断は自治体が行い、たとえば川崎市は「eラーニングのみの講座、通信制の講座の一部は、条件により対象とならない場合があります」と案内しています。申し込む前に、お住まいの自治体の窓口で確認してください（出典: こども家庭庁の通知、2026年12月23日確認／川崎市の公式案内、2026年11月13日確認）。",
       },
     },
     {
@@ -142,7 +142,7 @@ export default function ArticlePage() {
                 高等職業訓練促進給付金のデジタル分野とWebデザイン講座の扱い【2026年】
               </span>
             </h1>
-            <p className="mt-4 text-text-light">最終更新: 2026年12月9日</p>
+            <p className="mt-4 text-text-light">最終更新: 2026年12月23日</p>
           </div>
         </div>
       </section>
@@ -241,8 +241,32 @@ export default function ArticlePage() {
             <p>
               注目したいのは対象資格の書きぶりです。看護師・保育士など従来イメージの強い国家資格と並んで、<strong>「シスコシステムズ認定資格、LPI認定資格等のデジタル分野等の民間資格」が、期間限定の特例としてではなく制度本体の対象資格の例として明記</strong>されています（2026年7月時点の公式案内）。ITエンジニアを目指すひとり親の方にとって、この制度は「看護・介護系の人向け」ではなく、自分ごととして検討できる選択肢になっています。
             </p>
-            <p>
-              あわせて、給付金の受給中に子が20歳に到達した場合も引き続き同等の給付を受けられる<strong>「高等職業訓練促進継続給付金」</strong>や、入学準備金・就職準備金を貸し付け、取得した資格を生かして5年間就労を継続すると償還免除になる<strong>「償還免除付のひとり親家庭高等職業訓練促進資金貸付」</strong>も同じ公式ページで案内されています。生活費・初期費用の両面で支援を組み合わせられる可能性があるため、窓口相談の際にまとめて確認するのがおすすめです。
+          </div>
+          <div className="rounded-xl p-6 mt-6" style={{ border: "2px solid #7c3a55" }}>
+            <h3 className="text-base font-bold mb-3" style={{ color: "#7c3a55" }}>IT関係の資格で利用した人はどのくらいいる？</h3>
+            <p className="text-sm text-text-light leading-relaxed mb-3">
+              こども家庭庁の資料によると、令和6年度にこの給付金を利用して資格を取得した人は3,041人です。このうち「IT関係等（拡充分）」は<strong>702人（23.0%）</strong>で、看護師の982人（32.3%）に次ぐ人数でした。
+            </p>
+            <ul className="space-y-2 text-sm text-text-light list-disc pl-5">
+              <li>「IT関係等（拡充分）」の702人のうち、就業に結びついた人は446人（常勤201人、非常勤・パート177人、自営業・その他68人）</li>
+              <li>給付金を実施している自治体は、令和6年度で909自治体のうち886（97.5%）</li>
+              <li>支給対象期間は修業する期間で、上限は4年</li>
+            </ul>
+            <p className="text-sm text-text-light leading-relaxed mt-3">
+              常勤で就業した人は資格取得者の3割弱です。資格を取れば常勤の仕事に就けるとは限らないため、講座を選ぶ段階で就職支援の内容まで確認しておくと安心です。
+            </p>
+            <p className="text-xs text-text-light mt-3">
+              出典: <a href="https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/0a870592-1814-4b21-bf56-16f06080c594/4fe6eaff/20260423_policies_hitori-oya_106.pdf" target="_blank" rel="noopener noreferrer" className="underline" style={{ color: "#7c3a55" }}>こども家庭庁「就業支援」（ひとり親家庭等への支援施策の資料・PDF）</a>（2026年12月23日確認）。割合の「3割弱」は201人÷702人で当サイトが計算
+            </p>
+          </div>
+          <div className="rounded-xl border p-6 mt-6" style={{ borderColor: "#d9c7b8" }}>
+            <h3 className="text-base font-bold mb-3" style={{ color: "#7c3a55" }}>あわせて確認したい2つの制度</h3>
+            <ul className="space-y-3 text-sm text-text-light">
+              <li><strong>高等職業訓練促進資金貸付（返還免除の条件あり）：</strong>この給付金を活用して養成機関に通うひとり親の方に、入学時の入学準備金として50万円、修了して資格を取得した場合の就職準備金として20万円を貸し付ける制度です。保証人がいれば無利子で、修了から1年以内に資格を生かして就職し、貸付を受けた都道府県または指定都市の区域内等で5年間続けて働くと返還が免除されます。問い合わせ先は都道府県（指定都市の方は市役所）です。</li>
+              <li><strong>高等職業訓練促進継続給付金：</strong>受給中に子が20歳に到達した場合も、引き続き子を扶養しているなどの要件を満たせば、同等の給付を受けられる制度です。</li>
+            </ul>
+            <p className="text-xs text-text-light mt-3">
+              出典: <a href="https://www.cfa.go.jp/policies/hitori-oya/syokugyou-kunren/" target="_blank" rel="noopener noreferrer" className="underline" style={{ color: "#7c3a55" }}>こども家庭庁「高等職業訓練促進給付金のご案内」</a>、貸付の額と条件は同庁「就業支援」の資料（いずれも2026年12月23日確認）
             </p>
           </div>
         </div>
@@ -287,7 +311,34 @@ export default function ArticlePage() {
           <div className="rounded-xl p-6 mt-6 bg-white" style={{ border: "2px solid #7c3a55" }}>
             <h3 className="text-base font-bold mb-3" style={{ color: "#7c3a55" }}>オンライン（通信制・eラーニング）の講座は対象になる？</h3>
             <p className="text-sm text-text-light leading-relaxed mb-3">
-              こども家庭庁の公式案内には、通信制・オンライン講座の扱いについての記載はありません。自治体の案内では「原則は通学制、通信制は事情により認められる場合がある」という書き方が多く、条件も自治体ごとに異なります。
+              講座が<strong>生配信（双方向）か、録画やeラーニング中心か</strong>で扱いが分かれます。国が自治体に向けて出している通知では、次のように整理されています。
+            </p>
+            <div className="overflow-x-auto mb-4">
+              <table className="w-full text-sm border-collapse">
+                <thead>
+                  <tr style={{ backgroundColor: "#efe3d8" }}>
+                    <th className="border px-4 py-3 text-left" style={{ borderColor: "#d9c7b8" }}>講座の形式</th>
+                    <th className="border px-4 py-3 text-left" style={{ borderColor: "#d9c7b8" }}>国の通知での扱い</th>
+                  </tr>
+                </thead>
+                <tbody className="text-text-light">
+                  <tr>
+                    <td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}>通学、または同時かつ双方向のオンライン学習（両方の組み合わせも可）</td>
+                    <td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}>原則の修業形態</td>
+                  </tr>
+                  <tr>
+                    <td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}>録画映像などを使うeラーニングを含む通信制の講座</td>
+                    <td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}>「特にやむを得ない場合に認める」</td>
+                  </tr>
+                  <tr>
+                    <td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}>通学・双方向オンラインの講座に、eラーニングを補足的に組み込むもの</td>
+                    <td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}>「差し支えない」</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p className="text-sm text-text-light leading-relaxed mb-3">
+              通知は自治体に対して、離職するリスクを負えない方や、養成機関が遠く通学が困難な方の生活実態に応じ、柔軟な形の修学機会を確保するよう配慮も求めています。実際の条件は自治体ごとに異なり、案内には次のように書かれています。
             </p>
             <ul className="space-y-2 text-sm text-text-light list-disc pl-5">
               <li><strong>さいたま市：</strong>「養成機関が遠隔地にあるため通学が困難な場合など、特にやむを得ない場合や、働きながら資格取得を目指す場合は通信制の利用も可」</li>
@@ -296,10 +347,10 @@ export default function ArticlePage() {
               <li><strong>川崎市：</strong>「eラーニングのみの講座、通信制の講座の一部は、条件により対象とならない場合があります。」</li>
             </ul>
             <p className="text-sm text-text-light leading-relaxed mt-3">
-              オンラインで受講したい場合は、申し込む前に「通信制（オンライン）でも対象になるか」「どの事情なら認められるか」をお住まいの自治体の窓口で確認してください。
+              オンラインで受講したい場合は、講座が双方向の授業か録画中心かをスクールに確かめたうえで、申し込む前に「この形式でも対象になるか」「どの事情なら認められるか」をお住まいの自治体の窓口で確認してください。
             </p>
             <p className="text-xs text-text-light mt-3">
-              出典: <a href="https://www.city.saitama.lg.jp/002/003/005/p005138.html" target="_blank" rel="noopener noreferrer" className="underline" style={{ color: "#7c3a55" }}>さいたま市「ひとり親家庭高等職業訓練促進給付金」</a>／<a href="https://www.city.sagamihara.kanagawa.jp/kosodate/1026602/kosodate/1026606/1017783/1018467.html" target="_blank" rel="noopener noreferrer" className="underline" style={{ color: "#7c3a55" }}>相模原市「高等職業訓練促進給付金等」</a>／<a href="https://kosodate-machida.tokyo.jp/soshiki/4/5/7/1185.html" target="_blank" rel="noopener noreferrer" className="underline" style={{ color: "#7c3a55" }}>町田市「ひとり親家庭高等職業訓練促進給付金制度」</a>／<a href="https://www.city.kawasaki.jp/450/page/0000030511.html" target="_blank" rel="noopener noreferrer" className="underline" style={{ color: "#7c3a55" }}>川崎市「川崎市高等職業訓練促進給付金等事業」</a>（いずれも2026年11月13日確認）
+              出典: <a href="https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/9fbf19f3-d3c5-4443-b680-98497e78cc30/f5a87cf9/20241008_policies_hitori-oya_jiritsu-shien-kyuufukin_07.pdf" target="_blank" rel="noopener noreferrer" className="underline" style={{ color: "#7c3a55" }}>「母子家庭自立支援給付金及び父子家庭自立支援給付金事業の円滑な運営について」（令和6年8月30日改正・こども家庭庁掲載PDF）</a>（2026年12月23日確認）／<a href="https://www.city.saitama.lg.jp/002/003/005/p005138.html" target="_blank" rel="noopener noreferrer" className="underline" style={{ color: "#7c3a55" }}>さいたま市「ひとり親家庭高等職業訓練促進給付金」</a>／<a href="https://www.city.sagamihara.kanagawa.jp/kosodate/1026602/kosodate/1026606/1017783/1018467.html" target="_blank" rel="noopener noreferrer" className="underline" style={{ color: "#7c3a55" }}>相模原市「高等職業訓練促進給付金等」</a>／<a href="https://kosodate-machida.tokyo.jp/soshiki/4/5/7/1185.html" target="_blank" rel="noopener noreferrer" className="underline" style={{ color: "#7c3a55" }}>町田市「ひとり親家庭高等職業訓練促進給付金制度」</a>／<a href="https://www.city.kawasaki.jp/450/page/0000030511.html" target="_blank" rel="noopener noreferrer" className="underline" style={{ color: "#7c3a55" }}>川崎市「川崎市高等職業訓練促進給付金等事業」</a>（4市は2026年11月13日確認）
             </p>
           </div>
           <div className="rounded-xl p-6 mt-6 bg-white" style={{ border: "2px solid #c15f47" }}>
@@ -530,6 +581,8 @@ export default function ArticlePage() {
           <ul className="space-y-2 text-sm text-text-light">
             <li>出典: こども家庭庁「高等職業訓練促進給付金のご案内」 <a href="https://www.cfa.go.jp/policies/hitori-oya/syokugyou-kunren/" target="_blank" rel="noopener noreferrer" className="underline" style={{ color: "#7c3a55" }}>https://www.cfa.go.jp/policies/hitori-oya/syokugyou-kunren/</a>（2026年7月参照）</li>
             <li>出典: こども家庭庁「母子家庭自立支援給付金及び父子家庭自立支援給付金事業について」 <a href="https://www.cfa.go.jp/policies/hitori-oya/jiritsu-shien-kyuufukin/" target="_blank" rel="noopener noreferrer" className="underline" style={{ color: "#7c3a55" }}>https://www.cfa.go.jp/policies/hitori-oya/jiritsu-shien-kyuufukin/</a>（2026年7月参照）</li>
+            <li>出典: <a href="https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/9fbf19f3-d3c5-4443-b680-98497e78cc30/f5a87cf9/20241008_policies_hitori-oya_jiritsu-shien-kyuufukin_07.pdf" target="_blank" rel="noopener noreferrer" className="underline" style={{ color: "#7c3a55" }}>「母子家庭自立支援給付金及び父子家庭自立支援給付金事業の円滑な運営について」（令和6年8月30日改正・PDF）</a>（2026年12月23日確認）</li>
+            <li>出典: <a href="https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/0a870592-1814-4b21-bf56-16f06080c594/4fe6eaff/20260423_policies_hitori-oya_106.pdf" target="_blank" rel="noopener noreferrer" className="underline" style={{ color: "#7c3a55" }}>こども家庭庁「就業支援」（PDF）</a>（2026年12月23日確認）</li>
             <li>参考: 厚生労働省「教育訓練給付制度」 <a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/jinzaikaihatsu/kyouiku.html" target="_blank" rel="noopener noreferrer" className="underline" style={{ color: "#7c3a55" }}>https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/jinzaikaihatsu/kyouiku.html</a>（2026年7月参照）</li>
             <li>参考: 厚生労働省「求職者支援制度のご案内」 <a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/koyou/kyushokusha_shien/index.html" target="_blank" rel="noopener noreferrer" className="underline" style={{ color: "#7c3a55" }}>https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/koyou/kyushokusha_shien/index.html</a>（2026年7月参照）</li>
           </ul>
