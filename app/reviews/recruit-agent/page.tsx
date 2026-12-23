@@ -465,7 +465,8 @@ export default function RecruitAgentReviewPage() {
         <div className="mx-auto max-w-4xl px-4 text-center">
           <h2 className="text-2xl font-bold mb-4">リクルートエージェントで大手企業への転職を</h2>
           <p className="text-text-light mb-6">業界No.1の求人数で、あなたの理想の企業がきっと見つかります。まずは無料相談から。</p>
-          <a href="https://www.r-agent.com/" target="_blank" rel="noopener noreferrer" className="btn-cta">リクルートエージェントに無料相談する</a>
+          <a href="https://www.tcs-asp.net/alink?AC=C139536&LC=RCTC2&SQ=58&isq=100" title="" target="_blank" rel="sponsored noopener" className="btn-cta">リクルートエージェントに無料相談する</a>
+          <p className="mt-3 text-xs text-text-light">PR（アフィリエイト広告）・リクルートエージェント公式サイトへ移動します</p>
         </div>
       </section>
     </>
