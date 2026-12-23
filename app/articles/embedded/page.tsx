@@ -4,12 +4,12 @@ import Breadcrumb from "../../components/Breadcrumb";
 export const metadata: Metadata = {
   title: "女性組み込み・IoTエンジニア転職ガイド｜年収・必要スキル・未経験からの道",
   description:
-    "女性組み込み・IoTエンジニアの転職ガイド。平均年収約557万円（20代約450万〜50代約730万）や必要なC/C++・マイコン・RTOSスキル、未経験からのロードマップ、車載・IoTで伸びる求人動向、キャリアパスを実データで解説。長く働きやすい理由とおすすめ転職エージェントも紹介します。",
+    "女性組み込み・IoTエンジニアの転職ガイド。平均年収約557万円（20代約450万〜50代約730万）や必要なC/C++・マイコン・RTOSスキル、未経験からのロードマップ、車載・IoTで伸びる求人動向、キャリアパスを解説。長く働きやすい理由とおすすめ転職エージェントも紹介します。",
   alternates: { canonical: "/articles/embedded/" },
   openGraph: { images: ["/og-default.png"],
     title: "女性組み込み・IoTエンジニア転職ガイド｜年収・必要スキル・未経験からの道",
     description:
-      "女性組み込み・IoTエンジニアの年収・必要スキル・未経験からのロードマップ・求人動向・キャリアパスを実データで解説。",
+      "女性組み込み・IoTエンジニアの年収・必要スキル・未経験からのロードマップ・求人動向・キャリアパスを解説。",
     url: "https://women-engineer.com/articles/embedded/",
     type: "article",
     siteName: "CareeHUB for woman",
@@ -22,7 +22,7 @@ const structuredData = {
   "@type": "Article",
   headline: "女性組み込み・IoTエンジニア転職ガイド｜年収・必要スキル・未経験からの道",
   datePublished: "2026-06-10",
-  dateModified: "2026-10-23",
+  dateModified: "2026-12-23",
   author: {
     "@type": "Organization",
     name: "CareeHUB for woman",
@@ -34,7 +34,7 @@ const structuredData = {
     url: "https://women-engineer.com",
   },
   description:
-    "女性組み込み・IoTエンジニアの年収・必要スキル・未経験からのロードマップ・求人動向・キャリアパスを実データで解説。",
+    "女性組み込み・IoTエンジニアの年収・必要スキル・未経験からのロードマップ・求人動向・キャリアパスを解説。",
   mainEntityOfPage: {
     "@type": "WebPage",
     "@id": "https://women-engineer.com/articles/embedded/",
@@ -50,7 +50,7 @@ const faqData = {
       name: "女性組み込みエンジニアの平均年収はいくらですか？",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "厚生労働省の職業情報提供サイトjob tagによると、組み込みエンジニア（システムエンジニア・組込み/IoT）の平均年収は約557.6万円で、日本全体の平均458万円より高めです。年代別では20代後半で約454万円、30代前半で約510万円、30代後半で約600万円、ピークの50代後半で約730万円が目安です。車載（CASE/SDV）や半導体分野は需要が高く給与に反映されやすく、フリーランスの平均月単価は約60万円（年収換算700万円前後）、月80万円超の高単価案件もあります。性別による給与差はスキルと経験で埋められる職種なので、エージェント経由の年収交渉が有効です。",
+        text: "厚生労働省の職業情報提供サイトjob tagによると、組み込みエンジニア（システムエンジニア・組込み/IoT）の平均年収は約557.6万円で、日本全体の平均458万円より高めです。年代別では20代後半で約454万円、30代前半で約510万円、30代後半で約600万円、ピークの50代後半で約730万円が目安です。車載（CASE/SDV）や半導体分野は需要が高く給与に反映されやすく、フリーランスの平均月単価は約60万円（年収換算700万円前後）、月80万円超の高単価案件もあります。提示額に迷うときは、エージェント経由で年収交渉を依頼する方法もあります。",
       },
     },
     {
@@ -66,7 +66,7 @@ const faqData = {
       name: "組み込みエンジニアの将来性は？オワコンではないですか？",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "将来性は高い職種です。日本の組み込みシステム市場は2027年度まで年平均5.3%で成長予測、IoT市場は2023年の約6.5兆円から2028年に約9.5兆円へ拡大すると見込まれます。EV化・SDV・CASEで車載の需要が急増し、半導体・防衛・IoT家電でも人材不足が深刻です。組み込みソフト開発企業の約68%が「人材の確保・強化」を課題に挙げており、特に若手が不足しています。AIに置き換わりにくいハードウェア連携の専門性があるため、安定して長く働ける領域です。",
+        text: "将来性は高い職種です。日本の組み込みシステム市場は2027年度まで年平均5.3%で成長予測、IoT市場は2023年の約6.5兆円から2028年に約9.5兆円へ拡大すると見込まれます。EV化・SDV・CASEで車載の需要が急増し、半導体・防衛・IoT家電でも人材不足が深刻です。IPAの調査（2023年6月公開）では、組込み/IoT関連企業の68%が「人材の確保・強化」を課題として「当てはまる」と回答しており、特に若手が不足しています。AIに置き換わりにくいハードウェア連携の専門性があるため、安定して長く働ける領域です。",
       },
     },
     {
@@ -139,10 +139,10 @@ export default function ArticlePage() {
             <h1 className="mt-4 text-3xl font-bold leading-tight md:text-4xl">
               女性組み込み・IoTエンジニア転職ガイド
               <span className="block text-lg font-medium text-text-light mt-2 md:text-xl">
-                年収・必要スキル・未経験からの道のりを実データで解説
+                年収・必要スキル・未経験からの道のりを解説
               </span>
             </h1>
-            <p className="mt-4 text-text-light">最終更新: 2026年7月9日</p>
+            <p className="mt-4 text-text-light">最終更新: 2026年12月23日</p>
           </div>
         </div>
       </section>
@@ -217,7 +217,7 @@ export default function ArticlePage() {
             </div>
             <div className="rounded-xl border bg-white p-6" style={{ borderColor: "#d9c7b8" }}>
               <h3 className="text-lg font-bold mb-3" style={{ color: "#7c3a55" }}>3. 慢性的な人材不足で需要が高い</h3>
-              <p className="text-text-light text-sm leading-relaxed">組み込みソフト開発企業の約68%が「人材の確保・強化」を課題に挙げる超売り手市場。求人が多いほど「働きやすい会社」を選びやすく、条件交渉の余地も大きくなります。</p>
+              <p className="text-text-light text-sm leading-relaxed">IPAの調査では、組込み/IoT関連企業の68%が「人材の確保・強化」を課題として「当てはまる」と回答しています（2023年6月公開）。求人が多いほど「働きやすい会社」を選びやすく、条件交渉の余地も大きくなります。</p>
             </div>
             <div className="rounded-xl border bg-white p-6" style={{ borderColor: "#d9c7b8" }}>
               <h3 className="text-lg font-bold mb-3" style={{ color: "#7c3a55" }}>4. ファーム設計中心ならリモートも可能</h3>
@@ -323,12 +323,35 @@ export default function ArticlePage() {
           <h2 className="text-2xl font-bold mb-6">求人動向と将来性</h2>
           <div className="space-y-4 text-text-light leading-relaxed">
             <p>
-              組み込みエンジニアは製造業全体で需要が急増しており、他職種に比べても転職しやすい<strong>「超売り手市場」</strong>が続いています。組み込みソフト開発企業の約68%が「人材の確保・強化」を課題に挙げ、特に若手人材の不足が深刻です。日本の組み込みシステム市場は2027年度まで年平均5.3%で成長予測、IoT市場は2023年の約6.5兆円から2028年には約9.5兆円へ拡大する見込みです。
+              組み込みエンジニアは製造業全体で需要が急増しており、他職種に比べても転職しやすい<strong>「超売り手市場」</strong>が続いています。IPAの調査（2023年6月公開）では、組込み/IoT関連企業の68%が「人材の確保・強化」を課題として「当てはまる」と回答しています。日本の組み込みシステム市場は2027年度まで年平均5.3%で成長予測、IoT市場は2023年の約6.5兆円から2028年には約9.5兆円へ拡大する見込みです。
             </p>
             <p>
               特に伸びているのは、<strong>車載分野（EV化・SDV・CASEへの対応で求人ニーズが給与にも反映）</strong>と、<strong>IoT・スマート家電・エッジAI領域</strong>。半導体・防衛分野でもニーズが高い水準です。「組み込みはオワコン」という声もありますが、ハードウェアとの連携はAIに置き換わりにくく、専門性の高さゆえに人材供給が追いつかない――つまり長く安定して働ける将来性の高い職種です。
             </p>
           </div>
+          <h3 id="ipa-jinzai" className="mt-10 mb-3 text-xl font-bold" style={{ color: "#7c3a55" }}>企業が確保・強化したい技術者はどの職種か（IPA調査）</h3>
+          <p className="text-text-light leading-relaxed">
+            IPA（情報処理推進機構）が組込み/IoT関連の企業に「確保・強化したい人材」を聞いた結果のうち、技術職の主な項目です。設計を担う技術者を求める企業が最も多く、実装、AI活用と続きます。応募先がどの工程の技術者を求めているかを確かめるときの目安になります。
+          </p>
+          <div className="mt-4 overflow-x-auto rounded-xl border bg-white" style={{ borderColor: "#d9c7b8" }}>
+            <table className="w-full min-w-[480px] text-left text-sm">
+              <thead style={{ backgroundColor: "#f0e7dd" }}>
+                <tr><th className="px-4 py-3">人材の種類</th><th className="px-4 py-3">最優先で確保・強化したい</th><th className="px-4 py-3">確保・強化したい</th></tr>
+              </thead>
+              <tbody>
+                <tr className="border-t" style={{ borderColor: "#d9c7b8" }}><td className="px-4 py-3 font-bold">設計技術者</td><td className="px-4 py-3">18%</td><td className="px-4 py-3">51%</td></tr>
+                <tr className="border-t" style={{ borderColor: "#d9c7b8" }}><td className="px-4 py-3 font-bold">実装技術者</td><td className="px-4 py-3">11%</td><td className="px-4 py-3">44%</td></tr>
+                <tr className="border-t" style={{ borderColor: "#d9c7b8" }}><td className="px-4 py-3 font-bold">AI活用技術者</td><td className="px-4 py-3">11%</td><td className="px-4 py-3">41%</td></tr>
+                <tr className="border-t" style={{ borderColor: "#d9c7b8" }}><td className="px-4 py-3 font-bold">セーフティ／セキュリティ技術者</td><td className="px-4 py-3">8%</td><td className="px-4 py-3">42%</td></tr>
+                <tr className="border-t" style={{ borderColor: "#d9c7b8" }}><td className="px-4 py-3 font-bold">品質管理技術者</td><td className="px-4 py-3">6%</td><td className="px-4 py-3">40%</td></tr>
+                <tr className="border-t" style={{ borderColor: "#d9c7b8" }}><td className="px-4 py-3 font-bold">検証技術者</td><td className="px-4 py-3">6%</td><td className="px-4 py-3">36%</td></tr>
+                <tr className="border-t" style={{ borderColor: "#d9c7b8" }}><td className="px-4 py-3 font-bold">モデルベース開発技術者（MATLAB/Simulink）</td><td className="px-4 py-3">4%</td><td className="px-4 py-3">19%</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="mt-3 text-xs text-text-light leading-relaxed">
+            出典：<a href="https://www.ipa.go.jp/digital/software-survey/kumikomi/kumikomi-iot2022.html" target="_blank" rel="noopener noreferrer" className="underline" style={{ color: "#7c3a55" }}>IPA「組込み/IoTに関する動向調査」調査結果</a>（2023年6月12日公開・Q23、項目ごとの回答数は903〜976社・2026年12月23日確認）。製品を利用する企業を含む回答で、女性に限った集計ではありません。
+          </p>
         </div>
       </section>
 

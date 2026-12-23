@@ -4,12 +4,12 @@ import Breadcrumb from "../../components/Breadcrumb";
 export const metadata: Metadata = {
   title: "女性セキュリティエンジニア転職ガイド｜年収・資格・未経験からの道",
   description:
-    "女性セキュリティエンジニアの転職ガイド。平均年収（20代後半445万〜40代620万・全体600万前後）や脆弱性診断・SOC・CSIRTなどの仕事内容、情報処理安全確保支援士やCISSPなど必要資格、未経験ロードマップ、需要・将来性、キャリアパスを実データで解説。長く働きやすい理由とおすすめ転職エージェントも紹介。",
+    "女性セキュリティエンジニアの転職ガイド。平均年収（20代後半445万〜40代620万・全体600万前後）や脆弱性診断・SOC・CSIRTなどの仕事内容、情報処理安全確保支援士やCISSPなど必要資格、未経験ロードマップ、需要・将来性、キャリアパスを解説。長く働きやすい理由とおすすめ転職エージェントも紹介。",
   alternates: { canonical: "/articles/security/" },
   openGraph: { images: ["/og-default.png"],
     title: "女性セキュリティエンジニア転職ガイド｜年収・資格・未経験からの道",
     description:
-      "女性セキュリティエンジニアの年収・必要資格・未経験からのロードマップ・需要・キャリアパスを実データで解説。",
+      "女性セキュリティエンジニアの年収・必要資格・未経験からのロードマップ・需要・キャリアパスを解説。",
     url: "https://women-engineer.com/articles/security/",
     type: "article",
     siteName: "CareeHUB for woman",
@@ -22,7 +22,7 @@ const structuredData = {
   "@type": "Article",
   headline: "女性セキュリティエンジニア転職ガイド｜年収・資格・未経験からの道",
   datePublished: "2026-06-10",
-  dateModified: "2026-10-23",
+  dateModified: "2026-12-23",
   author: {
     "@type": "Organization",
     name: "CareeHUB for woman",
@@ -34,7 +34,7 @@ const structuredData = {
     url: "https://women-engineer.com",
   },
   description:
-    "女性セキュリティエンジニアの年収・必要資格・未経験からのロードマップ・需要・キャリアパスを実データで解説。",
+    "女性セキュリティエンジニアの年収・必要資格・未経験からのロードマップ・需要・キャリアパスを解説。",
   mainEntityOfPage: {
     "@type": "WebPage",
     "@id": "https://women-engineer.com/articles/security/",
@@ -47,10 +47,18 @@ const faqData = {
   mainEntity: [
     {
       "@type": "Question",
+      name: "セキュリティ分野で働く女性の割合はどのくらいですか？",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "国際的な資格団体ISC2は、セキュリティ業界で働く女性の割合を20〜25%と推計しています（2024年4月公表・世界の数値）。回答者の職場のセキュリティチームに占める女性は平均23%、30歳未満の回答者に占める女性は26%でした。日本だけの割合ではない点にご注意ください。",
+      },
+    },
+    {
+      "@type": "Question",
       name: "女性セキュリティエンジニアの平均年収はいくらですか？",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "セキュリティエンジニア全体の平均年収はおよそ600万円前後で、ITエンジニアの中でも高めの水準です。年代別では20代後半で約445万円、30代で約530万円、40代で約620万円が目安。さらにセキュリティマネージャーやCISO（最高情報セキュリティ責任者）クラスでは1,000万円超も狙えます。フリーランスでは月単価の平均が約66万円（年収換算790万円前後）で、PE-BANKの案件は月70万〜120万円、ペネトレーションテストなど高度な案件では月150万〜200万円に達するものもあります。給与はスキルと資格で決まる職種で、性別差は実力で埋められます。",
+        text: "セキュリティエンジニア全体の平均年収はおよそ600万円前後で、ITエンジニアの中でも高めの水準です。年代別では20代後半で約445万円、30代で約530万円、40代で約620万円が目安。さらにセキュリティマネージャーやCISO（最高情報セキュリティ責任者）クラスでは1,000万円超も狙えます。フリーランスでは月単価の平均が約66万円（年収換算790万円前後）で、PE-BANKの案件は月70万〜120万円、ペネトレーションテストなど高度な案件では月150万〜200万円に達するものもあります。",
       },
     },
     {
@@ -139,10 +147,10 @@ export default function ArticlePage() {
             <h1 className="mt-4 text-3xl font-bold leading-tight md:text-4xl">
               女性セキュリティエンジニア転職ガイド
               <span className="block text-lg font-medium text-text-light mt-2 md:text-xl">
-                年収・必要資格・未経験からの道のりを実データで解説
+                年収・必要資格・未経験からの道のりを解説
               </span>
             </h1>
-            <p className="mt-4 text-text-light">最終更新: 2026年7月9日</p>
+            <p className="mt-4 text-text-light">最終更新: 2026年12月23日</p>
           </div>
         </div>
       </section>
@@ -155,6 +163,7 @@ export default function ArticlePage() {
             <ol className="space-y-2 text-sm">
               <li><a href="#sec1" className="hover:underline" style={{ color: "#7c3a55" }}>1. セキュリティエンジニアとは（仕事内容）</a></li>
               <li><a href="#sec2" className="hover:underline" style={{ color: "#7c3a55" }}>2. 女性がセキュリティで長く働きやすい理由</a></li>
+              <li><a href="#josei-wariai" className="hover:underline" style={{ color: "#7c3a55" }}>　└ 女性の割合と、女性向けのコミュニティ</a></li>
               <li><a href="#sec3" className="hover:underline" style={{ color: "#7c3a55" }}>3. 必要なスキルと資格</a></li>
               <li><a href="#sec4" className="hover:underline" style={{ color: "#7c3a55" }}>4. セキュリティの年収相場（年代別）</a></li>
               <li><a href="#sec5" className="hover:underline" style={{ color: "#7c3a55" }}>5. 求人動向と将来性</a></li>
@@ -224,6 +233,34 @@ export default function ArticlePage() {
               <p className="text-text-light text-sm leading-relaxed">平均年収はITエンジニアの中でも高め（全体約600万円前後）。国内セキュリティ市場は2027年まで年平均7.2％成長見込みで、長く稼げる安定したキャリアを築けます。</p>
             </div>
           </div>
+          <h3 id="josei-wariai" className="mt-10 mb-3 text-xl font-bold" style={{ color: "#7c3a55" }}>セキュリティ分野で働く女性の割合は20〜25%（世界の推計）</h3>
+          <div className="space-y-4 text-text-light leading-relaxed">
+            <p>
+              セキュリティの国際的な資格団体ISC2は、業界で働く女性の割合を<strong>20〜25%</strong>と推計しています。回答者の職場のセキュリティチームに占める女性は平均23%で、女性が1人もいないと答えた人は11%でした。30歳未満の回答者では女性が26%を占め、若い世代ほど割合が高くなっています。
+            </p>
+            <p>
+              同じ調査では、女性の平均給与が10万9,609ドル、男性が11万5,003ドルで、約5,400ドルの差も報告されています。応募時は、提示額の根拠（等級・評価基準）と、チームに女性が在籍しているかを確認しておくと判断しやすくなります。
+            </p>
+            <p className="text-xs">
+              出典：<a href="https://www.isc2.org/Insights/2024/04/Women-in-Cybersecurity-Report-Women-in-the-Profession" target="_blank" rel="noopener noreferrer" className="underline" style={{ color: "#7c3a55" }}>ISC2「Women in the Profession」</a>（2024年4月・英語）、<a href="https://prtimes.jp/main/html/rd/p/000000022.000103584.html" target="_blank" rel="noopener noreferrer" className="underline" style={{ color: "#7c3a55" }}>ISC2のプレスリリース（日本語）</a>（いずれも2026年12月23日確認）。世界各国の回答をまとめた数値で、日本だけの割合ではありません。
+            </p>
+          </div>
+          <h3 className="mt-10 mb-3 text-xl font-bold" style={{ color: "#7c3a55" }}>女性向けのコミュニティと、育休から復帰した人の公開事例</h3>
+          <div className="grid gap-6 md:grid-cols-3">
+            <div className="rounded-xl border bg-white p-6" style={{ borderColor: "#d9c7b8" }}>
+              <h4 className="mb-2 font-bold">CTF for GIRLS</h4>
+              <p className="text-sm text-text-light leading-relaxed">情報セキュリティ技術に興味がある女性を対象にしたコミュニティです。女性同士で技術を教え合うワークショップを開いており、2026年12月12日には第27回（ペネトレーションテスト分野）が案内されていました。<a href="http://girls.seccon.jp/" target="_blank" rel="noopener noreferrer" className="underline" style={{ color: "#7c3a55" }}>公式サイト</a></p>
+            </div>
+            <div className="rounded-xl border bg-white p-6" style={{ borderColor: "#d9c7b8" }}>
+              <h4 className="mb-2 font-bold">J-WISE</h4>
+              <p className="text-sm text-text-light leading-relaxed">ISC2 Japan Chapterのワーキンググループです。日本の情報セキュリティ分野における女性の活躍推進を目的とし、イベントのほか、女性のメンターと3か月間1対1で話すメンタリングプログラム（2025年）を案内しています。<a href="https://sites.google.com/isc2chapter.jp/jwise/" target="_blank" rel="noopener noreferrer" className="underline" style={{ color: "#7c3a55" }}>公式ページ</a></p>
+            </div>
+            <div className="rounded-xl border bg-white p-6" style={{ borderColor: "#d9c7b8" }}>
+              <h4 className="mb-2 font-bold">NECの技術者による公開記事</h4>
+              <p className="text-sm text-text-light leading-relaxed">2回の産休・育休を経て課長職を務めるセキュリティ技術者が、復職までの準備や資格の維持について書いた記事です。1社の1人の例ですが、復帰後の働き方を具体的に知ることができます。<a href="https://group.nec/jp/ja/solutions/cybersecurity/blog/230901" target="_blank" rel="noopener noreferrer" className="underline" style={{ color: "#7c3a55" }}>NECセキュリティブログ</a></p>
+            </div>
+          </div>
+          <p className="mt-3 text-xs text-text-light">各ページの内容は2026年12月23日に確認しました。開催日程や募集の有無は公式サイトでご確認ください。</p>
         </div>
       </section>
 
