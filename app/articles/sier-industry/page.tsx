@@ -557,7 +557,7 @@ export default function SierIndustryPage() {
                 name: "リクルートエージェント",
                 badge: "最大手",
                 color: "#c15f47",
-                desc: "転職支援実績No.1のエージェント。大手SIerとの太いパイプがあり、非公開求人も多数。幅広い業界知識を持つアドバイザーが、SIer各社の特徴を詳しく教えてくれる。",
+                desc: "全業界・全職種を扱う総合型。公式サイトの求人数は公開約72万件・非公開約24万件（2026年11月30日時点）。SIerと事業会社の社内SEを並べて比べたい人に向いている。",
                 link: "/reviews/recruit-agent/",
               },
             ].map((agent, i) => (

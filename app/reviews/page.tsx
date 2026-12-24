@@ -41,7 +41,7 @@ const groups = [
     title: "総合型",
     desc: "求人数の多さと幅広い選択肢が強み。IT以外も含めて比較したい方向け。",
     items: [
-      { href: "/reviews/recruit-agent/", name: "リクルートエージェント", note: "非公開含む約100万件の求人規模" },
+      { href: "/reviews/recruit-agent/", name: "リクルートエージェント", note: "公開約72万件・非公開約24万件の総合型" },
       { href: "/reviews/doda/", name: "doda", note: "エージェントとサイトの両機能を持つ総合型" },
       { href: "/reviews/workport/", name: "ワークポート", note: "未経験支援に実績。東京都の女性向け育成事業も受託" },
     ],

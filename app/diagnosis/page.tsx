@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumb from "../components/Breadcrumb";
 import Diagnosis from "./Diagnosis";
+import { AGENTS, QUESTIONS, type Key } from "./data";
 
 export const metadata: Metadata = {
   title: "女性エンジニア向け転職エージェント診断｜8つの質問で無料診断【2026年】",
@@ -18,6 +19,11 @@ export const metadata: Metadata = {
 };
 
 const faqs = [
+  {
+    question: "転職エージェント診断の結果はどう決まりますか？",
+    answer:
+      "8つの質問の回答ごとに、合う会社へ1〜2点を加え、合計点が最も高い会社を1社目、次に高い会社を2社目の候補として表示します。どの回答で何点が入るかは、このページの「診断の点数の付け方」ですべて公開しています。",
+  },
   {
     question: "エージェント診断は無料ですか？",
     answer:
@@ -50,12 +56,23 @@ const agents = [
   { name: "type女性の転職エージェント", tag: "女性の転職支援に長年の実績", href: "/reviews/type-woman/" },
   { name: "レバテックキャリア", tag: "IT・Web特化で専門性が高い", href: "/reviews/levtech/" },
   { name: "ReWorks", tag: "フルリモート求人に特化", href: "/reviews/reworks/" },
-  { name: "リクルートエージェント", tag: "業界最大手・求人数No.1級", href: "/reviews/recruit-agent/" },
+  { name: "リクルートエージェント", tag: "全業界・全職種の総合型", href: "/reviews/recruit-agent/" },
   { name: "doda", tag: "求人数トップクラスの総合型", href: "/reviews/doda/" },
   { name: "Geekly", tag: "IT・Web・ゲーム業界に特化", href: "/reviews/geekly/" },
   { name: "Green", tag: "IT業界のカジュアル転職", href: "/reviews/green/" },
   { name: "テックゴー（TechGo）", tag: "年収交渉に強いIT特化型", href: "/reviews/techgo/" },
 ];
+
+// 診断本体の集計順（同点のときに先に表示される順）と同じ
+const ORDER: Key[] = ["workport", "reworks", "typewoman", "levtech", "recruit", "doda", "geekly", "green", "techgo"];
+
+// 会社ごとに「どの回答で何点入るか」をまとめる（診断本体と同じデータから作る）
+const scoreTable = ORDER.map((key) => ({
+  key,
+  picks: QUESTIONS.flatMap((q) =>
+    q.options.filter((o) => o.scores[key]).map((o) => ({ label: o.label, point: o.scores[key] as number }))
+  ),
+}));
 
 export default function DiagnosisPage() {
   return (
@@ -81,7 +98,7 @@ export default function DiagnosisPage() {
             を無料診断
           </h1>
           <p className="mt-4 text-text-light leading-relaxed">
-            8つの質問に答えるだけ。女性エンジニアに人気の9社から、あなたの状況・希望に合った1社を無料で診断します。登録不要・所要1分。
+            8つの質問に答えるだけ。転職エージェント9社から、あなたの状況・希望に合った1社を無料で診断します。登録不要・所要1分。
           </p>
         </div>
       </section>
@@ -121,6 +138,45 @@ export default function DiagnosisPage() {
               9社の詳しい比較ランキングを見る
             </Link>
           </div>
+        </div>
+      </section>
+
+      {/* 点数の付け方 */}
+      <section id="scoring" className="py-12 md:py-16">
+        <div className="max-w-4xl mx-auto px-4">
+          <h2 className="text-xl md:text-2xl font-bold text-center">診断の点数の付け方</h2>
+          <p className="mt-3 text-sm text-text-light leading-relaxed">
+            回答ごとに下の点数を加え、合計が最も高い会社を表示します。質問に答えなくても、当てはまる項目が多い会社を探す早見表として使えます。合計が同点の場合は、表の上にある会社が先に表示されます。
+          </p>
+          <div className="mt-6 overflow-x-auto">
+            <table className="w-full text-sm border-collapse">
+              <thead>
+                <tr className="bg-[#f7f1ea]">
+                  <th className="p-3 text-left border border-border">転職エージェント</th>
+                  <th className="p-3 text-left border border-border">点数が入る回答（かっこ内は点数）</th>
+                </tr>
+              </thead>
+              <tbody>
+                {scoreTable.map(({ key, picks }) => (
+                  <tr key={key}>
+                    <th className="p-3 text-left align-top border border-border font-bold min-w-[8rem]">
+                      <Link href={AGENTS[key].href} className="text-primary underline">{AGENTS[key].name}</Link>
+                    </th>
+                    <td className="p-3 align-top border border-border text-text-light">
+                      <ul className="space-y-1">
+                        {picks.map((p) => (
+                          <li key={p.label}>{`${p.label}（${p.point}点）`}</li>
+                        ))}
+                      </ul>
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="mt-4 text-xs text-text-light leading-relaxed">
+            点数は、各社の公開情報と特徴をもとに編集部が決めたものです。利用者の満足度や内定率を表す数値ではありません。9社のうち、テックゴーとリクルートエージェントの紹介ページには広告リンクがあります。
+          </p>
         </div>
       </section>
 
