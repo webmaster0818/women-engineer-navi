@@ -57,7 +57,7 @@ const agents = [
   { name: "レバテックキャリア", tag: "IT・Web特化で専門性が高い", href: "/reviews/levtech/" },
   { name: "ReWorks", tag: "フルリモート求人に特化", href: "/reviews/reworks/" },
   { name: "リクルートエージェント", tag: "全業界・全職種の総合型", href: "/reviews/recruit-agent/" },
-  { name: "doda", tag: "求人数トップクラスの総合型", href: "/reviews/doda/" },
+  { name: "doda", tag: "エージェントとサイトを併用できる総合型", href: "/reviews/doda/" },
   { name: "Geekly", tag: "IT・Web・ゲーム業界に特化", href: "/reviews/geekly/" },
   { name: "Green", tag: "IT業界のカジュアル転職", href: "/reviews/green/" },
   { name: "テックゴー（TechGo）", tag: "年収交渉に強いIT特化型", href: "/reviews/techgo/" },

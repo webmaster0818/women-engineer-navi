@@ -28,7 +28,7 @@ const structuredData = {
   headline:
     "type女性の転職エージェントの口コミ・評判｜女性エンジニアへの対応は？",
   datePublished: "2026-04-27",
-  dateModified: "2026-11-21",
+  dateModified: "2026-12-25",
   author: {
     "@type": "Organization",
     name: "CareeHUB for woman",
@@ -167,7 +167,7 @@ export default function TypeWomanReviewPage() {
                   ))}
                 </div>
                 <p className="text-text-light text-sm">
-                  女性の転職支援に25年以上の実績を持つ老舗エージェント。転職・子育て経験を生かしたアドバイザーによる、ライフイベントを考慮したきめ細かなサポートが魅力です。
+                  女性専門の転職エージェント。転職・子育て経験を生かしたアドバイザーによる、ライフイベントを考慮したきめ細かなサポートが魅力です。
                 </p>
               </div>
               <div className="space-y-3">

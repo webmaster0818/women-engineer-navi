@@ -5,12 +5,12 @@ import Breadcrumb from "../../components/Breadcrumb";
 export const metadata: Metadata = {
   title: "dodaの口コミ・評判｜女性エンジニアの転職にdodaは使える？",
   description:
-    "dodaを女性エンジニア目線で検証。総合型・求人数業界2位・Women's Career運営・エンジニア求人も充実など、公式サイトで確認できる情報をもとに解説します。",
+    "dodaを女性エンジニア目線で検証。総合型・エージェントとスカウトと転職サイトの3機能・Woman Career運営・エンジニア求人も充実など、公式サイトで確認できる情報をもとに解説します。",
   keywords: "doda 口コミ, doda 評判, doda 女性, doda エンジニア 転職",
   alternates: { canonical: "/reviews/doda/" },
   openGraph: { images: ["/og-default.png"],
     title: "dodaの口コミ・評判｜女性エンジニアの転職にdodaは使える？",
-    description: "dodaを女性エンジニア目線で検証。求人数業界2位・Women's Career運営の実力を検証。",
+    description: "dodaを女性エンジニア目線で検証。3つの機能とWoman Careerの内容を公式情報で確認。",
     url: "https://women-engineer.com/reviews/doda/",
     type: "article",
     siteName: "CareeHUB for woman",
@@ -23,10 +23,10 @@ const structuredData = {
   "@type": "Article",
   headline: "dodaの口コミ・評判｜女性エンジニアの転職にdodaは使える？",
   datePublished: "2026-04-27",
-  dateModified: "2026-11-21",
+  dateModified: "2026-12-25",
   author: { "@type": "Organization", name: "CareeHUB for woman", url: "https://women-engineer.com" },
   publisher: { "@type": "Organization", name: "CareeHUB for woman", url: "https://women-engineer.com" },
-  description: "dodaを女性エンジニア目線で検証。求人数業界2位・Women's Career運営の実力を検証。",
+  description: "dodaを女性エンジニア目線で検証。3つの機能とWoman Careerの内容を公式情報で確認。",
   mainEntityOfPage: { "@type": "WebPage", "@id": "https://women-engineer.com/reviews/doda/" },
 };
 
@@ -39,7 +39,7 @@ const faqData = {
       name: "dodaは女性エンジニアの転職に向いていますか？",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "はい、dodaは女性エンジニアの転職にも適しています。業界2位の求人数240,000件以上を保有しており、IT・エンジニア系の求人も数万件規模です。Woman Careerという女性向けコンテンツも運営しており、産休育休実績ありやリモートワーク可などの条件で求人を絞り込めます。",
+        text: "はい、dodaは女性エンジニアの転職にも適しています。総合型の転職サービスで、IT・エンジニア系の求人も扱っています。Woman Careerという女性向けコンテンツも運営しており、産休育休実績ありやリモートワーク可などの条件で求人を絞り込めます。",
       },
     },
     {
@@ -115,7 +115,7 @@ export default function DodaReviewPage() {
                   ))}
                 </div>
                 <p className="text-text-light text-sm">
-                  業界2位の圧倒的な求人数を誇る総合型エージェント。エージェント・スカウト・転職サイトの3機能を兼ね備え、自分のペースで転職活動ができます。
+                  総合型の転職サービス。エージェント・スカウト・転職サイトの3機能を兼ね備え、自分のペースで転職活動ができます。
                 </p>
               </div>
               <div className="space-y-3">
@@ -186,7 +186,7 @@ export default function DodaReviewPage() {
           <h2 className="text-2xl font-bold mb-6">dodaとは</h2>
           <div className="space-y-4 text-text-light leading-relaxed">
             <p>
-              dodaは、パーソルキャリア株式会社が運営する業界2位の求人数を誇る総合型転職サービスです。240,000件以上の求人を保有し、IT・エンジニア系だけでも数万件規模の求人があります。エージェントサービス、スカウトサービス、転職サイト機能の3つを1つのプラットフォームで利用できるのが大きな特徴です。
+              dodaは、パーソルキャリア株式会社が運営する総合型の転職サービスです。エージェントサービス、スカウトサービス、転職サイト機能の3つを1つのプラットフォームで利用できるのが大きな特徴です。
             </p>
             <p>
               女性向けの取り組みとして「Woman Career」を運営しており、女性のキャリアに関するコラムやインタビュー記事、転職イベントなどを提供しています。求人検索機能も充実しており、産休育休実績あり・リモートワーク可・フレックスタイム制・女性活躍推進企業などの条件でフィルタリングできます。
@@ -321,7 +321,7 @@ export default function DodaReviewPage() {
               <h3 className="text-lg font-bold mb-4" style={{ color: "#7c3a55" }}>メリット</h3>
               <ul className="space-y-3">
                 {[
-                  "業界2位の求人数240,000件以上を保有し、IT・エンジニア系の求人も数万件規模で充実している",
+                  "幅広い業界・職種の求人を扱い、IT・エンジニア系の求人も探せる",
                   "Woman Careerなど女性向けの転職支援コンテンツが充実しており、産休育休実績でフィルタリングも可能",
                   "エージェント・スカウト・転職サイトの3つの機能を自由に使い分けられ、自分のペースで活動できる",
                 ].map((merit, i) => (
@@ -447,7 +447,7 @@ export default function DodaReviewPage() {
       <section className="py-12" style={{ backgroundColor: "#efe3d8" }}>
         <div className="mx-auto max-w-4xl px-4 text-center">
           <h2 className="text-2xl font-bold mb-4">dodaで理想の転職先を見つけよう</h2>
-          <p className="text-text-light mb-6">業界2位の豊富な求人数で、あなたに最適な企業が見つかります。まずは無料登録から。</p>
+          <p className="text-text-light mb-6">幅広い業界・職種の求人から探せます。利用は無料です。</p>
           <a href="https://doda.jp/" target="_blank" rel="noopener noreferrer" className="btn-cta">dodaに無料登録する</a>
         </div>
       </section>
