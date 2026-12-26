@@ -22,7 +22,7 @@ const structuredData = {
   "@type": "Article",
   headline: "Pythonで女性エンジニア転職｜年収・AI時代の需要・未経験からの道筋【2026年】",
   datePublished: "2026-04-28",
-  dateModified: "2026-10-24",
+  dateModified: "2026-12-26",
   author: { "@type": "Organization", name: "CareeHUB for woman", url: "https://women-engineer.com" },
   publisher: { "@type": "Organization", name: "CareeHUB for woman", url: "https://women-engineer.com" },
   description:
@@ -104,7 +104,7 @@ export default function ArticlePage() {
               Pythonで女性エンジニア転職
               <span className="block text-lg font-medium text-text-light mt-2 md:text-xl">年収・AI時代の需要・未経験からの道筋【2026年】</span>
             </h1>
-            <p className="mt-4 text-text-light">最終更新: 2026年10月24日</p>
+            <p className="mt-4 text-text-light">最終更新: 2026年12月26日</p>
           </div>
         </div>
       </section>
@@ -317,7 +317,7 @@ export default function ArticlePage() {
           <h2 className="text-2xl font-bold mb-6">女性がPythonで働きやすい理由</h2>
           <div className="space-y-4 text-text-light leading-relaxed">
             <p>
-              日本のITエンジニアの女性比率は18.8%（ヒューマンリソシア調査・2023年データ）とまだ少数派ですが、Pythonという言語の特性は、長くキャリアを続けたい女性にとって有利に働く要素が多くあります。
+              日本のITエンジニアの女性比率は19.5%（ヒューマンリソシア調査・2026年3月発表）とまだ少数派ですが、Pythonという言語の特性は、長くキャリアを続けたい女性にとって有利に働く要素が多くあります。
             </p>
           </div>
           <div className="grid gap-6 md:grid-cols-2 mt-6">
@@ -481,7 +481,7 @@ export default function ArticlePage() {
             <li>・出典: TIOBE Index — プログラミング言語人気ランキングでPythonが1位（2026年6月参照）</li>
             <li>・出典: パーソルキャリア「doda転職求人倍率レポート」2026年10月22日発表版 — 2026年9月のエンジニア（IT・通信）の転職求人倍率12.04倍（2026年10月24日参照）</li>
             <li>・出典: 一般社団法人Pythonエンジニア育成推進協会 — Python3エンジニア認定試験の累計受験者数50,990名（2024年2月末時点）、基礎試験合格率76.0%（業務未経験率36.8%）、データ分析試験合格率81.5%・2026年1月5日改定（2026年6月参照）</li>
-            <li>・出典: ヒューマンリソシア「データで見る世界のITエンジニアレポート」— 日本のITエンジニアの女性比率18.8%（2023年データ）（2026年6月参照）</li>
+            <li>・出典: ヒューマンリソシア「IT分野のジェンダーギャップに関するグローバル調査 2025年度版」— 日本のITエンジニアの女性比率19.5%（2026年3月発表）（2026年12月26日確認）</li>
           </ul>
         </div>
       </section>

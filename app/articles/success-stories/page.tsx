@@ -22,7 +22,7 @@ const structuredData = {
   "@type": "Article",
   headline: "女性エンジニアの転職成功パターン分析｜データで見る成功の共通点【2026年】",
   datePublished: "2026-04-27",
-  dateModified: "2026-10-31",
+  dateModified: "2026-12-26",
   author: {
     "@type": "Organization",
     name: "CareeHUB for woman",
@@ -128,7 +128,7 @@ export default function ArticlePage() {
                 データで見る成功の共通点と3つの戦略ルート【2026年】
               </span>
             </h1>
-            <p className="mt-4 text-text-light">最終更新: 2026年10月31日</p>
+            <p className="mt-4 text-text-light">最終更新: 2026年12月26日</p>
           </div>
         </div>
       </section>
@@ -141,7 +141,7 @@ export default function ArticlePage() {
             <ul className="space-y-3 text-sm md:text-base">
               <li className="flex items-start gap-2">
                 <span style={{ color: "#7c3a55" }} className="mt-1 font-bold">&#10003;</span>
-                <span><strong>要素①：追い風の市場を味方につける。</strong>転職者の40.5%が前職より賃金増（減少29.4%）で、「増加−減少」の差+11.1ポイントは2015年以降で最大（厚生労働省「令和6年雇用動向調査」）。エンジニア（IT・通信）の求人倍率は10倍超、女性比率は18.8%で企業は採用を強化中です。</span>
+                <span><strong>要素①：追い風の市場を味方につける。</strong>転職者の40.5%が前職より賃金増（減少29.4%）で、「増加−減少」の差+11.1ポイントは2015年以降で最大（厚生労働省「令和6年雇用動向調査」）。エンジニア（IT・通信）の求人倍率は10倍超、女性比率は19.5%で企業は採用を強化中です。</span>
               </li>
               <li className="flex items-start gap-2">
                 <span style={{ color: "#7c3a55" }} className="mt-1 font-bold">&#10003;</span>
@@ -206,13 +206,13 @@ export default function ArticlePage() {
               <p className="text-xs text-text-light mt-1">全職種平均2.38倍に対し圧倒的な売り手市場</p>
             </div>
             <div className="rounded-xl border p-6 text-center" style={{ borderColor: "#d9c7b8" }}>
-              <p className="text-3xl font-bold" style={{ color: "#7c3a55" }}>18.8%</p>
+              <p className="text-3xl font-bold" style={{ color: "#7c3a55" }}>19.5%</p>
               <p className="text-sm font-bold mt-2">日本のITエンジニア女性比率</p>
-              <p className="text-xs text-text-light mt-1">OECD平均20.6%を下回り、企業は女性採用を強化中</p>
+              <p className="text-xs text-text-light mt-1">OECD平均20.8%を下回り、企業は女性採用を強化中</p>
             </div>
           </div>
           <p className="text-text-light text-sm mt-3">
-            出典: 厚生労働省「令和6年雇用動向調査」、doda「転職者の平均年齢調査【2025年版】」「転職求人倍率レポート（2026年4月）」、ヒューマンリソシア「IT分野のジェンダーギャップに関するグローバル調査」（いずれも2026年6月参照）
+            出典: 厚生労働省「令和6年雇用動向調査」、doda「転職者の平均年齢調査【2025年版】」「転職求人倍率レポート（2026年4月）」、ヒューマンリソシア「IT分野のジェンダーギャップに関するグローバル調査 2025年度版」（2026年12月26日確認）（ほかは2026年6月参照）
           </p>
           <div className="space-y-4 text-text-light leading-relaxed mt-6">
             <p>
@@ -593,7 +593,7 @@ export default function ArticlePage() {
             <li>・出典: doda（パーソルキャリア）「転職求人倍率レポート（2026年4月）」（2026年6月参照）— 全体2.38倍、エンジニア（IT・通信）は10倍超の高水準</li>
             <li>・出典: doda（パーソルキャリア）「平均年収ランキング2025」（2026年6月参照）— 全体429万円、エンジニア（IT/通信）469万円。集計期間2024年9月〜2025年8月・約60万件</li>
             <li>・出典: レバテック「IT人材白書2024」（2026年6月参照）— エンジニア未経験者を「採用している」企業41.6%、「検討中」含め約7割</li>
-            <li>・出典: ヒューマンリソシア「IT分野のジェンダーギャップに関するグローバル調査」（2026年6月参照）— 日本のITエンジニア女性比率18.8%（OECD平均20.6%）</li>
+            <li>・出典: ヒューマンリソシア「IT分野のジェンダーギャップに関するグローバル調査 2025年度版」（2026年12月26日確認）— 日本のITエンジニア女性比率19.5%（OECD平均20.8%）</li>
             <li>・出典: 厚生労働省「令和7年度雇用均等基本調査」（2026年10月31日確認）— 育児休業取得率：女性88.3%</li>
             <li>・出典: 国立社会保障・人口問題研究所「第16回出生動向基本調査」（2026年6月参照）— 第1子出産前後の妻の就業継続率69.5%（2015〜19年出産）</li>
             <li>・出典: 総務省「令和6年通信利用動向調査」（2026年6月参照）— テレワーク導入率：情報通信業94.3%</li>

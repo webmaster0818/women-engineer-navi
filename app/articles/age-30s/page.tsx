@@ -22,7 +22,7 @@ const structuredData = {
   "@type": "Article",
   headline: "30代女性エンジニアの転職ガイド｜年収相場・未経験の現実・両立戦略【2026年】",
   datePublished: "2026-04-27",
-  dateModified: "2026-10-31",
+  dateModified: "2026-12-26",
   author: {
     "@type": "Organization",
     name: "CareeHUB for woman",
@@ -128,7 +128,7 @@ export default function ArticlePage() {
                 年収相場・未経験の現実・両立戦略を実データで解説【2026年】
               </span>
             </h1>
-            <p className="mt-4 text-text-light">最終更新: 2026年10月31日</p>
+            <p className="mt-4 text-text-light">最終更新: 2026年12月26日</p>
           </div>
         </div>
       </section>
@@ -207,17 +207,17 @@ export default function ArticlePage() {
               <p className="text-xs text-text-light mt-1">全職種平均2.38倍に対し圧倒的な売り手市場</p>
             </div>
             <div className="rounded-xl border p-6 text-center" style={{ borderColor: "#d9c7b8" }}>
-              <p className="text-3xl font-bold" style={{ color: "#7c3a55" }}>18.8%</p>
+              <p className="text-3xl font-bold" style={{ color: "#7c3a55" }}>19.5%</p>
               <p className="text-sm font-bold mt-2">日本のITエンジニア女性比率</p>
-              <p className="text-xs text-text-light mt-1">OECD加盟国中17位。企業は女性採用を強化中</p>
+              <p className="text-xs text-text-light mt-1">OECD加盟国中14位。企業は女性採用を強化中</p>
             </div>
           </div>
           <p className="text-text-light text-sm mt-3">
-            出典: 厚生労働省「令和6年雇用動向調査」、doda「転職求人倍率レポート（2026年4月）」、ヒューマンリソシア「IT分野のジェンダーギャップに関するグローバル調査」（いずれも2026年6月参照）
+            出典: 厚生労働省「令和6年雇用動向調査」、doda「転職求人倍率レポート（2026年4月）」、ヒューマンリソシア「IT分野のジェンダーギャップに関するグローバル調査 2025年度版」（2026年12月26日確認）（ほかは2026年6月参照）
           </p>
           <div className="space-y-4 text-text-light leading-relaxed mt-6">
             <p>
-              日本のITエンジニアに占める女性比率は18.8%とまだ2割弱で、OECD平均（20.6%）を下回ります。これは裏を返せば、ダイバーシティ目標を掲げる企業にとって<strong>30代の女性エンジニアは「採りたいのに採れない」希少人材</strong>だということ。実務経験のある30代女性エンジニアは、年収・働き方の両面で条件交渉の余地が大きい立場にあります。
+              日本のITエンジニアに占める女性比率は19.5%とまだ2割弱で、OECD平均（20.8%）を下回ります。これは裏を返せば、ダイバーシティ目標を掲げる企業にとって<strong>30代の女性エンジニアは「採りたいのに採れない」希少人材</strong>だということ。実務経験のある30代女性エンジニアは、年収・働き方の両面で条件交渉の余地が大きい立場にあります。
             </p>
           </div>
         </div>
@@ -549,7 +549,7 @@ export default function ArticlePage() {
             <li>・出典: 厚生労働省「令和7年度雇用均等基本調査」（2026年10月31日確認）— 育児休業取得率：女性88.3%、男性50.9%</li>
             <li>・出典: doda（パーソルキャリア）「平均年収ランキング2025」（2026年6月参照）— 全体429万円、30代454万円（男性510万円・女性393万円）、エンジニア（IT/通信）469万円、IT/通信業種466万円。集計期間2024年9月〜2025年8月・約60万件</li>
             <li>・出典: doda（パーソルキャリア）「転職求人倍率レポート（2026年4月）」（2026年6月参照）— 全体2.38倍、エンジニア（IT・通信）は10倍超の高水準</li>
-            <li>・出典: ヒューマンリソシア「IT分野のジェンダーギャップに関するグローバル調査」（2026年6月参照）— 日本のITエンジニア女性比率18.8%（OECD加盟国中17位、OECD平均20.6%）</li>
+            <li>・出典: ヒューマンリソシア「IT分野のジェンダーギャップに関するグローバル調査 2025年度版」（2026年12月26日確認）— 日本のITエンジニア女性比率19.5%（OECD加盟国中14位、OECD平均20.8%）</li>
             <li>・出典: レバテック「IT人材白書2024」（2026年6月参照）— エンジニア未経験者を「採用している」企業41.6%、「検討中」含め約7割</li>
             <li>・出典: 総務省「令和6年通信利用動向調査」（2026年6月参照）— テレワーク導入率：情報通信業94.3%、企業全体47.3%</li>
             <li>・出典: ウィルオブテック「未経験からエンジニア転職を叶える全知識」（2026年6月参照）— 未経験転職1年目の年収相場300万〜400万円</li>

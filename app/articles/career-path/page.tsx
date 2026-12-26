@@ -22,7 +22,7 @@ const structuredData = {
   "@type": "Article",
   headline: "女性エンジニアのキャリアパス完全マップ｜5つの方向性と年収・選び方【2026年】",
   datePublished: "2026-04-27",
-  dateModified: "2026-10-31",
+  dateModified: "2026-12-26",
   author: {
     "@type": "Organization",
     name: "CareeHUB for woman",
@@ -128,7 +128,7 @@ export default function ArticlePage() {
                 5つの方向性と年収・選び方を実データで解説【2026年】
               </span>
             </h1>
-            <p className="mt-4 text-text-light">最終更新: 2026年10月31日</p>
+            <p className="mt-4 text-text-light">最終更新: 2026年12月26日</p>
           </div>
         </div>
       </section>
@@ -192,7 +192,7 @@ export default function ArticlePage() {
               キャリアパスを考える前提として、まず市場の現在地を数字で押さえてください。dodaの転職求人倍率（2026年4月）は全体で2.38倍に対し、<strong>エンジニア（IT・通信）は10倍超</strong>。1人の求職者に10件以上の求人がある状態が続いており、エンジニアは「選べる側」にいる職種です。
             </p>
             <p>
-              一方で、日本のITエンジニアに占める女性比率は<strong>18.8%</strong>（ヒューマンリソシア調査、OECD平均20.6%）にとどまります。さらに管理職に目を向けると、全産業で課長相当職に占める女性は<strong>13.2%</strong>、部長相当職は<strong>9.2%</strong>（厚生労働省・令和7年度雇用均等基本調査）。つまり「経験のある女性エンジニア」も「マネジメントできる女性人材」も構造的に不足しており、ダイバーシティ目標を掲げる企業との間で需給ギャップが生まれています。
+              一方で、日本のITエンジニアに占める女性比率は<strong>19.5%</strong>（ヒューマンリソシア調査、OECD平均20.8%）にとどまります。さらに管理職に目を向けると、全産業で課長相当職に占める女性は<strong>13.2%</strong>、部長相当職は<strong>9.2%</strong>（厚生労働省・令和7年度雇用均等基本調査）。つまり「経験のある女性エンジニア」も「マネジメントできる女性人材」も構造的に不足しており、ダイバーシティ目標を掲げる企業との間で需給ギャップが生まれています。
             </p>
           </div>
           <div className="grid gap-6 md:grid-cols-3 mt-6">
@@ -202,9 +202,9 @@ export default function ArticlePage() {
               <p className="text-xs text-text-light mt-1">全職種平均2.38倍に対し圧倒的な売り手市場</p>
             </div>
             <div className="rounded-xl border p-6 text-center" style={{ borderColor: "#d9c7b8" }}>
-              <p className="text-3xl font-bold" style={{ color: "#7c3a55" }}>18.8%</p>
+              <p className="text-3xl font-bold" style={{ color: "#7c3a55" }}>19.5%</p>
               <p className="text-sm font-bold mt-2">日本のITエンジニア女性比率</p>
-              <p className="text-xs text-text-light mt-1">OECD平均20.6%を下回り、企業は採用を強化中</p>
+              <p className="text-xs text-text-light mt-1">OECD平均20.8%を下回り、企業は採用を強化中</p>
             </div>
             <div className="rounded-xl border p-6 text-center" style={{ borderColor: "#d9c7b8" }}>
               <p className="text-3xl font-bold" style={{ color: "#7c3a55" }}>13.2%</p>
@@ -213,7 +213,7 @@ export default function ArticlePage() {
             </div>
           </div>
           <p className="text-text-light text-sm mt-3">
-            出典: doda「転職求人倍率レポート（2026年4月）」、ヒューマンリソシア「IT分野のジェンダーギャップに関するグローバル調査」、厚生労働省「令和7年度雇用均等基本調査」（雇用均等基本調査は2026年10月31日確認、ほかは2026年6月参照）
+            出典: doda「転職求人倍率レポート（2026年4月）」、ヒューマンリソシア「IT分野のジェンダーギャップに関するグローバル調査 2025年度版」（2026年12月26日確認）、厚生労働省「令和7年度雇用均等基本調査」（雇用均等基本調査は2026年10月31日確認、ほかは2026年6月参照）
           </p>
           <div className="space-y-4 text-text-light leading-relaxed mt-6">
             <p>
@@ -586,7 +586,7 @@ export default function ArticlePage() {
             <li>・出典: 厚生労働省「令和7年度雇用均等基本調査」（2026年10月31日確認）— 管理職等に占める女性の割合：課長相当職13.2%、部長相当職9.2%。育児休業取得率：女性88.3%、男性50.9%</li>
             <li>・出典: 厚生労働省「令和6年雇用動向調査」（2026年6月参照）— 女性の転職入職率（30〜34歳13.2%）、転職者の賃金変動（30〜34歳46.1%増加）、前職を辞めた理由（30代女性の「出産・育児」3.4〜4.0%、「労働時間・休日等の労働条件」13.3〜15.0%）</li>
             <li>・出典: 総務省「令和6年通信利用動向調査」（2026年6月参照）— テレワーク導入率：情報通信業94.3%、企業全体47.3%</li>
-            <li>・出典: ヒューマンリソシア「IT分野のジェンダーギャップに関するグローバル調査」（2026年6月参照）— 日本のITエンジニア女性比率18.8%（OECD平均20.6%）</li>
+            <li>・出典: ヒューマンリソシア「IT分野のジェンダーギャップに関するグローバル調査 2025年度版」（2026年12月26日確認）— 日本のITエンジニア女性比率19.5%（OECD平均20.8%）</li>
           </ul>
           <p className="text-xs text-text-light mt-4">※年収・単価・割合などの数値は調査時点のものであり、企業・地域・スキルにより変動します。マネジメント路線・高需要技術領域の年収レンジは公開求人水準をもとにした目安です。</p>
         </div>

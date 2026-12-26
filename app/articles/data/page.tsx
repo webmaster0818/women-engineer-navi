@@ -26,7 +26,7 @@ const structuredData = {
   description:
     "女性ITエンジニアの年収・女性比率・求人倍率・育休取得率を公的統計・調査の出典を併記して集約したデータ集。",
   datePublished: "2026-06-21",
-  dateModified: "2026-10-31",
+  dateModified: "2026-12-26",
   author: { "@type": "Organization", name: "CareeHUB for woman 編集部" },
   publisher: {
     "@type": "Organization",
@@ -64,7 +64,7 @@ const datasetStructuredData = {
   measurementTechnique: "公的統計・調査の公開値を出典・参照時期つきで集計（推定値・出典不明の数値は不採用）",
   temporalCoverage: "2026",
   datePublished: "2026-06-21",
-  dateModified: "2026-10-31",
+  dateModified: "2026-12-26",
   url: "https://women-engineer.com/articles/data/",
   isAccessibleForFree: true,
 };
@@ -167,7 +167,7 @@ export default function DataPage() {
         <section className="mt-10">
           <h2 className="text-xl text-text">2. 業界での女性比率・IT人材の需給</h2>
           <div className="mt-3 grid sm:grid-cols-3 gap-3">
-            {[["18.8%","エンジニアに占める女性の割合","doda"],["12.04倍","IT・通信エンジニアの求人倍率","doda"],["最大約79万人","2030年のIT人材不足の試算","経済産業省"]].map(([n,l,src])=>(
+            {[["19.5%","ITエンジニアに占める女性の割合","ヒューマンリソシア（2026年3月発表）"],["12.04倍","IT・通信エンジニアの求人倍率","doda"],["最大約79万人","2030年のIT人材不足の試算","経済産業省"]].map(([n,l,src])=>(
               <div key={l} className="card">
                 <p className="numeral text-2xl">{n}</p>
                 <p className="mt-1 text-sm text-text">{l}</p>
@@ -179,6 +179,28 @@ export default function DataPage() {
             女性エンジニアはまだ少数派ですが、IT人材は慢性的に不足しており、求人倍率は高水準です。需要の詳細は
             <Link href="/articles/demand/" className="link-underline text-primary font-medium">女性エンジニアの需要データ</Link>
             をご覧ください。
+          </p>
+
+          <h3 className="mt-6 text-base font-bold text-text">ITエンジニアの女性の割合は19.5%（対象別の比較）</h3>
+          <p className="mt-2 text-sm text-text-light leading-[1.9]">
+            「ITエンジニアの女性の割合」は、誰を数えるかで値が変わります。技術者だけを数えると約2割、営業や事務も含む情報通信業全体では約3割です。資料に引用するときは、対象の違いに注意してください。
+          </p>
+          <div className="mt-2 overflow-x-auto">
+            <table className="w-full border-collapse">
+              <thead><tr className="bg-primary"><th className={th}>数えた対象</th><th className={th}>女性の割合</th><th className={th}>補足</th><th className={th}>出典</th></tr></thead>
+              <tbody>
+                <tr className="border-b border-border bg-white"><td className={td}>ITエンジニア（情報通信業で働く技術者）</td><td className={td}><strong>19.5%</strong></td><td className={td}>33カ国中14位・調査国平均20.8%</td><td className={td}>ヒューマンリソシア 2025年度版（2026年3月発表・総務省「労働力調査」から集計）</td></tr>
+                <tr className="border-b border-border bg-[#f0e7dd]"><td className={td}>情報通信業で働く人全体（営業・事務なども含む）</td><td className={td}><strong>30.1%</strong></td><td className={td}>36カ国中21位</td><td className={td}>同上</td></tr>
+                <tr className="border-b border-border bg-white"><td className={td}>データサイエンティスト協会の個人会員</td><td className={td}><strong>9.9%</strong></td><td className={td}>2026年調査・有効回答323人</td><td className={td}>データサイエンティスト協会</td></tr>
+                <tr className="border-b border-border bg-[#f0e7dd]"><td className={td}>レバテックキャリアの登録者（女性エンジニア比率）</td><td className={td}><strong>21.2%</strong></td><td className={td}>2022年。2012年は17.2%</td><td className={td}>レバテック</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="mt-2 text-xs text-text-light leading-[1.9]">
+            出典：<a href="https://corporate.resocia.jp/info/news/20260306_it_gendereport_20" target="_blank" rel="noopener noreferrer" className="link-underline text-primary">ヒューマンリソシア「IT分野のジェンダーギャップに関するグローバル調査 2025年度版」</a>、<a href="https://levtech.co.jp/research/374111/" target="_blank" rel="noopener noreferrer" className="link-underline text-primary">レバテック「女性エンジニアの転職意識調査」</a>（いずれも2026年12月26日確認）。データサイエンティストの推移は<Link href="/articles/data-scientist/" className="link-underline text-primary">データサイエンティストの転職ガイド</Link>に掲載しています。
+          </p>
+          <p className="mt-3 text-sm text-text-light leading-[1.9]">
+            ヒューマンリソシアの調査では、日本の順位は2023年度22位、2024年度17位、2025年度14位と上がっています。同社は、日本のITエンジニアの女性比率は緩やかに高まっていると説明しています。上位はイスラエル28.8%、アイルランド26.3%、エストニア24.5%です。
           </p>
 
           <h3 className="mt-6 text-base font-bold text-text">職種・分野別の需要シグナル</h3>
@@ -221,7 +243,7 @@ export default function DataPage() {
           </div>
           <p className="mt-2 text-xs text-text-light">参照：2026年6月。</p>
           <p className="mt-3 text-sm text-text-light leading-[1.9]">
-            情報通信業は育休取得率・テレワーク導入率ともに全産業平均より高く、ライフイベントと両立しやすい環境が比較的整っています。詳しくは
+            テレワーク導入率は企業全体の47.3%を大きく上回ります。一方、育休取得率は、女性が82.6%で全産業平均の88.3%を下回り、男性は51.1%で全産業平均の50.9%とほぼ同じです。業界の平均だけで判断せず、応募先の実績を確認してください。詳しくは<Link href="/articles/maternity-leave-rate/" className="link-underline text-primary font-medium">育休取得率のデータ</Link>・
             <Link href="/articles/mama-engineer/" className="link-underline text-primary font-medium">ママエンジニアの働き方</Link>
             ・
             <Link href="/articles/remote-jobs/" className="link-underline text-primary font-medium">リモートワーク事情</Link>

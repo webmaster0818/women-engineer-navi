@@ -22,7 +22,7 @@ const structuredData = {
   "@type": "Article",
   headline: "女性エンジニアの年収はいくら？年代・職種別の実データと年収アップ術【2026年】",
   datePublished: "2026-04-27",
-  dateModified: "2026-10-23",
+  dateModified: "2026-12-26",
   author: {
     "@type": "Organization",
     name: "CareeHUB for woman",
@@ -126,7 +126,7 @@ export default function ArticlePage() {
                 年代・職種別の実データと年収アップ術【2026年】
               </span>
             </h1>
-            <p className="mt-4 text-text-light">最終更新: 2026年6月12日</p>
+            <p className="mt-4 text-text-light">最終更新: 2026年12月26日</p>
           </div>
         </div>
       </section>
@@ -205,7 +205,7 @@ export default function ArticlePage() {
                 <li className="flex items-start gap-2"><span style={{ color: "#7c3a55" }} className="mt-1 font-bold">&#10003;</span><span>女性SEの平均年収: <strong>約497万円</strong>／男性SE: 約584万円（賃金構造基本統計調査ベース）</span></li>
                 <li className="flex items-start gap-2"><span style={{ color: "#7c3a55" }} className="mt-1 font-bold">&#10003;</span><span>女性全体の平均年収: <strong>370万円</strong>／正社員全体: 429万円（doda）</span></li>
                 <li className="flex items-start gap-2"><span style={{ color: "#7c3a55" }} className="mt-1 font-bold">&#10003;</span><span>ITエンジニア全体（技術系IT/通信）の平均: <strong>469万円</strong>（doda）</span></li>
-                <li className="flex items-start gap-2"><span style={{ color: "#7c3a55" }} className="mt-1 font-bold">&#10003;</span><span>日本のITエンジニアの女性比率: <strong>18.8%</strong>（OECD加盟国中17位。ヒューマンホールディングス調査、2026年6月参照）</span></li>
+                <li className="flex items-start gap-2"><span style={{ color: "#7c3a55" }} className="mt-1 font-bold">&#10003;</span><span>日本のITエンジニアの女性比率: <strong>19.5%</strong>（OECD加盟国中14位。ヒューマンリソシア調査、2026年12月26日確認）</span></li>
               </ul>
             </div>
           </div>

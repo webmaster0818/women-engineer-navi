@@ -22,7 +22,7 @@ const structuredData = {
   "@type": "Article",
   headline: "女性エンジニア転職のFAQ総まとめ｜年収・未経験・両立の疑問に全回答【2026年】",
   datePublished: "2026-04-29",
-  dateModified: "2026-10-31",
+  dateModified: "2026-12-26",
   author: { "@type": "Organization", name: "CareeHUB for woman", url: "https://women-engineer.com" },
   publisher: { "@type": "Organization", name: "CareeHUB for woman", url: "https://women-engineer.com" },
   description:
@@ -297,7 +297,7 @@ const keyStats = [
   { value: "88.3%", label: "女性の育児休業取得率", source: "厚労省 令和7年度雇用均等基本調査" },
   { value: "94.3%", label: "情報通信業のテレワーク導入率", source: "総務省 令和6年通信利用動向調査" },
   { value: "90.8%", label: "年収交渉をした人の年収アップ率", source: "キッカケクリエイション調査（ITエンジニア393名）" },
-  { value: "18.8%", label: "日本のITエンジニアの女性比率", source: "ヒューマンリソシア（2023年データ）" },
+  { value: "19.5%", label: "日本のITエンジニアの女性比率", source: "ヒューマンリソシア（2026年3月発表）" },
 ];
 
 export default function FaqAllPage() {

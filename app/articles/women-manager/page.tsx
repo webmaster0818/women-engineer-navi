@@ -22,7 +22,7 @@ const structuredData = {
   "@type": "Article",
   headline: "女性エンジニアが管理職・マネージャーを目指すガイド｜比率・年収・課題と対策",
   datePublished: "2026-06-10",
-  dateModified: "2026-10-23",
+  dateModified: "2026-12-26",
   author: {
     "@type": "Organization",
     name: "CareeHUB for woman",
@@ -50,7 +50,7 @@ const faqData = {
       name: "IT業界の女性管理職比率はどのくらいですか？",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "情報サービス産業協会（JISA）の2024年版基本統計調査では、情報サービス産業の管理職に占める女性比率は約8.2%です。日本全体でも課長級13.9%・部長級8.2%（男女共同参画白書）と低水準で、政府は2030年までに女性管理職比率30%を目標に掲げています。ITエンジニアの女性比率自体が18.8%（OECD加盟国中17位）と母数が少ないことが、管理職比率の低さの背景にあります。逆に言えば、女性エンジニアが管理職を目指すことは希少価値が高く、企業のダイバーシティ推進の追い風も受けやすい状況です。",
+        text: "情報サービス産業協会（JISA）の2024年版基本統計調査では、情報サービス産業の管理職に占める女性比率は約8.2%です。日本全体でも課長級13.9%・部長級8.2%（男女共同参画白書）と低水準で、政府は2030年までに女性管理職比率30%を目標に掲げています。ITエンジニアの女性比率自体が19.5%（OECD加盟国中14位）と母数が少ないことが、管理職比率の低さの背景にあります。逆に言えば、女性エンジニアが管理職を目指すことは希少価値が高く、企業のダイバーシティ推進の追い風も受けやすい状況です。",
       },
     },
     {
@@ -126,7 +126,7 @@ export default function ArticlePage() {
                 比率・年収・必要スキルと、女性特有の課題の乗り越え方を実データで解説
               </span>
             </h1>
-            <p className="mt-4 text-text-light">最終更新: 2026年6月10日</p>
+            <p className="mt-4 text-text-light">最終更新: 2026年12月26日</p>
           </div>
         </div>
       </section>
@@ -160,7 +160,7 @@ export default function ArticlePage() {
               情報サービス産業協会（JISA）の「2024年版 情報サービス産業 基本統計調査」によると、IT業界（情報サービス産業）の管理職に占める女性の比率はおよそ<strong>8.2%</strong>。日本全体でも課長級13.9%、部長級8.2%（内閣府『男女共同参画白書』）と、女性管理職は依然として少数派です。政府は<strong>2030年までに女性管理職比率30%</strong>という目標を掲げていますが、上場・大手企業でも「30%以上」と回答した企業は25.7%にとどまり、達成への道のりは長いのが実情です。
             </p>
             <p>
-              背景には、そもそも<strong>ITエンジニアの女性比率が18.8%（OECD加盟国中17位）</strong>と母数が少ないこと、そして女性自身の管理職意向が<strong>33.6%（男性は50.5%）</strong>と低いことがあります。「目指す人が少ない」ことが「ロールモデルが育たない」ことにつながる、構造的な悪循環が起きています。
+              背景には、そもそも<strong>ITエンジニアの女性比率が19.5%（OECD加盟国中14位）</strong>と母数が少ないこと、そして女性自身の管理職意向が<strong>33.6%（男性は50.5%）</strong>と低いことがあります。「目指す人が少ない」ことが「ロールモデルが育たない」ことにつながる、構造的な悪循環が起きています。
             </p>
             <p>
               一方でこれは、<strong>女性エンジニアが管理職を目指すことの希少価値が高い</strong>ことの裏返しでもあります。ダイバーシティ経営やえるぼし認定の広がりで企業の登用意欲は高まっており、意志を持って準備すれば、女性こそチャンスをつかみやすい局面とも言えます。
@@ -170,7 +170,7 @@ export default function ArticlePage() {
               <ul className="space-y-3">
                 <li className="flex items-start gap-2"><span style={{ color: "#7c3a55" }} className="mt-1 font-bold">&#10003;</span><span>情報サービス産業の女性管理職比率：<strong>約8.2%</strong>（JISA 2024年版）</span></li>
                 <li className="flex items-start gap-2"><span style={{ color: "#7c3a55" }} className="mt-1 font-bold">&#10003;</span><span>全産業の課長級13.9%／部長級8.2%（男女共同参画白書）</span></li>
-                <li className="flex items-start gap-2"><span style={{ color: "#7c3a55" }} className="mt-1 font-bold">&#10003;</span><span>ITエンジニアの女性比率：<strong>18.8%</strong>（OECD中17位）</span></li>
+                <li className="flex items-start gap-2"><span style={{ color: "#7c3a55" }} className="mt-1 font-bold">&#10003;</span><span>ITエンジニアの女性比率：<strong>19.5%</strong>（OECD中14位）</span></li>
                 <li className="flex items-start gap-2"><span style={{ color: "#7c3a55" }} className="mt-1 font-bold">&#10003;</span><span>女性の管理職意向33.6%／男性50.5%</span></li>
                 <li className="flex items-start gap-2"><span style={{ color: "#7c3a55" }} className="mt-1 font-bold">&#10003;</span><span>政府目標：2030年までに女性管理職比率<strong>30%</strong></span></li>
               </ul>
