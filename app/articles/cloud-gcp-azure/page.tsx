@@ -22,7 +22,7 @@ const structuredData = {
   "@type": "Article",
   headline: "女性クラウドエンジニア転職ガイド（GCP・Azure）｜年収・資格・未経験から",
   datePublished: "2026-06-10",
-  dateModified: "2026-10-23",
+  dateModified: "2026-12-27",
   author: {
     "@type": "Organization",
     name: "CareeHUB for woman",
@@ -57,10 +57,18 @@ const faqData = {
   mainEntity: [
     {
       "@type": "Question",
+      name: "女性向けのクラウド講座や学習プログラムはありますか？",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "あります。東京都の女性ITエンジニア育成事業には、サーバー・ネットワーク・AWSを学ぶインフラクラウドコースがあります（原則39歳以下・受講料無料・令和8年度の募集は終了）。日本マイクロソフトは、女性のスキルアップを支援する「Code; Without Barriers in Japan」を2024年5月に始めています。いずれも2026年12月27日に公式の案内を確認しました。募集の時期と条件は、申し込み前に公式サイトで確認してください。",
+      },
+    },
+    {
+      "@type": "Question",
       name: "GCPとAzure、女性が転職で学ぶならどちらがおすすめですか？",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "目指す業界で選ぶのがおすすめです。BigQueryによるデータ分析基盤や機械学習・Kubernetes（GKE発祥）に強いGCPは、Web系・SaaS・データ活用企業で需要が伸びています。一方Azureは、Microsoft 365やActive Directoryと統合でき、Windows資産を持つ大企業・製造業・金融などエンタープライズで採用が拡大中です。2026年時点では企業の約8〜9割がマルチクラウドを採用しているため、片方を深く学んだ後にもう片方へ広げると市場価値が上がります。まずAZ-900（Azure基礎）やGoogle Cloud Digital Leaderなど入門資格で全体像をつかむのが王道です。",
+        text: "目指す業界で選ぶのがおすすめです。BigQueryによるデータ分析基盤や機械学習・Kubernetes（GKE発祥）に強いGCPは、Web系・SaaS・データ活用企業で需要が伸びています。一方Azureは、Microsoft 365やActive Directoryと統合でき、Windows資産を持つ大企業・製造業・金融などエンタープライズで採用が拡大中です。片方を深く学んだ後にもう片方へ広げると、応募できる求人の幅が広がります。まずAZ-900（Azure基礎）やGoogle Cloud Digital Leaderなど入門資格で全体像をつかむのが王道です。",
       },
     },
     {
@@ -156,7 +164,21 @@ export default function ArticlePage() {
                 AWS以外のGCP・Azure・マルチクラウドで広がるキャリアを実データで解説
               </span>
             </h1>
-            <p className="mt-4 text-text-light">最終更新: 2026年7月9日</p>
+            <p className="mt-4 text-text-light">最終更新: 2026年12月27日</p>
+          </div>
+        </div>
+      </section>
+
+      {/* 要点 */}
+      <section className="pt-8">
+        <div className="mx-auto max-w-4xl px-4">
+          <div className="rounded-xl p-6" style={{ backgroundColor: "#efe3d8", border: "2px solid #7c3a55" }}>
+            <h2 className="text-lg font-bold mb-3" style={{ color: "#7c3a55" }}>女性がクラウドエンジニアを目指すときの要点</h2>
+            <ul className="space-y-2 text-sm text-text-light leading-relaxed">
+              <li>・入門資格は受験の必須条件がなく、未経験でも受けられる（Google Cloud は公式に「必須条件：なし」と記載）</li>
+              <li>・夜勤やオンコールの有無は、設計・構築が中心か、運用・監視が中心かで変わる。応募前に担当領域を確認する</li>
+              <li>・女性を対象にした公的な講座や学習プログラムがある。<a href="#josei-support" className="underline">内容と募集状況を見る</a></li>
+            </ul>
           </div>
         </div>
       </section>
@@ -170,6 +192,7 @@ export default function ArticlePage() {
               <li><a href="#sec1" className="hover:underline" style={{ color: "#7c3a55" }}>1. クラウドエンジニアとは（GCP・AzureとAWSの違い）</a></li>
               <li><a href="#sec2" className="hover:underline" style={{ color: "#7c3a55" }}>2. 女性がクラウド分野で長く働きやすい理由</a></li>
               <li><a href="#sec3" className="hover:underline" style={{ color: "#7c3a55" }}>3. 必要なスキルと認定資格（GCP・Azure）</a></li>
+              <li className="pl-4"><a href="#josei-support" className="hover:underline" style={{ color: "#7c3a55" }}>女性向けの講座・学習プログラム</a></li>
               <li><a href="#sec4" className="hover:underline" style={{ color: "#7c3a55" }}>4. 年収相場（年代別・プラットフォーム別）</a></li>
               <li><a href="#sec5" className="hover:underline" style={{ color: "#7c3a55" }}>5. 求人動向とマルチクラウドの将来性</a></li>
               <li><a href="#sec6" className="hover:underline" style={{ color: "#7c3a55" }}>6. 未経験・インフラから目指すロードマップ</a></li>
@@ -237,7 +260,7 @@ export default function ArticlePage() {
           <h2 className="text-2xl font-bold mb-6">女性がクラウド分野で長く働きやすい理由</h2>
           <div className="space-y-4 text-text-light leading-relaxed">
             <p>
-              IT人材の女性比率はまだ2割程度ですが、クラウドはオンプレ時代のインフラと違い「物理作業がない」ことから、女性が長くキャリアを築きやすい分野です。GCP・Azureはこれから扱える人を増やしたい企業が多く、未経験・第二新卒の採用枠も広がっています。
+              日本のITエンジニアに占める女性の割合は19.5%です（<a href="/articles/data/" className="underline" style={{ color: "#7c3a55" }}>対象別の比較と出典</a>）。クラウドはオンプレ時代のインフラと違い「物理作業がない」ことから、体力や出社の制約を受けにくい分野です。
             </p>
           </div>
           <div className="grid gap-6 md:grid-cols-2 mt-6">
@@ -254,8 +277,8 @@ export default function ArticlePage() {
               <p className="text-text-light text-sm leading-relaxed">Google Cloud認定・Azure認定は世界共通の基準。資格でスキルを示せるため、ブランクや非IT出身でも実力を正当に評価してもらいやすく、復帰時の交渉材料になります。</p>
             </div>
             <div className="rounded-xl border bg-white p-6" style={{ borderColor: "#7c3a55" }}>
-              <h3 className="text-lg font-bold mb-3" style={{ color: "#7c3a55" }}>4. マルチクラウド需要で選択肢が多い</h3>
-              <p className="text-text-light text-sm leading-relaxed">企業の約8〜9割がマルチクラウドを採用する時代。GCP・Azureを扱える人材は不足気味で、求人が多いほど「働きやすい会社」を選びやすく、条件交渉の余地も広がります。</p>
+              <h3 className="text-lg font-bold mb-3" style={{ color: "#7c3a55" }}>4. 複数のクラウドに広げて選択肢を増やせる</h3>
+              <p className="text-text-light text-sm leading-relaxed">ネットワークや権限設計、IaCの考え方はクラウドが変わっても共通です。1つを実務で使えるようになってから別のクラウドへ広げると、応募できる求人の幅が広がります。</p>
             </div>
           </div>
         </div>
@@ -311,6 +334,36 @@ export default function ArticlePage() {
           <p className="text-text-light leading-relaxed mt-4 text-sm">
             実務に直結させるコツは、<strong>「OS＋クラウド」の組み合わせ</strong>で資格を取り、無料枠で実際に環境を構築してみること。Terraform・Kubernetesまで触れると、AWS人材との差別化になり単価が上がりやすくなります。
           </p>
+          <h3 className="text-xl font-bold mt-10 mb-3">最初に受ける4つの資格の時間・費用・有効期間</h3>
+          <div className="overflow-x-auto mt-4">
+            <table className="w-full text-sm border-collapse bg-white">
+              <thead><tr style={{ backgroundColor: "#efe3d8" }}><th className="border px-4 py-3 text-left" style={{ borderColor: "#d9c7b8" }}>資格</th><th className="border px-4 py-3 text-left" style={{ borderColor: "#d9c7b8" }}>試験時間</th><th className="border px-4 py-3 text-left" style={{ borderColor: "#d9c7b8" }}>受験料</th><th className="border px-4 py-3 text-left" style={{ borderColor: "#d9c7b8" }}>必須条件・推奨経験</th><th className="border px-4 py-3 text-left" style={{ borderColor: "#d9c7b8" }}>有効期間・更新</th></tr></thead>
+              <tbody className="text-text-light">
+                <tr><td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}><a href="https://cloud.google.com/learn/certification/cloud-digital-leader?hl=ja" target="_blank" rel="noopener noreferrer" className="underline" style={{ color: "#7c3a55" }}>Cloud Digital Leader</a></td><td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}>90分</td><td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}>99ドル（税別）</td><td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}>必須条件なし</td><td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}>3年</td></tr>
+                <tr><td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}><a href="https://cloud.google.com/learn/certification/cloud-engineer?hl=ja" target="_blank" rel="noopener noreferrer" className="underline" style={{ color: "#7c3a55" }}>Associate Cloud Engineer</a></td><td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}>2時間</td><td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}>125ドル（税別）</td><td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}>必須条件なし／Google Cloudの実務経験6か月以上を推奨</td><td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}>3年</td></tr>
+                <tr><td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}><a href="https://learn.microsoft.com/ja-jp/credentials/certifications/azure-fundamentals/" target="_blank" rel="noopener noreferrer" className="underline" style={{ color: "#7c3a55" }}>AZ-900（Azure Fundamentals）</a></td><td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}>45分</td><td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}>国・地域により異なる</td><td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}>基礎的な知識を示す初級の資格</td><td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}>更新頻度の表示なし</td></tr>
+                <tr><td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}><a href="https://learn.microsoft.com/ja-jp/credentials/certifications/azure-administrator/" target="_blank" rel="noopener noreferrer" className="underline" style={{ color: "#7c3a55" }}>AZ-104（Azure Administrator）</a></td><td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}>100分</td><td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}>国・地域により異なる</td><td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}>OS・ネットワーク・サーバーなどに慣れていること</td><td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}>12か月ごとに更新（オンライン評価に合格すれば無料）</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-text-light text-sm leading-relaxed mt-3">
+            出典: Google Cloud・Microsoft Learn の各認定資格ページ（2026年12月27日確認）。4つとも日本語で受験できます。Google Cloud の2資格は、有効期間内なら短縮版の更新試験（60ドル・75ドル、税別）も選べます。育休などで受験の間隔が空く場合は、更新の時期を先に確認しておくと安心です。
+          </p>
+
+          <h3 id="josei-support" className="text-xl font-bold mt-10 mb-3">女性向けの講座・学習プログラム</h3>
+          <div className="space-y-4">
+            <div className="rounded-xl border bg-white p-6" style={{ borderColor: "#d9c7b8" }}>
+              <h4 className="font-bold mb-2" style={{ color: "#7c3a55" }}>東京都「女性ITエンジニア育成事業」インフラクラウドコース</h4>
+              <p className="text-sm text-text-light leading-relaxed">原則39歳以下で、求職中か非正規雇用の女性が対象です。サーバー・ネットワーク・AWSをeラーニングと新宿での集合型訓練で学びます（学習時間の目安は約142時間）。受講料とパソコンのレンタルは無料で、AWSクラウドプラクティショナーの対策講座や、事前予約制の託児サービスもあります。<strong>令和8年度の募集は終了しています</strong>。次の募集の確認方法は<a href="/articles/tokyo-women-training/" className="underline" style={{ color: "#7c3a55" }}>女性ITエンジニア育成事業の解説</a>にまとめています。</p>
+              <p className="text-xs text-text-light mt-2">出典: <a href="https://women-tokyo-en.metro.tokyo.lg.jp/infra/" target="_blank" rel="noopener noreferrer" className="underline" style={{ color: "#7c3a55" }}>令和8年度女性ITエンジニア育成事業 公式サイト</a>（2026年12月27日確認）</p>
+            </div>
+            <div className="rounded-xl border bg-white p-6" style={{ borderColor: "#d9c7b8" }}>
+              <h4 className="font-bold mb-2" style={{ color: "#7c3a55" }}>マイクロソフト「Code; Without Barriers in Japan」</h4>
+              <p className="text-sm text-text-light leading-relaxed">クラウド・AI・デジタル技術の分野で働く女性のスキルアップを支援するプログラムで、日本では2024年5月に始まりました。Microsoft Learn や LinkedIn ラーニングを使った自習と、オンラインの技術トレーニングが用意されています。内容の中心はAIとCopilotなので、Azureの基礎は AZ-900 の学習と組み合わせるのが現実的です。参加方法と現在の募集は、公式や提携企業の案内で確認してください。</p>
+              <p className="text-xs text-text-light mt-2">出典: <a href="https://news.microsoft.com/ja-jp/2024/05/07/240507-launched-code-without-barriers-in-japan-to-support-womens-it-human-resource-development/" target="_blank" rel="noopener noreferrer" className="underline" style={{ color: "#7c3a55" }}>日本マイクロソフト 2024年5月7日の発表</a>（2026年12月27日確認）</p>
+            </div>
+          </div>
+          <p className="text-text-light text-sm leading-relaxed mt-4">ひとり親の方が資格取得のために使える給付金は、<a href="/articles/hitorioya-it-training/" className="underline" style={{ color: "#7c3a55" }}>ひとり親のIT訓練と給付金</a>で解説しています。</p>
         </div>
       </section>
 
@@ -363,7 +416,7 @@ export default function ArticlePage() {
           <h2 className="text-2xl font-bold mb-6">求人動向とマルチクラウドの将来性</h2>
           <div className="space-y-4 text-text-light leading-relaxed">
             <p>
-              全業界のDXとクラウド移行が進み、クラウド人材は慢性的に不足しています。2026年現在、調査対象企業の<strong>約87%が何らかの形でマルチクラウドを利用</strong>しており、企業の関心は「どのクラウドを使うか」から「複数をどう使い分けるか」へ移行。マルチクラウドは“挑戦的アーキテクチャ”から“標準的アーキテクチャ”になりつつあり、各クラウドの得意分野を選定・連携できる<strong>設計力を持つ人材の希少価値</strong>が高まっています。
+              全業界のDXとクラウド移行が進み、クラウド人材は慢性的に不足しています。用途に応じて複数のクラウドを使い分ける企業もあり、各クラウドの得意分野を選んで連携できる<strong>設計力</strong>が評価されます。
             </p>
             <p>
               伸びている領域は、<strong style={{ color: "#7c3a55" }}>GCPのデータ分析基盤（BigQueryによるペタバイト級分析・機械学習）</strong>と、<strong style={{ color: "#7c3a55" }}>AzureのエンタープライズDX（Microsoft 365・Active Directory連携、製造業・金融）</strong>。「Office 365のデータをGCPで分析する」といったAzure＋GCP構成や、BigQuery OmniでAWS/Azureのデータを横断分析する案件も増加中です。ベンダーロックインを避けるため、コンテナ・オープンソースを活用したクラウド非依存の設計ができる人は今後さらに重宝されます。
@@ -426,15 +479,15 @@ export default function ArticlePage() {
           <div className="space-y-6">
             <div className="rounded-xl border bg-white p-6" style={{ borderColor: "#d9c7b8" }}>
               <div className="flex items-center gap-3 mb-3"><h3 className="text-lg font-bold">レバテックキャリア</h3><span className="inline-block rounded-full px-3 py-1 text-xs font-bold text-white" style={{ backgroundColor: "#7c3a55" }}>IT特化型</span></div>
-              <p className="text-sm text-text-light">IT・Web業界に特化し求人数が豊富。技術に精通したアドバイザーがGCP/Azureの認定資格や構築経験を理解した提案をしてくれます。クラウド系のリモート求人も多く、女性アドバイザーの指名も可能です。</p>
+              <p className="text-sm text-text-light">IT・Web業界のエンジニアに特化した転職エージェントです。GCP・Azureの認定資格と構築経験を分けて伝えると、設計・構築の求人に絞って相談しやすくなります。</p>
             </div>
             <div className="rounded-xl border bg-white p-6" style={{ borderColor: "#d9c7b8" }}>
               <div className="flex items-center gap-3 mb-3"><h3 className="text-lg font-bold">Geekly</h3><span className="inline-block rounded-full px-3 py-1 text-xs font-bold text-white" style={{ backgroundColor: "#7c3a55" }}>IT特化型</span></div>
-              <p className="text-sm text-text-light">IT・Web・ゲーム業界に強く、年収アップ実績が豊富。クラウド・インフラ職のマッチングと年収交渉力に定評があります。マルチクラウド人材の市場価値を引き出すのが得意です。</p>
+              <p className="text-sm text-text-light">IT・Web・ゲーム業界に特化した転職エージェントです。夜勤・オンコールの有無を希望条件として最初に伝えておくと、行き違いを防げます。</p>
             </div>
             <div className="rounded-xl border bg-white p-6" style={{ borderColor: "#d9c7b8" }}>
               <div className="flex items-center gap-3 mb-3"><h3 className="text-lg font-bold">type女性の転職エージェント</h3><span className="inline-block rounded-full px-3 py-1 text-xs font-bold text-white" style={{ backgroundColor: "#7c3a55" }}>女性特化型</span></div>
-              <p className="text-sm text-text-light">産休育休やフルリモートなど、女性のキャリア継続に配慮した求人を中心に紹介。オンコールの有無など、求人票に出ない働き方の実態を確認したい人に最適です。</p>
+              <p className="text-sm text-text-light">女性専門の転職エージェントです。公式サイトでは、アドバイザー自身の転職経験や子育て経験を生かしたサポートを強みに挙げています（2026年12月25日確認）。</p>
             </div>
           </div>
           <div className="mt-8 rounded-xl p-6 text-center" style={{ backgroundColor: "#efe3d8", border: "2px solid #7c3a55" }}>

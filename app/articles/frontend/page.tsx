@@ -22,7 +22,7 @@ const structuredData = {
   "@type": "Article",
   headline: "女性フロントエンドエンジニアの年収と働き方｜リモート・未経験からの転職ガイド",
   datePublished: "2026-04-27",
-  dateModified: "2026-10-19",
+  dateModified: "2026-12-27",
   author: {
     "@type": "Organization",
     name: "CareeHUB for woman",
@@ -45,6 +45,14 @@ const faqData = {
   "@context": "https://schema.org",
   "@type": "FAQPage",
   mainEntity: [
+    {
+      "@type": "Question",
+      name: "フロントエンドエンジニアに女性はどのくらいいますか？",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "フロントエンドに限った国内の統計は、当サイトでは確認できていません。世界のWeb開発者が答える調査では、性別の質問に答えた人のうち女性はState of CSS 2025で11.3%（3,821人中432人）、State of JavaScript 2025で5.6%（10,573人中589人）でした（2026年12月27日確認）。任意参加の国際調査なので、日本の職場の比率とは一致しません。日本のITエンジニア全体では19.5%という調査があります。",
+      },
+    },
     {
       "@type": "Question",
       name: "女性フロントエンドエンジニアの平均年収はいくらですか？",
@@ -142,7 +150,7 @@ export default function ArticlePage() {
                 年収・働き方・未経験からの道のりを出典付きで解説
               </span>
             </h1>
-            <p className="mt-4 text-text-light">最終更新: 2026年7月9日</p>
+            <p className="mt-4 text-text-light">最終更新: 2026年12月27日</p>
           </div>
         </div>
       </section>
@@ -157,6 +165,7 @@ export default function ArticlePage() {
               <li>・フリーランスのReact案件は<strong>平均月単価77万円</strong>（6,500件超）。スキル次第で年収800万円台が射程に入る</li>
               <li>・学ぶべきは<strong>HTML/CSS/JavaScript → React・TypeScript → Next.js</strong>の順。React＋TypeScriptが2026年の事実上の標準</li>
               <li>・成果が画面に見える職種なので学習を始めやすく、デザイナー経験も強みになる。未経験は半年〜1年の学習が目安</li>
+              <li>・女性の割合は、フロントエンド技術者向けの国際調査で<strong>CSSの調査が11.3%、JavaScriptの調査が5.6%</strong>（いずれも2025年版）。<a href="#josei-wariai" className="underline">内訳を見る</a></li>
               <li>・AIで定型実装の自動化は進むが需要は堅調。役割は「設計・UX・品質を担保する人」へ高度化しており、早めの参入が有利</li>
             </ul>
           </div>
@@ -219,7 +228,7 @@ export default function ArticlePage() {
           <h2 className="text-2xl font-bold mb-6">女性がフロントエンドで活躍しやすい理由</h2>
           <div className="space-y-4 text-text-light leading-relaxed">
             <p>
-              IT人材の女性比率はまだ2割程度とされますが、フロントエンドはエンジニア職の中でも女性の参入・活躍が目立つ領域です。理由は「向き不向きが性別で決まる」からではなく、職種の構造として始めやすく続けやすい条件が揃っているためです。
+              日本のITエンジニアに占める女性の割合は19.5%です（<a href="/articles/data/" className="underline" style={{ color: "#7c3a55" }}>対象別の比較と出典</a>）。フロントエンドに限った国内の統計は、当サイトでは確認できていません。向き不向きが性別で決まるわけではなく、職種の構造として始めやすく続けやすい条件があります。
             </p>
           </div>
           <div className="grid gap-6 md:grid-cols-2 mt-6">
@@ -240,6 +249,23 @@ export default function ArticlePage() {
               <p className="text-text-light text-sm leading-relaxed">担当した画面・コンポーネント・改善した表示速度などが客観的な実績として残るため、勤務時間の長さではなく成果で評価されやすく、産休育休後の時短勤務でも実力を示しやすい職種です。</p>
             </div>
           </div>
+          <h3 id="josei-wariai" className="text-xl font-bold mt-10 mb-3">フロントエンド技術者に女性はどのくらいいるか（国際調査）</h3>
+          <p className="text-text-light leading-relaxed">
+            手がかりになるのは、世界のWeb開発者が答える年次調査です。性別の質問に答えた人の内訳を、当サイトで割合に直しました。画面の見た目を扱うCSSの調査では、JavaScriptの調査の約2倍の割合で女性が答えています。
+          </p>
+          <div className="overflow-x-auto mt-4">
+            <table className="w-full text-sm border-collapse bg-white">
+              <thead><tr style={{ backgroundColor: "#efe3d8" }}><th className="border px-4 py-3 text-left" style={{ borderColor: "#d9c7b8" }}>調査</th><th className="border px-4 py-3 text-left" style={{ borderColor: "#d9c7b8" }}>女性と答えた人</th><th className="border px-4 py-3 text-left" style={{ borderColor: "#d9c7b8" }}>性別の質問の回答者</th><th className="border px-4 py-3 text-left" style={{ borderColor: "#d9c7b8" }}>女性の割合</th></tr></thead>
+              <tbody className="text-text-light">
+                <tr><td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}><a href="https://2025.stateofcss.com/en-US/demographics/" target="_blank" rel="noopener noreferrer" className="underline" style={{ color: "#7c3a55" }}>State of CSS 2025</a></td><td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}>432人</td><td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}>3,821人</td><td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}><strong>11.3%</strong></td></tr>
+                <tr><td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}><a href="https://2025.stateofjs.com/en-US/demographics/" target="_blank" rel="noopener noreferrer" className="underline" style={{ color: "#7c3a55" }}>State of JavaScript 2025</a></td><td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}>589人</td><td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}>10,573人</td><td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}><strong>5.6%</strong></td></tr>
+                <tr><td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}><a href="https://2024.stateofjs.com/en-US/demographics/" target="_blank" rel="noopener noreferrer" className="underline" style={{ color: "#7c3a55" }}>State of JavaScript 2024</a></td><td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}>647人</td><td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}>11,004人</td><td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}>5.9%</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-text-light text-sm leading-relaxed mt-3">
+            出典: 各調査の Demographics（2026年12月27日確認）。割合は「女性と答えた人÷性別の質問の回答者の合計」です。任意参加の国際調査なので、日本の職場の女性比率とは一致しません。デザインに近い領域のほうが女性の回答が多い、という傾向を見るための数字です。
+          </p>
         </div>
       </section>
 
@@ -444,7 +470,7 @@ export default function ArticlePage() {
                 </span>
               </div>
               <p className="text-sm text-text-light">
-                IT・Web業界に特化し、48,000件以上の求人を保有。年収70万円以上UPの実績多数。リモートワーク求人が約60%を占め、女性アドバイザーの指名も可能です。技術に精通したアドバイザーが的確な提案をしてくれます。
+                IT・Web業界のエンジニアに特化した転職エージェントです。求人数や担当者の希望が出せるかどうかは、登録前に公式サイトで確認してください。
               </p>
             </div>
             <div className="rounded-xl border bg-white p-6" style={{ borderColor: "#d9c7b8" }}>
@@ -455,7 +481,7 @@ export default function ArticlePage() {
                 </span>
               </div>
               <p className="text-sm text-text-light">
-                IT・Web・ゲーム業界に強みを持つ転職エージェント。平均年収アップ率81%の実績が光ります。スピーディーなマッチングで、最短2週間での内定実績も。年収交渉力にも定評があります。
+                IT・Web・ゲーム業界に特化した転職エージェントです。React・TypeScriptの経験年数と、リモートの可否を最初に伝えると、紹介を受ける求人を絞りやすくなります。
               </p>
             </div>
             <div className="rounded-xl border bg-white p-6" style={{ borderColor: "#d9c7b8" }}>
@@ -466,18 +492,18 @@ export default function ArticlePage() {
                 </span>
               </div>
               <p className="text-sm text-text-light">
-                女性のキャリアに特化したサポート体制。産休育休取得実績のある企業を中心に紹介してくれるため、長期的なキャリア形成に最適。女性ならではの悩みに寄り添った丁寧なカウンセリングが特徴です。
+                女性専門の転職エージェントです。公式サイトでは、アドバイザー自身の転職経験や子育て経験を生かしたサポートを強みに挙げています（2026年12月25日確認）。時短勤務や復帰後の働き方も相談したい人の候補です。
               </p>
             </div>
             <div className="rounded-xl border bg-white p-6" style={{ borderColor: "#d9c7b8" }}>
               <div className="flex items-center gap-3 mb-3">
                 <h3 className="text-lg font-bold">ワークポート</h3>
                 <span className="inline-block rounded-full px-3 py-1 text-xs font-bold text-white" style={{ backgroundColor: "#7c3a55" }}>
-                  IT特化型
+                  総合型
                 </span>
               </div>
               <p className="text-sm text-text-light">
-                IT業界の転職支援に強み。未経験からベテランまで幅広い層の求人を保有しています。レスポンスの速さと手厚いサポートに定評があり、特に若手エンジニアの転職支援実績が豊富です。
+                IT業界を含む幅広い職種を扱う総合型の転職エージェントです。公式サイトでは全国47都道府県に拠点があると案内しています（2026年11月17日確認）。
               </p>
             </div>
           </div>
