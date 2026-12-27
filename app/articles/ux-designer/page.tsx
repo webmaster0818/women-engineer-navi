@@ -4,12 +4,12 @@ import Breadcrumb from "../../components/Breadcrumb";
 export const metadata: Metadata = {
   title: "女性UXデザイナー転職ガイド｜仕事内容・年収・未経験からの道",
   description:
-    "女性UXデザイナー・UXリサーチャーの転職ガイド。ユーザーリサーチ・情報設計・プロトタイプなどの仕事内容、UI/Webデザイナーとの違い、平均年収（20代345万〜40代507万）、必要スキルとFigma、需要・将来性、未経験ロードマップ、キャリアパスを実データで解説。おすすめ転職エージェントも紹介します。",
+    "女性UXデザイナー・UXリサーチャーの転職ガイド。ユーザーリサーチ・情報設計・プロトタイプなどの仕事内容、UI/Webデザイナーとの違い、年代別の年収、必要スキル、未経験からの学び方に加え、40代の転職で確認したい募集の年齢ルールと公開体験談を出典つきで紹介します。",
   alternates: { canonical: "/articles/ux-designer/" },
   openGraph: { images: ["/og-default.png"],
     title: "女性UXデザイナー転職ガイド｜仕事内容・年収・未経験からの道",
     description:
-      "女性UXデザイナー・UXリサーチャーの仕事内容・年収・必要スキル・未経験からのロードマップ・将来性・キャリアパスを実データで解説。",
+      "女性UXデザイナー・UXリサーチャーの仕事内容・年収・必要スキル・未経験からのロードマップ・40代の転職・キャリアパスを解説。",
     url: "https://women-engineer.com/articles/ux-designer/",
     type: "article",
     siteName: "CareeHUB for woman",
@@ -22,7 +22,7 @@ const structuredData = {
   "@type": "Article",
   headline: "女性UXデザイナー転職ガイド｜仕事内容・年収・未経験からの道",
   datePublished: "2026-06-10",
-  dateModified: "2026-10-23",
+  dateModified: "2026-12-28",
   author: {
     "@type": "Organization",
     name: "CareeHUB for woman",
@@ -34,7 +34,7 @@ const structuredData = {
     url: "https://women-engineer.com",
   },
   description:
-    "女性UXデザイナー・UXリサーチャーの仕事内容・年収・必要スキル・未経験からのロードマップ・将来性・キャリアパスを実データで解説。",
+    "女性UXデザイナー・UXリサーチャーの仕事内容・年収・必要スキル・未経験からのロードマップ・40代の転職・キャリアパスを解説。",
   mainEntityOfPage: {
     "@type": "WebPage",
     "@id": "https://women-engineer.com/articles/ux-designer/",
@@ -71,6 +71,14 @@ const faqData = {
     },
     {
       "@type": "Question",
+      name: "40代でもUXデザイナーに転職できますか？",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "40代でデザイン職へ転職した人の体験談は公開されています。募集・採用では、年齢にかかわりなく均等な機会を与えることが事業主に義務づけられており（労働施策総合推進法 第9条）、年齢を制限できるのは施行規則で定めた例外に限られます。例外のうち「長期勤続によるキャリア形成」を理由に若い人だけを募集できるのは、職業経験を条件にしない求人の場合です。応募前に、求人票の年齢の条件とその理由、求められる経験を確認してください。",
+      },
+    },
+    {
+      "@type": "Question",
       name: "UXデザイナーは産休・育休後も働きやすいですか？",
       acceptedAnswer: {
         "@type": "Answer",
@@ -82,7 +90,7 @@ const faqData = {
       name: "UXデザイナーの将来性はありますか？AIに代替されませんか？",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "需要は高く、求人数は年々増加しています。あらゆる企業がプロダクト・サービスの体験品質で差別化を図るため、ユーザー課題を発見し体験を設計できる人材は不足気味です。AIはUI生成やワイヤーの叩き台作成を効率化しますが、『誰のどんな課題を解くか』を定義するリサーチ・課題定義・意思決定はUXデザイナーの中核として残ります。むしろAIを使いこなしつつ、ユーザー理解と事業貢献を語れる人の価値は高まる見込みです。UXリサーチャーやPdMへの道も開けています。",
+        text: "IPAの「DX推進スキル標準」では、DXを進める人材の6類型のひとつに「デザイナー」が置かれています（2026年12月28日確認）。求人数の推移を示す公的な統計は、当サイトでは確認できていません。AIはUI生成やワイヤーの叩き台作成を効率化しますが、『誰のどんな課題を解くか』を定義するリサーチ・課題定義・意思決定はUXデザイナーの中核として残ります。むしろAIを使いこなしつつ、ユーザー理解と事業貢献を語れる人の価値は高まる見込みです。UXリサーチャーやPdMへの道も開けています。",
       },
     },
   ],
@@ -123,10 +131,10 @@ export default function ArticlePage() {
             <h1 className="mt-4 text-3xl font-bold leading-tight md:text-4xl">
               女性UXデザイナー・UXリサーチャー転職ガイド
               <span className="block text-lg font-medium text-text-light mt-2 md:text-xl">
-                体験設計・リサーチの仕事内容と年収・未経験からの道のりを実データで解説
+                体験設計・リサーチの仕事内容と年収・未経験からの道のり・40代の転職
               </span>
             </h1>
-            <p className="mt-4 text-text-light">最終更新: 2026年6月10日</p>
+            <p className="mt-4 text-text-light">最終更新: 2026年12月28日</p>
           </div>
         </div>
       </section>
@@ -144,8 +152,9 @@ export default function ArticlePage() {
               <li><a href="#sec5" className="hover:underline" style={{ color: "#7c3a55" }}>5. 求人動向と将来性</a></li>
               <li><a href="#sec6" className="hover:underline" style={{ color: "#7c3a55" }}>6. 未経験から目指すロードマップ</a></li>
               <li><a href="#sec7" className="hover:underline" style={{ color: "#7c3a55" }}>7. UXデザイナーのキャリアパス</a></li>
-              <li><a href="#sec8" className="hover:underline" style={{ color: "#7c3a55" }}>8. おすすめ転職エージェント</a></li>
-              <li><a href="#sec10" className="hover:underline" style={{ color: "#7c3a55" }}>9. よくある質問</a></li>
+              <li><a href="#sec-40dai" className="hover:underline" style={{ color: "#7c3a55" }}>8. 40代でUXデザイナーに転職するとき</a></li>
+              <li><a href="#sec8" className="hover:underline" style={{ color: "#7c3a55" }}>9. おすすめ転職エージェント</a></li>
+              <li><a href="#sec10" className="hover:underline" style={{ color: "#7c3a55" }}>10. よくある質問</a></li>
             </ol>
           </div>
         </div>
@@ -186,7 +195,7 @@ export default function ArticlePage() {
           <h2 className="text-2xl font-bold mb-6">女性がUXデザイナーとして活躍しやすい理由</h2>
           <div className="space-y-4 text-text-light leading-relaxed">
             <p>
-              IT人材における女性比率はまだ2割程度とされますが、UXは「ユーザーへの共感」と「コミュニケーション」が中核になるため、コーディング経験がなくても入りやすく、女性が強みを発揮しやすい領域です。ダイバーシティ推進とリモートワークの普及で、長くキャリアを築ける環境も整っています。
+              日本のITエンジニアの女性比率は19.5%という調査があり（<a href="/articles/data/" className="underline" style={{ color: "#7c3a55" }}>女性エンジニアのデータ集</a>に出典を掲載）、まだ少数です。そのなかでUXは「ユーザーの理解」と「関係者とのやり取り」が仕事の中心になるため、コーディング以外の経験を活かしやすい職種です。
             </p>
           </div>
           <div className="grid gap-6 md:grid-cols-2 mt-6">
@@ -306,7 +315,7 @@ export default function ArticlePage() {
           <h2 className="text-2xl font-bold mb-6">求人動向と将来性</h2>
           <div className="space-y-4 text-text-light leading-relaxed">
             <p>
-              UI/UXデザイナーは、IT業界の中でも需要の伸びが大きい職種のひとつです。あらゆる企業がプロダクトやサービスの「体験品質」で差別化を図るようになり、ユーザー課題を発見して体験を設計できる人材は不足気味。求人数は年々増加し、UI/UX兼任だけでなく、<strong>UXリサーチャー・サービスデザイナー</strong>といった専門職の募集も増えています。
+              IPA（情報処理推進機構）の「DX推進スキル標準」は、DXを進める人材の6つの類型のひとつに「デザイナー」を置き、「ビジネスの視点、顧客・ユーザー視点、コミュニケーション視点等を総合的にとらえ、製品・サービスの方針や開発のプロセスを策定する」役割と説明しています（出典: <a href="https://www.ipa.go.jp/jinzai/skill-standard/dss/about_dss-p.html" target="_blank" rel="noopener noreferrer" className="underline" style={{ color: "#7c3a55" }}>IPA「DX推進スキル標準（DSS-P）概要」</a>・2026年12月28日確認）。UI/UX兼任のほか、<strong>UXリサーチャー・サービスデザイナー</strong>といった専門職の募集もあります。求人数の推移を示す公的な統計は、当サイトでは確認できていません。
             </p>
             <p>
               特に伸びているのは、<strong>自社サービスを持つSaaS・事業会社</strong>と、<strong>DXを推進する大手・スタートアップ</strong>。これらはリモート求人も多く、女性が働き方を選びやすい領域です。AIはUI生成やワイヤーの叩き台づくりを効率化しますが、<strong>「誰のどんな課題を解くか」を定義するリサーチ・課題定義・意思決定</strong>はUXデザイナーの中核として残ります。むしろAIを使いこなしつつ、ユーザー理解と事業貢献を語れる人の市場価値は高まる見込みです。
@@ -359,6 +368,52 @@ export default function ArticlePage() {
         </div>
       </section>
 
+      {/* 40代の転職 */}
+      <section id="sec-40dai" className="py-10">
+        <div className="mx-auto max-w-4xl px-4">
+          <h2 className="text-2xl font-bold mb-6">40代でUXデザイナーに転職するとき</h2>
+          <div className="space-y-4 text-text-light leading-relaxed">
+            <p>
+              求人の募集・採用では、<strong>年齢にかかわりなく均等な機会を与えること</strong>が事業主に義務づけられています（労働施策総合推進法 第9条）。年齢を制限できるのは、施行規則で定めた例外に当たるときだけです。40代の応募で確認しておきたい例外を2つ挙げます（ほかの例外は出典の施行規則に定められています）。
+            </p>
+          </div>
+          <div className="overflow-x-auto mt-6">
+            <table className="w-full text-sm border-collapse">
+              <thead>
+                <tr style={{ backgroundColor: "#efe3d8" }}>
+                  <th className="border px-4 py-3 text-left" style={{ borderColor: "#d9c7b8" }}>例外</th>
+                  <th className="border px-4 py-3 text-left" style={{ borderColor: "#d9c7b8" }}>認められる条件</th>
+                  <th className="border px-4 py-3 text-left" style={{ borderColor: "#d9c7b8" }}>40代が求人票で見る点</th>
+                </tr>
+              </thead>
+              <tbody className="text-text-light">
+                <tr><td className="border px-4 py-3 font-bold" style={{ borderColor: "#d9c7b8" }}>定年を上限にする</td><td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}>定年の年齢を下回ることを条件にする募集。期間の定めのない労働契約に限る（施行規則 第1条の3第1項第1号）</td><td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}>「60歳未満（定年が60歳のため）」のような書き方なら、40代は応募できる</td></tr>
+                <tr><td className="border px-4 py-3 font-bold" style={{ borderColor: "#d9c7b8" }}>長期勤続によるキャリア形成</td><td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}>若い人などを期間の定めのない労働契約で募集する場合。職業経験を条件にせず、新卒者と同等の処遇で採用するときに限る（同項第3号イ）</td><td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}>「35歳以下」とあれば、この理由が書かれているかを見る。UXの実務経験を条件にする求人では、この例外は使えない</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div className="space-y-4 text-text-light leading-relaxed mt-6">
+            <p>
+              同じ条文は、仕事の内容と、応募者に求める適性・能力・経験などをできる限り明示するよう事業主に求めています（同条第2項）。年齢の欄だけで判断せず、<strong>リサーチ・情報設計・検証のどこまでの経験が求められているか</strong>を求人票で確認し、書かれていなければ応募前に問い合わせてください。
+            </p>
+            <p className="text-sm">
+              出典: e-Gov法令検索「<a href="https://laws.e-gov.go.jp/law/341AC0000000132" target="_blank" rel="noopener noreferrer" className="underline" style={{ color: "#7c3a55" }}>労働施策総合推進法</a>」「<a href="https://laws.e-gov.go.jp/law/341M50002000023" target="_blank" rel="noopener noreferrer" className="underline" style={{ color: "#7c3a55" }}>同法施行規則</a>」（2026年12月28日確認）
+            </p>
+          </div>
+          <div className="rounded-xl border p-6 mt-6 bg-white" style={{ borderColor: "#d9c7b8" }}>
+            <h3 className="text-lg font-bold mb-3" style={{ color: "#7c3a55" }}>40代で転職したデザイナーの公開体験談</h3>
+            <ul className="space-y-2 text-sm text-text-light">
+              <li>・<a href="https://note.com/osugisandesu/n/ncf0878113fc4" target="_blank" rel="noopener noreferrer" className="underline" style={{ color: "#7c3a55" }}>3人子持ちママなUXデザイナー(40代)が、人生初のスタートアップに転職して七転八起してるってよ</a>（osugi さん・note・2023年4月5日公開）</li>
+              <li>・<a href="https://techtekt.persol-career.co.jp/entry/culture/240312_02" target="_blank" rel="noopener noreferrer" className="underline" style={{ color: "#7c3a55" }}>40代ではじめて転職した私の気づきや学び</a>（パーソルキャリアの社員ブログ・制作会社から事業会社のUI/UXデザイナーへ・2024年3月12日公開）</li>
+            </ul>
+            <p className="mt-3 text-xs text-text-light">いずれも2026年12月28日に公開を確認しました。どちらもデザインや制作の経験がある人の例で、未経験からの転職ではありません。本文は転載していません。</p>
+          </div>
+          <p className="mt-6 text-sm text-text-light">
+            40代女性の転職入職率や賃金の変化は、厚生労働省の統計をもとに<a href="/articles/age-40s/" className="font-bold underline" style={{ color: "#7c3a55" }}>40代女性エンジニアの転職ガイド</a>でまとめています。
+          </p>
+        </div>
+      </section>
+
       {/* sec8 エージェント */}
       <section id="sec8" className="py-10" style={{ backgroundColor: "#f0e7dd" }}>
         <div className="mx-auto max-w-4xl px-4">
@@ -369,11 +424,11 @@ export default function ArticlePage() {
           <div className="space-y-6">
             <div className="rounded-xl border bg-white p-6" style={{ borderColor: "#d9c7b8" }}>
               <div className="flex items-center gap-3 mb-3"><h3 className="text-lg font-bold">レバテッククリエイター</h3><span className="inline-block rounded-full px-3 py-1 text-xs font-bold text-white" style={{ backgroundColor: "#7c3a55" }}>IT/クリエイティブ特化型</span></div>
-              <p className="text-sm text-text-light">IT・Web・ゲーム業界のデザイナー職に特化。UI/UXの求人が豊富で、ポートフォリオの見せ方までアドバイスが得られます。リモート求人も多く、女性アドバイザーの指名も可能です。</p>
+              <p className="text-sm text-text-light">IT・Web・ゲーム業界のデザイナー職に特化。職種を絞って求人を探したい人に向きます。女性の担当者を希望できるかは、面談の申込時に確認してください。</p>
             </div>
             <div className="rounded-xl border bg-white p-6" style={{ borderColor: "#d9c7b8" }}>
               <div className="flex items-center gap-3 mb-3"><h3 className="text-lg font-bold">Geekly</h3><span className="inline-block rounded-full px-3 py-1 text-xs font-bold text-white" style={{ backgroundColor: "#7c3a55" }}>IT特化型</span></div>
-              <p className="text-sm text-text-light">IT・Web・ゲーム業界に強く、年収アップ実績が豊富。SaaS・事業会社のUX求人も多く、スピーディーなマッチングと年収交渉力に定評があります。</p>
+              <p className="text-sm text-text-light">IT・Web・ゲーム業界に特化した転職エージェント。UX職の求人があるか、年収交渉をどこまで任せられるかは、面談で確認してください。</p>
             </div>
             <div className="rounded-xl border bg-white p-6" style={{ borderColor: "#d9c7b8" }}>
               <div className="flex items-center gap-3 mb-3"><h3 className="text-lg font-bold">type女性の転職エージェント</h3><span className="inline-block rounded-full px-3 py-1 text-xs font-bold text-white" style={{ backgroundColor: "#7c3a55" }}>女性特化型</span></div>
@@ -381,7 +436,7 @@ export default function ArticlePage() {
             </div>
           </div>
           <div className="mt-8 rounded-xl p-6 text-center" style={{ backgroundColor: "#efe3d8", border: "2px solid #7c3a55" }}>
-            <p className="font-bold text-lg mb-2">エージェント選びで転職の成否が決まる</p>
+            <p className="font-bold text-lg mb-2">UX職の求人を複数社で見比べる</p>
             <p className="text-sm text-text-light mb-4">複数登録して、自分に合ったアドバイザーを見つけてください。</p>
             <a href="/ranking/" className="inline-block rounded-full px-8 py-3 text-white font-bold transition-transform hover:scale-105" style={{ backgroundColor: "#c15f47" }}>女性エンジニアにおすすめの転職サイトランキングを見る</a>
           </div>
