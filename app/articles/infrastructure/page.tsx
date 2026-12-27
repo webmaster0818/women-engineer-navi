@@ -22,7 +22,7 @@ const structuredData = {
   "@type": "Article",
   headline: "女性インフラエンジニアの年収と夜勤の実態｜妊娠・育児中の深夜業の制限・未経験からの道【2026年】",
   datePublished: "2026-04-27",
-  dateModified: "2026-10-26",
+  dateModified: "2026-12-27",
   author: {
     "@type": "Organization",
     name: "CareeHUB for woman",
@@ -45,6 +45,14 @@ const faqData = {
   "@context": "https://schema.org",
   "@type": "FAQPage",
   mainEntity: [
+    {
+      "@type": "Question",
+      name: "インフラエンジニアの夜勤手当や健康診断に決まりはありますか？",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "あります。午後10時から午前5時までに働いた時間には、通常の賃金の25%以上の割増賃金が必要です（労働基準法第37条第4項）。深夜業を含む業務に常時従事する人には、その業務に就くときと6か月以内ごとに1回、会社が健康診断を行います（労働安全衛生規則第45条）。いずれも2026年12月27日にe-Gov法令検索で確認しました。",
+      },
+    },
     {
       "@type": "Question",
       name: "インフラエンジニアの平均年収はいくらですか？",
@@ -150,7 +158,7 @@ export default function ArticlePage() {
                 年収・夜勤の実態・妊娠育児中の深夜業の制限【2026年】
               </span>
             </h1>
-            <p className="mt-4 text-text-light">最終更新: 2026年10月26日</p>
+            <p className="mt-4 text-text-light">最終更新: 2026年12月27日</p>
           </div>
         </div>
       </section>
@@ -370,6 +378,21 @@ export default function ArticlePage() {
               <h3 className="text-lg font-bold mb-3" style={{ color: "#7c3a55" }}>回避策4: 社内SE・情シスへ転身する</h3>
               <p className="text-text-light text-sm leading-relaxed">自社システムを支える社内SEは日勤・土日休みが基本で、インフラ運用経験者の代表的な転身先です。詳しくは<a href="/articles/internal-se/" className="underline" style={{ color: "#7c3a55" }}>社内SE転職ガイド</a>をご覧ください。</p>
             </div>
+          </div>
+          <div className="mt-6 rounded-xl border bg-white p-6" style={{ borderColor: "#d9c7b8" }}>
+            <h3 id="yakin-rule" className="text-lg font-bold mb-3" style={{ color: "#7c3a55" }}>夜勤のある職場で決められている手当と健康診断</h3>
+            <p className="text-text-light text-sm leading-relaxed mb-3">夜勤がある場合に、会社が守ることは法令で決まっています。応募前や面接で、求人票の「夜勤手当」がこの割増賃金を含む金額か、別に支給されるかを確認しておくと、月収の見込み違いを防げます。</p>
+            <div className="overflow-x-auto">
+              <table className="w-full text-sm border-collapse">
+                <thead><tr style={{ backgroundColor: "#efe3d8" }}><th className="border px-3 py-2 text-left" style={{ borderColor: "#d9c7b8" }}>項目</th><th className="border px-3 py-2 text-left" style={{ borderColor: "#d9c7b8" }}>決まっていること</th><th className="border px-3 py-2 text-left" style={{ borderColor: "#d9c7b8" }}>根拠</th></tr></thead>
+                <tbody className="text-text-light">
+                  <tr><td className="border px-3 py-2" style={{ borderColor: "#d9c7b8" }}>深夜の割増賃金</td><td className="border px-3 py-2" style={{ borderColor: "#d9c7b8" }}>午後10時〜午前5時に働いた時間は、通常の賃金の25%以上を上乗せ（例：1時間あたり2,000円の人なら2,500円以上）</td><td className="border px-3 py-2" style={{ borderColor: "#d9c7b8" }}>労働基準法 第37条第4項</td></tr>
+                  <tr><td className="border px-3 py-2" style={{ borderColor: "#d9c7b8" }}>健康診断の回数</td><td className="border px-3 py-2" style={{ borderColor: "#d9c7b8" }}>深夜業を含む業務に常時従事する人は、その業務に就くときと、6か月以内ごとに1回</td><td className="border px-3 py-2" style={{ borderColor: "#d9c7b8" }}>労働安全衛生規則 第45条第1項・第13条第1項第3号ヌ</td></tr>
+                  <tr><td className="border px-3 py-2" style={{ borderColor: "#d9c7b8" }}>妊娠中・産後1年以内</td><td className="border px-3 py-2" style={{ borderColor: "#d9c7b8" }}>本人が請求すれば、会社は深夜業をさせられない</td><td className="border px-3 py-2" style={{ borderColor: "#d9c7b8" }}>労働基準法 第66条第3項</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p className="text-text-light text-xs mt-3">出典: e-Gov法令検索「<a href="https://laws.e-gov.go.jp/law/322AC0000000049" className="underline" target="_blank" rel="noopener noreferrer">労働基準法</a>」「<a href="https://laws.e-gov.go.jp/law/347M50002000032" className="underline" target="_blank" rel="noopener noreferrer">労働安全衛生規則</a>」（2026年12月27日確認）</p>
           </div>
           <div className="rounded-xl border bg-white p-6 mt-6" style={{ borderColor: "#d9c7b8" }}>
             <h3 className="text-lg font-bold mb-3" style={{ color: "#7c3a55" }}>妊娠中・子育て中に深夜業を断れる法律上のルール</h3>
