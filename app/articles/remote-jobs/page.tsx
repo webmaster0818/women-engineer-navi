@@ -402,7 +402,7 @@ export default function ArticlePage() {
             </a>
             <a href="/articles/regional-remote/" className="block rounded-xl border bg-white p-5 transition-shadow hover:shadow-md" style={{ borderColor: "#d9c7b8" }}>
               <h3 className="font-bold mb-1" style={{ color: "#7c3a55" }}>地方在住×リモート転職ガイド &rarr;</h3>
-              <p className="text-sm text-text-light">地方に住みながら都市部水準の年収で働く方法はこちら</p>
+              <p className="text-sm text-text-light">地方に住んだまま応募するときに求人票で確認する項目はこちら</p>
             </a>
           </div>
           <div className="space-y-4 text-text-light leading-relaxed mt-6">
@@ -582,7 +582,7 @@ export default function ArticlePage() {
             </a>
             <a href="/articles/regional-remote/" className="block rounded-xl border bg-white p-5 transition-shadow hover:shadow-md" style={{ borderColor: "#d9c7b8" }}>
               <h3 className="font-bold mb-1" style={{ color: "#7c3a55" }}>地方在住×リモート転職ガイド</h3>
-              <p className="text-sm text-text-light">地方から都市部水準で働く方法</p>
+              <p className="text-sm text-text-light">求人票の見方と家賃の違い</p>
             </a>
             <a href="/articles/mama-engineer/" className="block rounded-xl border bg-white p-5 transition-shadow hover:shadow-md" style={{ borderColor: "#d9c7b8" }}>
               <h3 className="font-bold mb-1" style={{ color: "#7c3a55" }}>ママエンジニアの働き方ガイド</h3>

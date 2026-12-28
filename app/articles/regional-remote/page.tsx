@@ -2,14 +2,14 @@ import type { Metadata } from "next";
 import Breadcrumb from "../../components/Breadcrumb";
 
 export const metadata: Metadata = {
-  title: "女性エンジニアが地方在住×フルリモートで転職するガイド｜東京水準の年収を地方で得る方法",
+  title: "地方在住でフルリモートのエンジニアに転職する方法｜女性が確認したい求人票の項目",
   description:
-    "地方在住の女性エンジニアがフルリモートで東京水準の年収を得る方法を実データで解説。家賃96万円差の地理的アービトラージ、フルリモート求人の現状、受かりやすい職種・条件、求人の探し方STEP、移住のリアルな注意点、育児・介護との両立とFAQまで網羅します。",
+    "地方に住んだままフルリモートのエンジニアとして転職する手順をまとめました。国の調査でみる地方のテレワーク割合と家賃の差、求人票の「就業場所の変更の範囲」の読み方、出社を求められるリスクの確かめ方、育児・介護との両立まで解説します。",
   alternates: { canonical: "/articles/regional-remote/" },
   openGraph: { images: ["/og-default.png"],
-    title: "女性エンジニアが地方在住×フルリモートで転職するガイド｜東京水準の年収を地方で得る方法",
+    title: "地方在住でフルリモートのエンジニアに転職する方法｜女性が確認したい求人票の項目",
     description:
-      "地方在住の女性エンジニアがフルリモートで東京水準の年収を得る方法・求人の探し方・移住の注意点・育児介護との両立を実データで解説。",
+      "地方在住のままフルリモートのエンジニアに転職する手順と、求人票・労働条件通知書で確認したい項目を、国の調査と法令をもとに解説。",
     url: "https://women-engineer.com/articles/regional-remote/",
     type: "article",
     siteName: "CareeHUB for woman",
@@ -21,9 +21,9 @@ const structuredData = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline:
-    "女性エンジニアが地方在住×フルリモートで転職するガイド｜東京水準の年収を地方で得る方法",
+    "地方在住でフルリモートのエンジニアに転職する方法｜女性が確認したい求人票の項目",
   datePublished: "2026-06-10",
-  dateModified: "2026-10-23",
+  dateModified: "2026-12-28",
   author: {
     "@type": "Organization",
     name: "CareeHUB for woman",
@@ -35,7 +35,7 @@ const structuredData = {
     url: "https://women-engineer.com",
   },
   description:
-    "地方在住の女性エンジニアがフルリモートで東京水準の年収を得る方法・求人の探し方・移住の注意点・育児介護との両立を実データで解説。",
+    "地方在住のままフルリモートのエンジニアに転職する手順と、求人票・労働条件通知書で確認したい項目を、国の調査と法令をもとに解説。",
   mainEntityOfPage: {
     "@type": "WebPage",
     "@id": "https://women-engineer.com/articles/regional-remote/",
@@ -51,7 +51,7 @@ const faqData = {
       name: "地方に住みながら東京の企業にフルリモートで転職できますか？",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "可能です。全国どこからでも応募できる「居住地不問・全国フルリモート」の求人がエンジニア領域で増えており、フルリモート対応求人は2023年比で約28%増、AI・クラウド領域では30%超の伸びとされています。dodaの調査では上場・非上場あわせて約62%の企業がリモート採用を戦略的に位置づけています。求人票で『居住地不問』『フルリモート（出社なし）』『地方在住可』と明記されたものを選べば、北海道や九州に住みながら東京本社の開発チームに所属することも現実的です。応募時は『将来も出社義務が発生しないか』を必ずご確認ください。",
+        text: "できます。ただし「リモート可」だけの求人には、週に数日の出社があるものも含まれます。求人票で「居住地不問」「出社なし」と書かれているかを見たうえで、労働条件通知書の「就業の場所」と「変更の範囲」に自宅がどう書かれているかを確認してください。2024年4月から、会社は採用時に就業場所の変更の範囲も明示することになっています。",
       },
     },
     {
@@ -59,7 +59,7 @@ const faqData = {
       name: "地方在住でフルリモートだと年収は下がりますか？",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "東京本社のフルリモート求人は勤務地に関係なく東京水準の給与テーブルが適用されることが多く、年収は下がりません。むしろ重要なのは「実質的な手取りの豊かさ」です。同じスキルでも、地元企業に勤めた場合と東京企業にフルリモートで勤めた場合では、経験5年で年収が200〜400万円変わるケースもあります。さらに家賃は地方都市なら東京の半額程度（東京15万円のワンルームが地方では同予算で2LDK、1LDK比較で年間約96万円の差）になり、同じ年収でも貯蓄・投資に回せる額が大きく増えます。これが地理的アービトラージと呼ばれる戦略です。",
+        text: "会社の賃金制度によります。住む場所にかかわらず同じ給与表を使う会社もあれば、地域によって手当や基本給を変える会社もあるため、面接か内定時に「居住地で賃金が変わるか」「引っ越した場合に見直しがあるか」を確認してください。支出の面では家賃の差が大きく、総務省の令和5年住宅・土地統計調査では、民営借家の平均家賃は東京都が月94,802円、最も低い宮崎県が月46,290円です。",
       },
     },
     {
@@ -67,7 +67,7 @@ const faqData = {
       name: "未経験や経験浅めでも地方からフルリモート転職できますか？",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "フルリモートかつ全国採用の求人は人気が高く倍率も上がるため、完全未経験での即フルリモートはややハードルが高めです。多くの全国フルリモート求人は実務経験2年以上を目安に求めます。現実的なルートは、(1)まず出社可能な範囲やハイブリッドで1〜2年の実務経験を積む、(2)そのうえでバックエンド・インフラ・QAなどリモート親和性の高い職種でフルリモートに移る、という二段構えです。未経験の場合は、地方移住を急がず、現職や通勤可能な企業で経験を積んでからフルリモートに切り替えると成功率が上がります。",
+        text: "応募できる求人はありますが、入社後しばらくは出社して研修を受ける条件の会社もあります。実務経験が浅い場合は、通える範囲の会社や出社併用の働き方で経験を積み、その後にフルリモートへ移る方法も検討してください。応募時は「研修期間の出社の有無」「質問できる時間と手段」を確認すると、入社後の行き違いを減らせます。",
       },
     },
     {
@@ -75,7 +75,7 @@ const faqData = {
       name: "地方移住×フルリモートは育児・介護と両立しやすいですか？",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "相性は非常に適しています。通勤がゼロになることで往復の時間がそのまま可処分時間になり、保育園の送迎や子どもの急な発熱、親の通院付き添いに柔軟に対応できます。フレックスや裁量労働制を併用できる求人なら、中抜けして家事・育児・介護をこなし、夜に作業を戻すといった働き方も可能です。地方都市は東京に比べて待機児童が少ない地域や保育料の負担が軽い地域もあり、広い住居で在宅ワーク用の個室を確保しやすいのも利点です。ただし会社のリモート方針が将来変わらないか、子の体調不良時の働き方が認められるかは入社前にご確認ください。",
+        text: "通勤の時間がなくなるため、送迎や通院の付き添いの予定は組みやすくなります。一方で、勤務時間中に育児や介護ができるとは限りません。中抜けの扱い、始業・終業時刻を変えられるか、子どもの急な発熱のときの連絡方法を入社前に確認してください。",
       },
     },
     {
@@ -83,7 +83,7 @@ const faqData = {
       name: "地方からフルリモート求人を探すのにおすすめの方法は？",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "求人サイトの『フルリモート』『完全在宅』『居住地不問』での絞り込みと、IT特化型・女性特化型エージェントの併用が効率的です。Remoguやpaiza転職、Green、女の転職typeなどはフルリモート求人の特集や時短×フルリモートの絞り込みがあり、地方在住者でも探しやすくなっています。ただし求人票には出ない『出社頻度の実態』『地方在住者の在籍実績』『リモート手当や帰省時の交通費』などは、エージェントに確認してもらうのが確実です。レバテックキャリアなどIT特化型は技術を正当に評価し東京水準の年収交渉に強く、女性特化型は働き方の条件で絞り込みやすいので2〜3社の併用がおすすめです。",
+        text: "転職サイトで「フルリモート」「完全在宅」「居住地不問」の条件を使って探し、求人票だけでは分からない出社の頻度や、同じように地方に住む社員がいるかは、面接か転職エージェントを通じて確認する方法が確実です。1社だけでは求人が偏るため、2〜3社を併用して比べてください。",
       },
     },
   ],
@@ -111,7 +111,7 @@ export default function ArticlePage() {
             items={[
               { label: "ホーム", href: "/" },
               { label: "転職コラム", href: "/articles/category-index/" },
-              { label: "地方在住×フルリモートで転職するガイド" },
+              { label: "地方在住でフルリモートに転職する方法" },
             ]}
           />
           <div className="mt-4">
@@ -122,12 +122,12 @@ export default function ArticlePage() {
               地域別ガイド
             </span>
             <h1 className="mt-4 text-3xl font-bold leading-tight md:text-4xl">
-              女性エンジニアが地方在住×フルリモートで転職するガイド
+              地方在住でフルリモートのエンジニアに転職する方法
               <span className="block text-lg font-medium text-text-light mt-2 md:text-xl">
-                東京水準の年収を地方で得る方法を実データで解説
+                女性が確認したい求人票の項目と、暮らしの費用の違い
               </span>
             </h1>
-            <p className="mt-4 text-text-light">最終更新: 2026年6月10日</p>
+            <p className="mt-4 text-text-light">最終更新: 2026年12月28日</p>
           </div>
         </div>
       </section>
@@ -138,10 +138,10 @@ export default function ArticlePage() {
           <div className="rounded-xl border p-6" style={{ borderColor: "#d9c7b8", backgroundColor: "#f0e7dd" }}>
             <h2 className="text-lg font-bold mb-4">目次</h2>
             <ol className="space-y-2 text-sm">
-              <li><a href="#sec1" className="hover:underline" style={{ color: "#7c3a55" }}>1. 地方在住×フルリモートのリアル</a></li>
-              <li><a href="#sec2" className="hover:underline" style={{ color: "#7c3a55" }}>2. フルリモート求人の現状（求人数・割合）</a></li>
-              <li><a href="#sec3" className="hover:underline" style={{ color: "#7c3a55" }}>3. 地方在住で東京水準の年収を得るメリット</a></li>
-              <li><a href="#sec4" className="hover:underline" style={{ color: "#7c3a55" }}>4. フルリモートで受かりやすい職種・条件</a></li>
+              <li><a href="#sec1" className="hover:underline" style={{ color: "#7c3a55" }}>1. 地方に住んだままフルリモートで働けるか</a></li>
+              <li><a href="#sec2" className="hover:underline" style={{ color: "#7c3a55" }}>2. 地方のテレワークの割合（国の調査）</a></li>
+              <li><a href="#sec3" className="hover:underline" style={{ color: "#7c3a55" }}>3. 家賃と年収の考え方</a></li>
+              <li><a href="#sec4" className="hover:underline" style={{ color: "#7c3a55" }}>4. 応募前に求人票で確認する項目</a></li>
               <li><a href="#sec5" className="hover:underline" style={{ color: "#7c3a55" }}>5. フルリモート求人の探し方（STEP）</a></li>
               <li><a href="#sec6" className="hover:underline" style={{ color: "#7c3a55" }}>6. 移住前に知るべき注意点</a></li>
               <li><a href="#sec7" className="hover:underline" style={{ color: "#7c3a55" }}>7. 女性のライフプランとの相性（育児・介護）</a></li>
@@ -152,92 +152,108 @@ export default function ArticlePage() {
         </div>
       </section>
 
-      {/* sec1 地方在住×フルリモートのリアル */}
+      {/* sec1 地方に住んだまま働けるか */}
       <section id="sec1" className="py-10">
         <div className="mx-auto max-w-4xl px-4">
-          <h2 className="text-2xl font-bold mb-6">地方在住×フルリモートのリアル</h2>
+          <h2 className="text-2xl font-bold mb-6">地方に住んだままフルリモートで働けるか</h2>
           <div className="space-y-4 text-text-light leading-relaxed">
             <p>
-              「地方に住みながら、東京の企業でフルリモートで働く」――数年前まで一部の人だけの働き方でしたが、いまは現実的な選択肢になりました。クラウド・チャット・ビデオ会議の普及で、開発業務はインターネットさえあれば場所を問わず完結します。企業側もオフィスコストの削減と全国規模の人材確保を狙い、<strong>居住地不問の「全国フルリモート」求人</strong>を積極的に出し始めています。
+              地方に住みながら、東京など離れた地域の会社でエンジニアとして働くことはできます。情報通信業はテレワークの経験者が最も多い業種で、国土交通省の令和7年度調査では、会社などに雇われて働く人の<strong>74.1%</strong>がテレワークをしたことがあると答えています（全業種では25.2%）。
             </p>
             <p>
-              この記事が扱うのは、リモートワーク全般ではなく<strong>「地方に住む女性エンジニアが、フルリモートで東京水準の収入を得る」</strong>という軸です。ポイントは、給与は勤務地ではなく所属企業の水準で決まるのに対し、生活コスト（特に家賃）は住む場所で決まるという「ねじれ」を味方につけること。これを<strong>地理的アービトラージ</strong>と呼びます。
-            </p>
-            <p>
-              実際、同じスキルのエンジニアが地元企業に勤めた場合と東京企業にフルリモートで勤めた場合では、経験5年で<strong>年収が200〜400万円変わる</strong>ケースもあります。さらに家賃の差が貯蓄に直結するため、「東京で働くより手元に残るお金が多い」という逆転も起こり得ます。
+              ただし、この数字には週に1日だけ在宅で働く人も含まれます。地方から応募するときに見分けたいのは、テレワークの有無ではなく<strong>「出社しなくても働き続けられる契約か」</strong>です。
             </p>
             <div className="rounded-xl border p-6 mt-6" style={{ borderColor: "#d9c7b8" }}>
-              <h3 className="text-lg font-bold mb-4" style={{ color: "#7c3a55" }}>この働き方が成り立つ3つの前提</h3>
+              <h3 className="text-lg font-bold mb-4" style={{ color: "#7c3a55" }}>先に確認したい3つのこと</h3>
               <ul className="space-y-3">
-                <li className="flex items-start gap-2"><span style={{ color: "#7c3a55" }} className="mt-1 font-bold">&#10003;</span><span>開発業務はオンラインで完結し、成果がコード・チケットとして残る</span></li>
-                <li className="flex items-start gap-2"><span style={{ color: "#7c3a55" }} className="mt-1 font-bold">&#10003;</span><span>企業が「居住地不問・出社なし」を制度として明文化している</span></li>
-                <li className="flex items-start gap-2"><span style={{ color: "#7c3a55" }} className="mt-1 font-bold">&#10003;</span><span>自走できる実務スキル（目安：実務2年以上）と非同期コミュニケーション力</span></li>
+                <li>1. 求人票に「居住地不問」「出社なし」と書かれているか</li>
+                <li>2. 労働条件通知書の「就業の場所」と「変更の範囲」に、自宅がどう書かれているか</li>
+                <li>3. 入社時の研修や年に数回の出社があるか。その交通費と宿泊費はだれが負担するか</li>
               </ul>
             </div>
           </div>
         </div>
       </section>
 
-      {/* sec2 フルリモート求人の現状（表） */}
+      {/* sec2 地方のテレワークの割合 */}
       <section id="sec2" className="py-10" style={{ backgroundColor: "#f0e7dd" }}>
         <div className="mx-auto max-w-4xl px-4">
-          <h2 className="text-2xl font-bold mb-6">フルリモート求人の現状（求人数・割合）</h2>
+          <h2 className="text-2xl font-bold mb-6">地方のテレワークの割合（国の調査）</h2>
           <div className="space-y-4 text-text-light leading-relaxed">
             <p>
-              フルリモート対応のエンジニア求人は<strong>2023年比で約28%増</strong>、AI・クラウド領域では<strong>30%超</strong>の伸びとされ、dodaの調査では上場・非上場あわせて<strong>約62%</strong>の企業がリモート採用を戦略的に位置づけています。主要求人サイトの「フルリモート」掲載状況を整理すると、地方在住者が応募できる母数は十分にあります（件数は変動するため目安です）。
+              テレワークをしたことがある人の割合は、住んでいる地域で2倍以上の差があります。
             </p>
           </div>
           <div className="overflow-x-auto mt-6">
             <table className="w-full text-sm border-collapse">
               <thead>
                 <tr style={{ backgroundColor: "#efe3d8" }}>
-                  <th className="border px-4 py-3 text-left" style={{ borderColor: "#d9c7b8" }}>探し方・媒体</th>
-                  <th className="border px-4 py-3 text-left" style={{ borderColor: "#d9c7b8" }}>特徴</th>
-                  <th className="border px-4 py-3 text-left" style={{ borderColor: "#d9c7b8" }}>地方在住者の使いどころ</th>
+                  <th className="border px-4 py-3 text-left" style={{ borderColor: "#d9c7b8" }}>住んでいる地域</th>
+                  <th className="border px-4 py-3 text-left" style={{ borderColor: "#d9c7b8" }}>テレワークをしたことがある</th>
+                  <th className="border px-4 py-3 text-left" style={{ borderColor: "#d9c7b8" }}>直近1年間に実施した</th>
                 </tr>
               </thead>
               <tbody className="text-text-light">
-                <tr>
-                  <td className="border px-4 py-3 font-bold" style={{ borderColor: "#d9c7b8" }}>大手総合（doda / マイナビ）</td>
-                  <td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}>「フルリモート・完全在宅」の専用検索あり。年収900万円以上の高待遇も</td>
-                  <td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}>母数が多い。勤務地で弾かれない「居住地不問」を軸に絞る</td>
-                </tr>
-                <tr style={{ backgroundColor: "#fff" }}>
-                  <td className="border px-4 py-3 font-bold" style={{ borderColor: "#d9c7b8" }}>IT特化（paiza転職 / Green）</td>
-                  <td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}>フルリモート特集・技術スタックで検索可能</td>
-                  <td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}>東京水準の自社開発・SaaSが多く年収を落とさず探せる</td>
-                </tr>
-                <tr>
-                  <td className="border px-4 py-3 font-bold" style={{ borderColor: "#d9c7b8" }}>リモート専門（Remogu 等）</td>
-                  <td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}>掲載が原則フルリモート。地方・海外在住者前提の運用</td>
-                  <td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}>「出社なし」が標準。条件のミスマッチが起きにくい</td>
-                </tr>
-                <tr style={{ backgroundColor: "#fff" }}>
-                  <td className="border px-4 py-3 font-bold" style={{ borderColor: "#d9c7b8" }}>女性特化（女の転職type 等）</td>
-                  <td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}>「完全在宅×時短勤務」など働き方条件で絞り込み可</td>
-                  <td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}>育児・介護と両立する条件を最優先で探せる</td>
-                </tr>
-                <tr>
-                  <td className="border px-4 py-3 font-bold" style={{ borderColor: "#d9c7b8" }}>フリーランス（Remogu / 各種）</td>
-                  <td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}>フルリモート案件が豊富。実務経験者向け</td>
-                  <td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}>地方在住でも東京単価の案件を受けられる</td>
-                </tr>
+                <tr><td className="border px-4 py-3 font-bold" style={{ borderColor: "#d9c7b8" }}>首都圏（東京・埼玉・千葉・神奈川）</td><td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}>37.7%</td><td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}>28.1%</td></tr>
+                <tr><td className="border px-4 py-3 font-bold" style={{ borderColor: "#d9c7b8" }}>近畿圏（京都・大阪・兵庫・奈良）</td><td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}>25.0%</td><td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}>15.6%</td></tr>
+                <tr><td className="border px-4 py-3 font-bold" style={{ borderColor: "#d9c7b8" }}>中京圏（愛知・岐阜・三重）</td><td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}>22.8%</td><td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}>14.3%</td></tr>
+                <tr><td className="border px-4 py-3 font-bold" style={{ borderColor: "#d9c7b8" }}>地方都市圏（上記以外の道県）</td><td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}>17.2%</td><td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}>9.8%</td></tr>
+                <tr><td className="border px-4 py-3 font-bold" style={{ borderColor: "#d9c7b8" }}>全国</td><td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}>25.2%</td><td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}>16.8%</td></tr>
               </tbody>
             </table>
           </div>
           <p className="text-text-light leading-relaxed mt-4 text-sm">
-            注意したいのは、「リモート可」と書かれていても実態は<strong>ハイブリッド（週数日出社）</strong>のことがある点です。地方在住者は<strong>「フルリモート＝出社なし／居住地不問」</strong>と明記された求人だけを母数として扱ってください。
+            出典：<a href="https://www.mlit.go.jp/report/press/content/001989216.pdf" target="_blank" rel="noopener noreferrer" className="underline">国土交通省「令和7年度 テレワーク人口実態調査」</a>（2026年3月公表・2026年12月28日確認）。雇われて働く人の回答です。
+          </p>
+          <p className="text-text-light leading-relaxed mt-4">
+            地元の会社だけで探すと、テレワークのできる職場は見つけにくい可能性があります。勤務地を住んでいる県に限定せず、「フルリモート」「居住地不問」を条件に全国の求人から探すほうが、選択肢を広げられます。
           </p>
         </div>
       </section>
 
-      {/* sec3 メリット（年収・生活コスト） */}
+      {/* sec3 家賃と年収 */}
       <section id="sec3" className="py-10">
         <div className="mx-auto max-w-4xl px-4">
-          <h2 className="text-2xl font-bold mb-6">地方在住で東京水準の年収を得るメリット</h2>
+          <h2 className="text-2xl font-bold mb-6">家賃と年収の考え方</h2>
           <div className="space-y-4 text-text-light leading-relaxed">
             <p>
-              最大のメリットは、<strong>収入は東京水準・支出は地方水準</strong>という組み合わせです。下表は東京と地方都市の生活コスト差のイメージです（地域・物件で変動します）。
+              地方に住む利点として金額で確かめやすいのは家賃です。総務省の令和5年住宅・土地統計調査による、民営借家の1か月あたりの平均家賃は次のとおりです。
+            </p>
+          </div>
+          <div className="overflow-x-auto mt-6">
+            <table className="w-full text-sm border-collapse">
+              <thead>
+                <tr style={{ backgroundColor: "#efe3d8" }}>
+                  <th className="border px-4 py-3 text-left" style={{ borderColor: "#d9c7b8" }}>地域</th>
+                  <th className="border px-4 py-3 text-left" style={{ borderColor: "#d9c7b8" }}>平均家賃（月）</th>
+                  <th className="border px-4 py-3 text-left" style={{ borderColor: "#d9c7b8" }}>東京都との差（年）</th>
+                </tr>
+              </thead>
+              <tbody className="text-text-light">
+                <tr><td className="border px-4 py-3 font-bold" style={{ borderColor: "#d9c7b8" }}>東京23区</td><td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}>100,530円</td><td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}>—</td></tr>
+                <tr><td className="border px-4 py-3 font-bold" style={{ borderColor: "#d9c7b8" }}>東京都</td><td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}>94,802円</td><td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}>—</td></tr>
+                <tr><td className="border px-4 py-3 font-bold" style={{ borderColor: "#d9c7b8" }}>全国</td><td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}>65,496円</td><td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}>約35万円低い</td></tr>
+                <tr><td className="border px-4 py-3 font-bold" style={{ borderColor: "#d9c7b8" }}>青森県</td><td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}>46,340円</td><td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}>約58万円低い</td></tr>
+                <tr><td className="border px-4 py-3 font-bold" style={{ borderColor: "#d9c7b8" }}>宮崎県（最も低い）</td><td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}>46,290円</td><td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}>約58万円低い</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-text-light leading-relaxed mt-4 text-sm">
+            出典：<a href="https://www.jili.or.jp/lifeplan/houseeconomy/10111.html" target="_blank" rel="noopener noreferrer" className="underline">生命保険文化センター（総務省「住宅・土地統計調査」令和5年をもとに作成）</a>（2026年12月28日確認）。年間の差は当サイトで計算しました。広さや築年数の違いは調整していません。
+          </p>
+          <p className="text-text-light leading-relaxed mt-4">
+            年収は、住む場所で賃金を変える会社と変えない会社があります。内定前に<strong>「居住地によって基本給や手当が変わるか」「入社後に引っ越した場合に見直しがあるか」</strong>を聞いてください。車が必要な地域では、購入費と維持費も家賃の差から差し引いて考えます。
+          </p>
+        </div>
+      </section>
+
+      {/* sec4 求人票で確認する項目 */}
+      <section id="sec4" className="py-10" style={{ backgroundColor: "#f0e7dd" }}>
+        <div className="mx-auto max-w-4xl px-4">
+          <h2 className="text-2xl font-bold mb-6">応募前に求人票で確認する項目</h2>
+          <div className="space-y-4 text-text-light leading-relaxed mb-6">
+            <p>
+              会社は採用時に、「就業の場所及び従事すべき業務に関する事項」を書面などで示す必要があります。この事項には<strong>「就業の場所及び従事すべき業務の変更の範囲を含む」</strong>と定められています（労働基準法施行規則 第5条）。将来の出社や転勤の可能性を、口頭の説明ではなく書面で確かめられます。
             </p>
           </div>
           <div className="overflow-x-auto mt-6">
@@ -245,68 +261,21 @@ export default function ArticlePage() {
               <thead>
                 <tr style={{ backgroundColor: "#efe3d8" }}>
                   <th className="border px-4 py-3 text-left" style={{ borderColor: "#d9c7b8" }}>項目</th>
-                  <th className="border px-4 py-3 text-left" style={{ borderColor: "#d9c7b8" }}>東京</th>
-                  <th className="border px-4 py-3 text-left" style={{ borderColor: "#d9c7b8" }}>地方都市</th>
+                  <th className="border px-4 py-3 text-left" style={{ borderColor: "#d9c7b8" }}>見るところ</th>
                 </tr>
               </thead>
               <tbody className="text-text-light">
-                <tr><td className="border px-4 py-3 font-bold" style={{ borderColor: "#d9c7b8" }}>家賃（1LDK目安）</td><td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}>約15万円/月</td><td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}>約7万円/月（年約96万円安）</td></tr>
-                <tr style={{ backgroundColor: "#f0e7dd" }}><td className="border px-4 py-3 font-bold" style={{ borderColor: "#d9c7b8" }}>同予算で借りられる広さ</td><td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}>ワンルーム</td><td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}>2LDK（在宅用の個室を確保しやすい）</td></tr>
-                <tr><td className="border px-4 py-3 font-bold" style={{ borderColor: "#d9c7b8" }}>通勤</td><td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}>満員電車・片道1時間も</td><td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}>フルリモートなら通勤ゼロ</td></tr>
-                <tr style={{ backgroundColor: "#f0e7dd" }}><td className="border px-4 py-3 font-bold" style={{ borderColor: "#d9c7b8" }}>給与テーブル</td><td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}>東京水準</td><td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}>東京本社の求人なら同じ東京水準</td></tr>
+                <tr><td className="border px-4 py-3 font-bold" style={{ borderColor: "#d9c7b8" }}>就業の場所</td><td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}>「自宅」と書かれているか。本社の住所だけなら、在宅勤務の根拠になる規程を確認する</td></tr>
+                <tr><td className="border px-4 py-3 font-bold" style={{ borderColor: "#d9c7b8" }}>変更の範囲</td><td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}>「会社の定める場所」とあれば、出社や転勤を求められる可能性がある。どのような場合に変わるかを質問する</td></tr>
+                <tr><td className="border px-4 py-3 font-bold" style={{ borderColor: "#d9c7b8" }}>研修・定例の出社</td><td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}>入社時の研修、年に数回の全社会議などの頻度。交通費と宿泊費の負担</td></tr>
+                <tr><td className="border px-4 py-3 font-bold" style={{ borderColor: "#d9c7b8" }}>費用の負担</td><td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}>通信費・電気代・机や椅子の費用、パソコンの貸与の有無</td></tr>
+                <tr><td className="border px-4 py-3 font-bold" style={{ borderColor: "#d9c7b8" }}>勤務時間</td><td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}>始業・終業の時刻、中抜けの扱い、連絡がつく必要のある時間帯</td></tr>
               </tbody>
             </table>
           </div>
-          <div className="rounded-xl border p-6 mt-6" style={{ borderColor: "#d9c7b8" }}>
-            <h3 className="text-lg font-bold mb-3" style={{ color: "#7c3a55" }}>地理的アービトラージで得られる3つの実利</h3>
-            <ul className="space-y-2 text-sm text-text-light">
-              <li>① <strong>貯蓄・投資余力の増加</strong>：家賃差の年約96万円がそのまま手元に残る</li>
-              <li>② <strong>住環境の向上</strong>：広い住居で在宅ワーク用の個室を確保でき集中力が上がる</li>
-              <li>③ <strong>時間の創出</strong>：通勤ゼロで往復2時間が家事・育児・学習・休息に回せる</li>
-            </ul>
-          </div>
           <p className="text-text-light leading-relaxed mt-4 text-sm">
-            関東のフルスタックエンジニアが456万〜755万円のレンジである一方、九州・沖縄の地元求人は398万〜406万円というデータもあり、地方の<strong>地元企業に限定すると年収は下がりがち</strong>。だからこそ「地方に住んだまま東京企業にフルリモートで所属する」ことに大きな意味があります。
+            出典：<a href="https://laws.e-gov.go.jp/law/322M40000100023" target="_blank" rel="noopener noreferrer" className="underline">労働基準法施行規則（e-Gov法令検索）</a>（2026年12月28日確認）。表の「見るところ」は当サイトの整理です。
           </p>
-        </div>
-      </section>
-
-      {/* sec4 受かりやすい職種・条件 */}
-      <section id="sec4" className="py-10" style={{ backgroundColor: "#f0e7dd" }}>
-        <div className="mx-auto max-w-4xl px-4">
-          <h2 className="text-2xl font-bold mb-6">フルリモートで受かりやすい職種・条件</h2>
-          <div className="space-y-4 text-text-light leading-relaxed mb-6">
-            <p>
-              フルリモートは人気が高く倍率も上がりやすいため、<strong>成果がオンラインで完結し可視化されやすい職種</strong>ほど採用が通りやすい傾向です。多くの全国フルリモート求人は<strong>実務経験2年以上</strong>を目安に求めます。
-            </p>
-          </div>
-          <div className="grid gap-6 md:grid-cols-2">
-            <div className="rounded-xl border bg-white p-6" style={{ borderColor: "#d9c7b8" }}>
-              <h3 className="text-lg font-bold mb-3" style={{ color: "#7c3a55" }}>バックエンドエンジニア</h3>
-              <p className="text-text-light text-sm leading-relaxed">サーバー・API・DBはオンラインで完結。Python・Goなど高需要言語＋SaaS/自社開発はフルリモート求人が特に多く、東京水準の年収を保ちやすい職種です。</p>
-            </div>
-            <div className="rounded-xl border bg-white p-6" style={{ borderColor: "#d9c7b8" }}>
-              <h3 className="text-lg font-bold mb-3" style={{ color: "#7c3a55" }}>インフラ・クラウドエンジニア</h3>
-              <p className="text-text-light text-sm leading-relaxed">クラウド普及で構築・運用がリモート化。AWS/Azure/GCP・Terraformの経験が評価され、求人サイトに2万件超のフルリモート求人が並ぶ需要の高い領域です。</p>
-            </div>
-            <div className="rounded-xl border bg-white p-6" style={{ borderColor: "#d9c7b8" }}>
-              <h3 className="text-lg font-bold mb-3" style={{ color: "#7c3a55" }}>フロントエンド／フルスタック</h3>
-              <p className="text-text-light text-sm leading-relaxed">画面実装も完全オンライン。React/TypeScriptの実績があると強く、地方在住フルスタックでも東京水準の年収レンジを狙えます。</p>
-            </div>
-            <div className="rounded-xl border bg-white p-6" style={{ borderColor: "#d9c7b8" }}>
-              <h3 className="text-lg font-bold mb-3" style={{ color: "#7c3a55" }}>QA／テストエンジニア</h3>
-              <p className="text-text-light text-sm leading-relaxed">テスト設計・自動化は在宅と相性が良く、開発職より未経験寄りでも入りやすい入り口。まず経験を積んで他職種へ広げる足がかりにも。</p>
-            </div>
-          </div>
-          <div className="rounded-xl border p-6 mt-6 bg-white" style={{ borderColor: "#d9c7b8" }}>
-            <h3 className="text-lg font-bold mb-3" style={{ color: "#7c3a55" }}>地方在住で通過率を上げる条件・準備</h3>
-            <ul className="space-y-2 text-sm text-text-light">
-              <li>・<strong>実務2年以上の自走力</strong>を示す（指示待ちでなく自分でタスクを進められる）</li>
-              <li>・<strong>非同期コミュニケーション</strong>の実績（Slack/ドキュメントで進捗を可視化した経験）</li>
-              <li>・<strong>GitHub・ポートフォリオ</strong>でコードを見せ、地理的なハンデを実力で打ち消す</li>
-              <li>・募集が「居住地不問・出社なし」かを最初に確認し、ミスマッチ応募を避ける</li>
-            </ul>
-          </div>
         </div>
       </section>
 
@@ -320,11 +289,11 @@ export default function ArticlePage() {
           <div className="space-y-4">
             {[
               ["STEP1", "条件を「フルリモート×居住地不問」に固定する", "検索条件で『フルリモート』『完全在宅』『居住地不問』を必須に。『リモート可』だけの求人は週数日出社のハイブリッドが混ざるため、地方在住者は明確に除外する。"],
-              ["STEP2", "媒体を役割で使い分ける", "母数は大手総合（doda/マイナビ）、技術で絞るならpaiza転職/Green、出社なし前提ならRemogu、働き方条件なら女の転職type。最低2〜3媒体を並行する。"],
-              ["STEP3", "IT特化×女性特化のエージェントに登録する", "求人票に出ない『出社頻度の実態』『地方在住者の在籍実績』『リモート手当』を確認してもらう。IT特化は東京水準の年収交渉、女性特化は時短・両立条件に強い。"],
-              ["STEP4", "応募前に『フルリモートの持続性』を確認する", "経営陣がリモートをどう位置づけているか、過去に出社回帰がなかったかを質問。将来のポリシー変更リスクを面接で潰しておく。"],
+              ["STEP2", "媒体を役割で使い分ける", "総合型の転職サイト、IT特化型の転職サイト、女性向けの転職サイトを組み合わせる。扱う求人が異なるため、2〜3媒体を並行して比べる。"],
+              ["STEP3", "IT特化×女性特化のエージェントに登録する", "求人票に出ない『出社頻度の実態』『地方在住者の在籍実績』『リモート手当』を確認してもらう。IT特化型には技術と職種の条件を、女性特化型には時短や両立の条件を中心に相談する。"],
+              ["STEP4", "応募前に『フルリモートの持続性』を確認する", "経営陣がリモートをどう位置づけているか、過去に出社回帰がなかったかを質問。方針が変わったときに在宅勤務を続けられるかも聞いておく。"],
               ["STEP5", "オンライン前提で選考に臨む", "面接・コーディングテストもオンライン。GitHubやポートフォリオ、非同期で進めた実績を提示し、『離れていても問題なく働ける』ことを具体的に示す。"],
-              ["STEP6", "内定後は労働条件通知書で『勤務地・出社義務』を書面確認", "口頭の『フルリモートでOK』だけで決めない。雇用契約・就業規則でフルリモートが制度化されているかを必ず文書で確認してから入社する。"],
+              ["STEP6", "内定後は労働条件通知書で『勤務地・出社義務』を書面確認", "口頭の『フルリモートでOK』だけで決めない。労働条件通知書の「就業の場所」と「変更の範囲」、在宅勤務の規程を文書で確認してから入社する。"],
             ].map(([step, title, desc], i) => (
               <div key={i} className="flex gap-4 rounded-xl border bg-white p-5" style={{ borderColor: "#d9c7b8" }}>
                 <span className="flex-shrink-0 rounded-full px-3 py-1 h-fit text-xs font-bold text-white" style={{ backgroundColor: "#7c3a55" }}>{step}</span>
@@ -352,7 +321,7 @@ export default function ArticlePage() {
             </div>
             <div className="rounded-xl border bg-white p-6" style={{ borderColor: "#d9c7b8" }}>
               <h3 className="text-lg font-bold mb-3" style={{ color: "#7c3a55" }}>2. 車の費用が新たに発生</h3>
-              <p className="text-text-light text-sm leading-relaxed">車社会の地域では購入費100〜300万円＋維持費（ガソリン・保険・税金・駐車場で月3〜5万円）がかかります。家賃が下がっても、この分は計算に入れておく必要があります。</p>
+              <p className="text-text-light text-sm leading-relaxed">車が必要な地域では、購入費のほかにガソリン代・保険・税金・駐車場代がかかります。家賃が下がっても、この分は計算に入れておく必要があります。</p>
             </div>
             <div className="rounded-xl border bg-white p-6" style={{ borderColor: "#d9c7b8" }}>
               <h3 className="text-lg font-bold mb-3" style={{ color: "#7c3a55" }}>3. コミュニケーションが希薄になりがち</h3>
@@ -375,21 +344,21 @@ export default function ArticlePage() {
           <h2 className="text-2xl font-bold mb-6">女性のライフプランとの相性（育児・介護）</h2>
           <div className="space-y-4 text-text-light leading-relaxed">
             <p>
-              地方移住×フルリモートは、女性のライフイベントと特に相性が良い働き方です。通勤ゼロで往復の時間がそのまま可処分時間になり、<strong>保育園の送迎・子どもの急な発熱・親の通院付き添い</strong>に柔軟に対応できます。
+              通勤の時間がなくなるため、<strong>保育園の送迎や親の通院の付き添い</strong>の予定は組みやすくなります。実際にどこまで対応できるかは、会社の勤務時間の制度で決まります。
             </p>
           </div>
           <div className="grid gap-6 md:grid-cols-2 mt-6">
             <div className="rounded-xl border p-6" style={{ borderColor: "#d9c7b8" }}>
               <h3 className="text-lg font-bold mb-2" style={{ color: "#7c3a55" }}>育児との両立</h3>
-              <p className="text-sm text-text-light">フルリモート＋フレックス／裁量労働なら、中抜けで送迎や看病をこなし夜に作業を戻せます。地方は待機児童が少ない地域や保育料負担の軽い地域もあり、広い住居で在宅用の個室も確保しやすい。</p>
+              <p className="text-sm text-text-light">フレックスタイム制や中抜けの制度があれば、送迎の時間を確保しやすくなります。保育所の空き状況と保育料は自治体ごとに違うため、引っ越す前に市区町村の窓口で確認してください。</p>
             </div>
             <div className="rounded-xl border p-6" style={{ borderColor: "#d9c7b8" }}>
               <h3 className="text-lg font-bold mb-2" style={{ color: "#7c3a55" }}>介護との両立</h3>
-              <p className="text-sm text-text-light">実家近くに住みながら東京水準で働けるため、親の介護・見守りとキャリアを両立しやすい。Uターン・地元志向の女性にとって、収入を落とさず家族の近くで暮らせる現実解になります。</p>
+              <p className="text-sm text-text-light">実家の近くに住んだまま、離れた地域の会社で働けます。介護休業や介護休暇は在宅勤務でも利用できる制度なので、勤務先での申請方法を確認しておくと、急な通院にも備えられます。</p>
             </div>
             <div className="rounded-xl border p-6" style={{ borderColor: "#d9c7b8" }}>
-              <h3 className="text-lg font-bold mb-2" style={{ color: "#7c3a55" }}>ブランクに強い職種特性</h3>
-              <p className="text-sm text-text-light">エンジニアはスキルがあれば住む場所や就業ブランクに関係なく活躍しやすく、産休育休後の復帰先としてもフルリモートは有力。正社員・フリーランスの両方で選択肢があります。</p>
+              <h3 className="text-lg font-bold mb-2" style={{ color: "#7c3a55" }}>ブランクがある場合</h3>
+              <p className="text-sm text-text-light">仕事を離れていた期間がある場合は、最近作ったものや学んだ内容を見せられるようにしておくと、離れた場所からの選考でも説明しやすくなります。</p>
             </div>
             <div className="rounded-xl border p-6" style={{ borderColor: "#d9c7b8" }}>
               <h3 className="text-lg font-bold mb-2" style={{ color: "#7c3a55" }}>確認しておきたいこと</h3>
@@ -404,24 +373,24 @@ export default function ArticlePage() {
         <div className="mx-auto max-w-4xl px-4">
           <h2 className="text-2xl font-bold mb-6">おすすめ転職エージェント</h2>
           <div className="space-y-4 text-text-light leading-relaxed mb-6">
-            <p>地方在住×フルリモートは、東京水準の年収交渉に強いIT特化型と、両立条件で絞り込める女性特化型の併用が効果的です。</p>
+            <p>IT特化型と女性特化型を併用すると、技術面の条件と働き方の条件を分けて相談できます。紹介できるフルリモート求人の数は時期によって変わるため、面談で確認してください。</p>
           </div>
           <div className="space-y-6">
             <div className="rounded-xl border bg-white p-6" style={{ borderColor: "#d9c7b8" }}>
               <div className="flex items-center gap-3 mb-3"><h3 className="text-lg font-bold">レバテックキャリア</h3><span className="inline-block rounded-full px-3 py-1 text-xs font-bold text-white" style={{ backgroundColor: "#7c3a55" }}>IT特化型</span></div>
-              <p className="text-sm text-text-light">IT・Web業界に特化し求人数が豊富。技術を理解したアドバイザーが、地方在住でも東京水準の給与テーブルが適用されるフルリモート求人を提案。年収交渉に強みがあります。</p>
+              <p className="text-sm text-text-light">IT・Web業界に特化した転職エージェントです。居住地不問の求人があるか、居住地で賃金が変わるかを面談で確認してください。</p>
             </div>
             <div className="rounded-xl border bg-white p-6" style={{ borderColor: "#d9c7b8" }}>
               <div className="flex items-center gap-3 mb-3"><h3 className="text-lg font-bold">Geekly</h3><span className="inline-block rounded-full px-3 py-1 text-xs font-bold text-white" style={{ backgroundColor: "#7c3a55" }}>IT特化型</span></div>
-              <p className="text-sm text-text-light">IT・Web・ゲーム業界に強く、年収アップ実績が豊富。スピーディーなマッチングで、居住地不問のフルリモート求人を効率よく紹介してくれます。</p>
+              <p className="text-sm text-text-light">IT・Web・ゲーム業界に特化した転職エージェントです。希望する職種で出社のない求人があるかを確認してください。</p>
             </div>
             <div className="rounded-xl border bg-white p-6" style={{ borderColor: "#d9c7b8" }}>
               <div className="flex items-center gap-3 mb-3"><h3 className="text-lg font-bold">type女性の転職エージェント</h3><span className="inline-block rounded-full px-3 py-1 text-xs font-bold text-white" style={{ backgroundColor: "#7c3a55" }}>女性特化型</span></div>
-              <p className="text-sm text-text-light">完全在宅×時短など、育児・介護と両立しやすい条件で求人を絞り込めます。地方在住者の在籍実態やリモートの持続性も確認してもらえて安心です。</p>
+              <p className="text-sm text-text-light">女性の転職を支援するエージェントです。対応している地域に自分の居住地が含まれるかを、登録前に公式サイトで確認してください。</p>
             </div>
           </div>
           <div className="mt-8 rounded-xl p-6 text-center" style={{ backgroundColor: "#efe3d8", border: "2px solid #7c3a55" }}>
-            <p className="font-bold text-lg mb-2">エージェント選びで転職の成否が決まる</p>
+            <p className="font-bold text-lg mb-2">エージェントを比べて選ぶ</p>
             <p className="text-sm text-text-light mb-4">複数登録して、自分に合ったアドバイザーを見つけてください。</p>
             <a href="/ranking/" className="inline-block rounded-full px-8 py-3 text-white font-bold transition-transform hover:scale-105" style={{ backgroundColor: "#c15f47" }}>女性エンジニアにおすすめの転職サイトランキングを見る</a>
           </div>
@@ -478,7 +447,7 @@ export default function ArticlePage() {
         <div className="mx-auto max-w-4xl px-4 text-center">
           <div className="rounded-2xl p-8 md:p-12" style={{ background: "linear-gradient(135deg, #7c3a55 0%, #7c3a55 100%)" }}>
             <h2 className="text-2xl font-bold text-white mb-4">理想の転職を実現しませんか</h2>
-            <p className="text-white/90 mb-6">まずはエージェントに無料相談。地方在住でも東京水準で働けるフルリモート求人を一緒に探してください。</p>
+            <p className="text-white/90 mb-6">まずはエージェントに無料相談。地方在住で応募できるフルリモート求人があるかを確認してください。</p>
             <a href="/ranking/" className="inline-block rounded-full px-8 py-4 text-lg font-bold transition-transform hover:scale-105" style={{ backgroundColor: "#c15f47", color: "#ffffff" }}>女性エンジニアにおすすめの転職サイトランキングを見る</a>
           </div>
         </div>
