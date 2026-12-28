@@ -363,7 +363,7 @@ export default function ArticlePage() {
           <div className="space-y-6">
             <div className="rounded-xl border bg-white p-6" style={{ borderColor: "#d9c7b8" }}>
               <div className="flex items-center gap-3 mb-3"><h3 className="text-lg font-bold">レバテックキャリア</h3><span className="inline-block rounded-full px-3 py-1 text-xs font-bold text-white" style={{ backgroundColor: "#7c3a55" }}>IT特化型</span></div>
-              <p className="text-sm text-text-light">IT・Web業界に特化し求人数が豊富。大阪オフィスもあり関西求人に強く、フルリモートで東京案件を受ける相談もしやすい。女性アドバイザーの指名も可能です。</p>
+              <p className="text-sm text-text-light">IT・Web業界に特化し求人数が豊富。大阪オフィスもあり関西求人に強く、フルリモートで東京案件を受ける相談もしやすい。担当者の希望が出せるかどうかは、登録前に公式サイトで確認してください。</p>
             </div>
             <div className="rounded-xl border bg-white p-6" style={{ borderColor: "#d9c7b8" }}>
               <div className="flex items-center gap-3 mb-3"><h3 className="text-lg font-bold">Geekly</h3><span className="inline-block rounded-full px-3 py-1 text-xs font-bold text-white" style={{ backgroundColor: "#7c3a55" }}>IT特化型</span></div>

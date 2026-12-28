@@ -533,7 +533,7 @@ export default function ArticlePage() {
                 </span>
               </div>
               <p className="text-sm text-text-light">
-                IT・Web・ゲーム業界に強みを持つ転職エージェント。平均年収アップ率81%の実績が光ります。スピーディーなマッチングで、最短2週間での内定実績も。年収交渉力にも定評があります。
+                IT・Web・ゲーム業界に特化した転職エージェントです。紹介を受けられる求人の範囲は、登録前に公式サイトで確認してください。
               </p>
             </div>
             <div className="rounded-xl border bg-white p-6" style={{ borderColor: "#d9c7b8" }}>

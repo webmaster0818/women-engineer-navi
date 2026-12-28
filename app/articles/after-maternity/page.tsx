@@ -530,7 +530,7 @@ export default function ArticlePage() {
                 </span>
               </div>
               <p className="text-sm text-text-light">
-                リモートワーク求人が約60%と業界トップクラス。ブランクがあっても技術力を正当に評価した求人を提案。女性アドバイザーの指名も可能です。
+                ブランクがあっても技術力を正当に評価した求人を提案。担当者の希望が出せるかどうかは、登録前に公式サイトで確認してください。
               </p>
             </div>
             <div className="rounded-xl border bg-white p-6" style={{ borderColor: "#d9c7b8" }}>
