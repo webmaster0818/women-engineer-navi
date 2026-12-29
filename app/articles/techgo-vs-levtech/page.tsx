@@ -25,7 +25,7 @@ const structuredData = {
   "@type": "Article",
   headline: "テックゴーとレバテックキャリアの違い｜女性エンジニアの使い分け【2026年】",
   datePublished: "2026-07-16",
-  dateModified: "2026-07-16",
+  dateModified: "2026-12-29",
   author: { "@type": "Organization", name: "CareeHUB for woman", url: "https://women-engineer.com" },
   publisher: { "@type": "Organization", name: "CareeHUB for woman", url: "https://women-engineer.com" },
   description:
@@ -42,7 +42,7 @@ const faqData = {
       name: "テックゴーとレバテックキャリアはどちらが年収アップに強いですか？",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "公表されている数値の「意味」が異なるため、単純な優劣比較はできません。テックゴーは平均年収アップ144万円（2026年3月に内定承諾し年収アップを実現した方の平均実績）と年収アップ成功率86%（2026年3月実績）を公表しています。レバテックキャリアは年収70万円以上アップの実績が多数あると紹介されていますが、これは平均値ではなく実績例です。「平均」と「実績例」は比較の土台が違う数値であることを理解した上で、両方の面談で自分のケースの見込み額を聞き比べるのが確実です。",
+        text: "公表されている数値の「意味」が異なるため、単純な優劣比較はできません。テックゴーは平均年収アップ144万円（2026年3月に内定承諾し年収アップを実現した方の平均実績）と年収アップ成功率86%（2026年3月実績）を公表しています。レバテックキャリアは、2026年6月の確認時に「3人に2人が年収70万円UPを実現」（2023年1月〜2024年3月の実績。内定承諾者のうち、応募時と転職後の年収の差が70万円以上の割合）と表示していました。現在の表示は確認できていません。平均額と割合では意味が違うため、そのまま比べられません。どちらが上がりやすいかを数値で決めず、両方の面談で自分の場合の見込み額を確認してください。",
       },
     },
     {
@@ -88,8 +88,8 @@ const compareRows = [
   {
     label: "年収アップの公表実績",
     techgo: "平均144万円（2026年3月実績）・20代平均120万円・30代平均160万円",
-    levtech: "年収70万円以上アップの実績多数（平均値ではなく実績例）",
-    source: "両公式サイト（数値の意味が異なる点に注意・本文参照）",
+    levtech: "3人に2人が年収70万円UP（2023年1月〜2024年3月・内定承諾者が対象。2026年6月確認時の表示で、現在は未確認）",
+    source: "両公式サイト（平均額と割合で意味が異なる）",
   },
   {
     label: "年収アップ成功率",
@@ -100,8 +100,8 @@ const compareRows = [
   {
     label: "スピードの打ち出し",
     techgo: "登録フォーム最短60秒",
-    levtech: "最短2週間での内定実績",
-    source: "両公式サイト",
+        levtech: "当サイトで現在の表示を確認できず",
+    source: "テックゴー公式サイト",
   },
   {
     label: "運営会社",
@@ -149,7 +149,7 @@ export default function ArticlePage() {
                 女性エンジニアの使い分け【2026年】
               </span>
             </h1>
-            <p className="mt-4 text-text-light">最終更新: 2026年7月16日（両サービスの公式サイト掲載内容を同日確認）</p>
+            <p className="mt-4 text-text-light">最終更新: 2026年12月29日</p>
           </div>
         </div>
       </section>
@@ -161,7 +161,7 @@ export default function ArticlePage() {
             <h2 className="text-xl font-bold mb-4" style={{ color: "#7c3a55" }}>この記事の結論</h2>
             <ul className="space-y-2 text-sm text-text-light leading-relaxed">
               <li className="flex gap-2"><span style={{ color: "#7c3a55" }} className="font-bold shrink-0">◆</span>どちらもIT特化の実務経験者向けエージェント。<strong>実務経験を活かして年収交渉に強くこだわるならテックゴー起点、求人の選択肢の広さと運営の実績・情報量で選ぶならレバテックキャリア起点</strong>が公式公開情報から見た使い分け</li>
-              <li className="flex gap-2"><span style={{ color: "#7c3a55" }} className="font-bold shrink-0">◆</span>年収アップの数値は<strong>「平均144万円（テックゴー）」と「70万円以上の実績多数（レバテック）」で意味が異なる</strong>ため単純比較はできない。両方の面談で自分のケースの見込みを聞き比べるのが確実</li>
+              <li className="flex gap-2"><span style={{ color: "#7c3a55" }} className="font-bold shrink-0">◆</span>テックゴーは<strong>年収が上がった人だけの平均額</strong>、レバテックは<strong>内定承諾者のうち70万円以上上がった人の割合</strong>（2026年6月確認）で、意味が違うため優劣は決められない。両方の面談で自分の場合の見込みを確認するのが確実</li>
               <li className="flex gap-2"><span style={{ color: "#7c3a55" }} className="font-bold shrink-0">◆</span>女性専用プログラムはどちらも公式記載なし。産休育休の実績・時短・女性比率は<strong>どちらを使う場合も面談で個別確認</strong>。両方無料なので併用も一般的な進め方</li>
             </ul>
           </div>
@@ -185,7 +185,7 @@ export default function ArticlePage() {
             <div className="rounded-xl bg-white p-6" style={{ border: "1px solid #d9c7b8" }}>
               <h3 className="text-lg font-bold mb-2" style={{ color: "#7c3a55" }}>レバテックキャリア</h3>
               <p className="text-sm text-text-light leading-relaxed">
-                レバテック株式会社が運営するIT・Web業界特化の転職エージェント。<strong>公開求人約58,000件（2026年7月時点の公式求人検索）</strong>と選択肢の広さが強みで、非公開求人も多数。年収70万円以上アップの実績が多数紹介されており、最短2週間での内定実績もあります。運営歴が長く、口コミ・体験談などの第三者情報が豊富なため、事前に評判を調べやすいサービスです。
+                レバテック株式会社が運営するIT・Web業界特化の転職エージェント。<strong>公開求人約58,000件（2026年7月時点の公式求人検索）</strong>と選択肢の広さが強みで、非公開求人も多数。運営歴が長く、口コミ・体験談などの第三者情報が豊富なため、事前に評判を調べやすいサービスです。
               </p>
               <Link href="/reviews/levtech/" className="mt-3 inline-block text-sm font-bold underline" style={{ color: "#7c3a55" }}>
                 → レバテックキャリアの詳細レビューを見る
@@ -228,10 +228,10 @@ export default function ArticlePage() {
       {/* 数値の読み方 */}
       <section className="py-10">
         <div className="mx-auto max-w-4xl px-4">
-          <h2 className="text-2xl font-bold mb-6">「144万円 vs 70万円」を鵜呑みにしない｜数値の正しい読み方</h2>
+          <h2 className="text-2xl font-bold mb-6">年収アップの公表値の読み方</h2>
           <div className="space-y-4 text-text-light leading-relaxed">
             <p>
-              数字だけを並べると「テックゴーの方が2倍近く上がる」ように見えますが、<strong>この2つの数値は定義が異なるため、そのまま優劣として比較できません</strong>。
+              転職エージェントが公表する年収アップの数値は、<strong>対象者と期間の数え方が会社ごとに違います</strong>。次の点を踏まえて読む必要があります。
             </p>
             <ul className="space-y-3">
               <li className="flex gap-3 text-sm rounded-lg bg-white p-4" style={{ border: "1px solid #d9c7b8" }}>
@@ -240,7 +240,7 @@ export default function ArticlePage() {
               </li>
               <li className="flex gap-3 text-sm rounded-lg bg-white p-4" style={{ border: "1px solid #d9c7b8" }}>
                 <span style={{ color: "#7c3a55" }} className="font-bold shrink-0">◆</span>
-                <span>レバテックキャリアの「70万円以上アップの実績多数」は<strong>平均値ではなく実績例の紹介</strong>。全利用者の平均が70万円という意味ではありません。</span>
+                <span>レバテックキャリアの「3人に2人が年収70万円UP」は、<strong>内定承諾者のうち、年収の差が70万円以上だった人の割合</strong>です（2023年1月〜2024年3月の実績・2026年6月確認）。全利用者の割合ではなく、現在の表示は確認できていません。</span>
               </li>
               <li className="flex gap-3 text-sm rounded-lg bg-white p-4" style={{ border: "1px solid #d9c7b8" }}>
                 <span style={{ color: "#7c3a55" }} className="font-bold shrink-0">◆</span>

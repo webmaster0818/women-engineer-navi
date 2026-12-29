@@ -22,7 +22,7 @@ const structuredData = {
   "@type": "Article",
   headline: "Web業界で働く女性エンジニアのリアル｜年収・文化・SIerとの違い【2026年】",
   datePublished: "2026-04-29",
-  dateModified: "2026-12-26",
+  dateModified: "2026-12-29",
   author: {
     "@type": "Organization",
     name: "CareeHUB for woman",
@@ -157,7 +157,7 @@ export default function WebIndustryPage() {
                 年収・文化・SIerとの違いを実データで解説【2026年】
               </span>
             </h1>
-            <p className="mt-4 text-text-light">最終更新: 2026年12月26日</p>
+            <p className="mt-4 text-text-light">最終更新: 2026年12月29日</p>
           </div>
         </div>
       </section>
@@ -635,7 +635,7 @@ export default function WebIndustryPage() {
                 name: "レバテックキャリア",
                 badge: "IT特化型",
                 color: "#7c3a55",
-                desc: "Web系・自社開発企業の求人が豊富。技術に精通したアドバイザーがスキルを正当に評価し、最適な求人を提案。年収70万円以上アップの実績多数。",
+                desc: "IT・Web職種に対象を絞った転職エージェントです。Web系・自社開発企業を希望する場合は、面談で条件として伝えてください。",
                 link: "/reviews/levtech/",
               },
               {

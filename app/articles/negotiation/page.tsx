@@ -22,7 +22,7 @@ const structuredData = {
   "@type": "Article",
   headline: "女性エンジニアの年収交渉術｜タイミング・相場の調べ方・伝え方の実例【2026年】",
   datePublished: "2026-04-28",
-  dateModified: "2026-07-07",
+  dateModified: "2026-12-29",
   author: {
     "@type": "Organization",
     name: "CareeHUB for woman",
@@ -140,7 +140,7 @@ export default function ArticlePage() {
                 タイミング・相場の調べ方・伝え方の実例【2026年】
               </span>
             </h1>
-            <p className="mt-4 text-text-light">最終更新: 2026年7月7日</p>
+            <p className="mt-4 text-text-light">最終更新: 2026年12月29日</p>
           </div>
         </div>
       </section>
@@ -522,7 +522,7 @@ export default function ArticlePage() {
                 </span>
               </div>
               <p className="text-sm text-text-light">
-                IT・Web業界に特化し、約58,000件の求人を保有。年収70万円以上UPの実績多数。女性アドバイザーの指名も可能で、技術に精通したアドバイザーが的確な提案をしてくれます（求人数は公式サイト・2026年7月確認）。
+                IT・Web業界に特化した転職エージェントです。公式の求人検索では約58,000件の求人を確認しました（2026年7月）。女性の担当者を希望できるかは当サイトでは確認できていないため、面談の前に問い合わせてください。
               </p>
             </div>
             <div className="rounded-xl border bg-white p-6" style={{ borderColor: "#d9c7b8" }}>

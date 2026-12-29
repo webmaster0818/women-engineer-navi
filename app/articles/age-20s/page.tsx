@@ -22,7 +22,7 @@ const structuredData = {
   "@type": "Article",
   headline: "20代女性エンジニアの転職ガイド｜年収相場・第二新卒・未経験の選択肢【2026年】",
   datePublished: "2026-04-27",
-  dateModified: "2026-12-26",
+  dateModified: "2026-12-29",
   author: {
     "@type": "Organization",
     name: "CareeHUB for woman",
@@ -128,7 +128,7 @@ export default function Age20sArticlePage() {
                 年収相場・第二新卒・未経験の選択肢を実データで解説【2026年】
               </span>
             </h1>
-            <p className="mt-4 text-text-light">最終更新: 2026年12月26日</p>
+            <p className="mt-4 text-text-light">最終更新: 2026年12月29日</p>
           </div>
         </div>
       </section>
@@ -487,12 +487,12 @@ export default function Age20sArticlePage() {
               {
                 name: "レバテックキャリア",
                 type: "IT特化型",
-                point: "IT業界トップクラスの求人数48,000件以上。20代後半のキャリアアップ転職に最適。年収70万円以上UPの実績多数。",
+                point: "IT・Web業界の経験者を主な対象にした転職エージェントです。実務経験を積んだ20代後半で、使っている技術をもとに求人を比べたい方に向いています。",
               },
               {
                 name: "Geekly",
                 type: "IT特化型",
-                point: "IT・Web・ゲーム業界に強み。平均年収アップ率81%。20代の若手エンジニアの転職支援実績が豊富。",
+                point: "IT・Web・ゲーム業界の求人を扱う転職エージェントです。ゲーム業界も含めて探したい方の候補になります。",
               },
               {
                 name: "ワークポート",
