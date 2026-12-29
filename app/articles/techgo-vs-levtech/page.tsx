@@ -236,7 +236,7 @@ export default function ArticlePage() {
             <ul className="space-y-3">
               <li className="flex gap-3 text-sm rounded-lg bg-white p-4" style={{ border: "1px solid #d9c7b8" }}>
                 <span style={{ color: "#7c3a55" }} className="font-bold shrink-0">◆</span>
-                <span>テックゴーの「平均144万円」は、<strong>2026年3月に内定承諾し、年収アップを実現した方の平均実績</strong>（公式サイトの注記どおり）。年収が上がった人だけを母集団にした平均であり、対象期間も2か月間です。</span>
+                <span>テックゴーの「平均144万円」は、<strong>2026年3月に内定承諾し、年収アップを実現した方の平均実績</strong>（公式サイトの注記どおり）。年収が上がった人だけを母集団にした平均で、対象も1か月分です。</span>
               </li>
               <li className="flex gap-3 text-sm rounded-lg bg-white p-4" style={{ border: "1px solid #d9c7b8" }}>
                 <span style={{ color: "#7c3a55" }} className="font-bold shrink-0">◆</span>
