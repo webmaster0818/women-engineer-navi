@@ -22,7 +22,7 @@ const structuredData = {
   "@type": "Article",
   headline: "女性エンジニア転職のFAQ総まとめ｜年収・未経験・両立の疑問に全回答【2026年】",
   datePublished: "2026-04-29",
-  dateModified: "2026-12-29",
+  dateModified: "2026-12-30",
   author: { "@type": "Organization", name: "CareeHUB for woman", url: "https://women-engineer.com" },
   publisher: { "@type": "Organization", name: "CareeHUB for woman", url: "https://women-engineer.com" },
   description:
@@ -317,7 +317,7 @@ export default function FaqAllPage() {
               女性エンジニア転職のFAQ総まとめ
               <span className="block text-lg font-medium text-text-light mt-2 md:text-xl">年収・未経験・両立の疑問に全回答【2026年】</span>
             </h1>
-            <p className="mt-4 text-text-light">最終更新: 2026年12月29日</p>
+            <p className="mt-4 text-text-light">最終更新: 2026年12月30日</p>
           </div>
         </div>
       </section>
@@ -448,8 +448,8 @@ export default function FaqAllPage() {
             {[
               { name: "レバテックキャリア", badge: "IT特化型", desc: "IT・Web職種に対象を絞った転職エージェント。使っている技術や職種を軸に求人を比べたい方の候補になります。", href: "/reviews/levtech/", color: "#7c3a55" },
               { name: "type女性の転職エージェント", badge: "女性特化型", desc: "女性のキャリア支援に特化。産休育休の取得実績や女性管理職比率など、女性に必要な情報を提供。", href: "/reviews/type-woman/", color: "#7c3a55" },
-              { name: "Geekly", badge: "IT・Web特化", desc: "Web系・ゲーム業界に強い。書類選考通過率3.4倍の実績。レジュメ作成のサポートが手厚い。", href: "/reviews/geekly/", color: "#c15f47" },
-              { name: "ワークポート", badge: "未経験OK", desc: "IT未経験者向けの求人が豊富。転職決定人数No.1の実績。スピーディーな求人紹介が特徴。", href: "/reviews/workport/", color: "#10b981" },
+              { name: "Geekly", badge: "IT・Web特化", desc: "IT・WEB・ゲーム業界に特化した転職エージェント（公式サイトの案内）。書類選考・面接の対策をサポートすると案内しています。", href: "/reviews/geekly/", color: "#c15f47" },
+              { name: "ワークポート", badge: "未経験OK", desc: "全国47都道府県に拠点を持つ総合型の転職エージェント（公式サイトの案内）。未経験・第二新卒向けの求人の区分もあります。", href: "/reviews/workport/", color: "#10b981" },
             ].map((agent, i) => (
               <div key={i} className="rounded-xl border bg-white p-6" style={{ borderColor: "#d9c7b8" }}>
                 <div className="flex items-center gap-3 mb-2">
