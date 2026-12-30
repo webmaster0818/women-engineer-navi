@@ -1,15 +1,16 @@
 import type { Metadata } from "next";
 import Breadcrumb from "../../components/Breadcrumb";
+import { FREE_COURSES } from "./freeCourses";
 
 export const metadata: Metadata = {
-  title: "マナビDX（デラックス）とは？経産省・IPAの無料講座の探し方と転職準備での活用法【2026年】",
+  title: "マナビDX（デラックス）とは？経済産業省・IPAの無料講座一覧と探し方｜登録不要で使える",
   description:
-    "マナビDX（デラックス）とは、経済産業省とIPAが運営するデジタル人材育成ポータルです。公式情報をもとに、デジタルスキル標準（DSS）との関係、受講料無料の講座の絞り込み方、教育訓練給付対象講座の探し方、無料実践プログラム「マナビDX Quest」、女性エンジニア転職の準備での活用法まで紹介します。",
+    "マナビDX（デラックス）は、経済産業省とIPAが運営するデジタル講座の検索サイトです。会員登録なしで使え、受講料無料の講座は43件（2026年12月30日確認）。無料講座の一覧を分野別にまとめ、個人で申し込めない講座や修了証の有無、給付金の対象講座の探し方も紹介します。",
   alternates: { canonical: "/articles/manabi-dx/" },
   openGraph: { images: ["/og-default.png"],
-    title: "マナビDX（デラックス）とは？経産省・IPAの無料講座の探し方と転職準備での活用法【2026年】",
+    title: "マナビDX（デラックス）とは？経済産業省・IPAの無料講座一覧と探し方｜登録不要で使える",
     description:
-      "経産省・IPA運営のポータル「マナビDX」の使い方を公式情報をもとに解説。無料講座の絞り込み方、教育訓練給付対象講座、マナビDX Quest、転職準備での活用法を紹介。",
+      "経済産業省とIPAが運営する「マナビDX」の受講料無料の講座43件を分野別に一覧にしました（2026年12月30日確認）。使い方と給付金の対象講座の探し方も紹介します。",
     url: "https://women-engineer.com/articles/manabi-dx/",
     type: "article",
     siteName: "CareeHUB for woman",
@@ -20,9 +21,9 @@ export const metadata: Metadata = {
 const structuredData = {
   "@context": "https://schema.org",
   "@type": "Article",
-  headline: "マナビDX（経産省・IPA）の使い方ガイド｜無料講座の探し方と転職準備での活用法【2026年】",
+  headline: "マナビDX（デラックス）とは？経済産業省・IPAの無料講座一覧と使い方",
   datePublished: "2026-07-04",
-  dateModified: "2026-12-01",
+  dateModified: "2026-12-30",
   author: {
     "@type": "Organization",
     name: "CareeHUB for woman",
@@ -50,15 +51,20 @@ const faqData = {
       name: "マナビDXの講座はすべて無料ですか？",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "すべてが無料ではありません。マナビDXは講座を紹介するポータルサイトで、サイト自体の利用（講座検索・お気に入り登録）は無料ですが、掲載講座には有料のものと無料のものがあります。2026年12月1日確認時点の講座検索では掲載809講座のうち受講料無料は47講座で、検索画面の「受講料」条件で「無料」に絞り込めます。有料講座でも、教育訓練給付制度（厚生労働省）や第四次産業革命スキル習得講座（経済産業省）の対象講座であれば、条件を満たせば受講費用の一部給付・補助を受けられる場合があります（出典: マナビDX公式サイト、講座数は2026年12月1日確認）。",
+        text: "すべてが無料ではありません。マナビDXは講座を紹介するポータルサイトで、サイト自体の利用（講座検索・お気に入り登録）は無料ですが、掲載講座には有料のものと無料のものがあります。2026年12月30日確認時点の講座検索では掲載858講座のうち受講料無料は43講座で、検索画面の「受講料」条件で「無料」に絞り込めます。有料講座でも、教育訓練給付制度（厚生労働省）や第四次産業革命スキル習得講座（経済産業省）の対象講座であれば、条件を満たせば受講費用の一部給付・補助を受けられる場合があります（出典: マナビDX公式サイト、講座数は2026年12月30日確認）。",
       },
+    },
+    {
+      "@type": "Question",
+      name: "マナビDXの利用に会員登録は必要ですか？",
+      acceptedAnswer: { "@type": "Answer", text: "必要ありません。公式の「よくあるご質問」は「会員登録不要でご利用いただけます」と案内しています。講座そのものの申し込みでは、提供事業者のサイトで会員登録や申込フォームの入力を求められる場合があります（出典: マナビDX「よくあるご質問」、2026年12月30日確認）。" },
     },
     {
       "@type": "Question",
       name: "マナビDXは誰でも利用できますか？女性・未経験者向けの講座はありますか？",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "マナビDXは「すべての人に学びの場を提供」することを掲げたポータルサイトで、性別・職業を問わず誰でも利用できます。女性専用ではありませんが、2026年7月参照時点で739講座が個人申込可能です。未経験者は、講座レベル1にあたる「デジタルリテラシー講座」（DXリテラシー標準〈DSS-L〉に対応）から始めると、DXの背景・データ技術・活用方法を体系的に学べます。レベル1から4まで段階が示されているため、自分の現在地に合わせて選べるのが特徴です（出典: マナビDX公式サイト、2026年7月参照）。",
+        text: "マナビDXは「すべての人に学びの場を提供」することを掲げたポータルサイトで、性別・職業を問わず誰でも利用できます。女性専用ではありませんが、2026年12月30日確認時点で762講座が個人申込に対応しています。未経験者は、講座レベル1にあたる「デジタルリテラシー講座」（DXリテラシー標準〈DSS-L〉に対応）から始めると、DXの背景・データ技術・活用方法を体系的に学べます。レベル1から4まで段階が示されているため、自分の現在地に合わせて選べるのが特徴です（出典: マナビDX公式サイト、2026年7月参照）。",
       },
     },
     {
@@ -113,12 +119,12 @@ export default function ArticlePage() {
               支援制度ガイド
             </span>
             <h1 className="mt-4 text-3xl font-bold leading-tight md:text-4xl">
-              マナビDX（デラックス）とは？経産省・IPAの学習ポータルの使い方
+              マナビDX（デラックス）とは？経済産業省・IPAの無料講座一覧と使い方
               <span className="block text-lg font-medium text-text-light mt-2 md:text-xl">
-                無料講座の探し方と女性エンジニア転職準備での活用法【2026年】
+                分野別の無料講座43件と、女性エンジニアの転職準備での活用法
               </span>
             </h1>
-            <p className="mt-4 text-text-light">最終更新: 2026年12月1日</p>
+            <p className="mt-4 text-text-light">最終更新: 2026年12月30日</p>
           </div>
         </div>
       </section>
@@ -135,7 +141,7 @@ export default function ArticlePage() {
               </li>
               <li className="flex items-start gap-2">
                 <span style={{ color: "#7c3a55" }} className="mt-1 font-bold">&#10003;</span>
-                <span><strong>いくら？</strong> サイトの利用（検索・お気に入り登録）は無料。掲載講座は有料・無料が混在し、2026年12月1日確認時点では809講座中47講座が受講料無料。有料講座にも教育訓練給付など公的補助の対象が多数あります。</span>
+                <span><strong>いくら？</strong> サイトの利用は無料で、会員登録も不要です。掲載講座は有料・無料が混在し、2026年12月30日確認時点では858講座中43講座が受講料無料。有料講座にも教育訓練給付など公的補助の対象が多数あります。</span>
               </li>
               <li className="flex items-start gap-2">
                 <span style={{ color: "#7c3a55" }} className="mt-1 font-bold">&#10003;</span>
@@ -143,7 +149,7 @@ export default function ArticlePage() {
               </li>
             </ul>
             <p className="text-xs text-text-light mt-4">
-              出典: <a href="https://manabi-dx.ipa.go.jp/" target="_blank" rel="noopener noreferrer" className="underline" style={{ color: "#7c3a55" }}>マナビDX 公式サイト</a>（2026年12月1日確認）
+              出典: <a href="https://manabi-dx.ipa.go.jp/" target="_blank" rel="noopener noreferrer" className="underline" style={{ color: "#7c3a55" }}>マナビDX 公式サイト</a>（2026年12月30日確認）
             </p>
           </div>
         </div>
@@ -157,11 +163,12 @@ export default function ArticlePage() {
             <ol className="space-y-2 text-sm">
               <li><a href="#sec1" className="hover:underline" style={{ color: "#7c3a55" }}>1. マナビDXとは（デジタルスキル標準との関係）</a></li>
               <li><a href="#sec2" className="hover:underline" style={{ color: "#7c3a55" }}>2. サービス概要表</a></li>
-              <li><a href="#sec3" className="hover:underline" style={{ color: "#7c3a55" }}>3. 無料で学べる講座の探し方（絞り込みの観点）</a></li>
-              <li><a href="#sec4" className="hover:underline" style={{ color: "#7c3a55" }}>4. 転職準備での活用法（資格・ポートフォリオとの組み合わせ）</a></li>
-              <li><a href="#sec5" className="hover:underline" style={{ color: "#7c3a55" }}>5. 無料の実践プログラム「マナビDX Quest」</a></li>
-              <li><a href="#sec6" className="hover:underline" style={{ color: "#7c3a55" }}>6. 他の公的支援との使い分け</a></li>
-              <li><a href="#sec7" className="hover:underline" style={{ color: "#7c3a55" }}>7. よくある質問</a></li>
+              <li><a href="#free-list" className="hover:underline" style={{ color: "#7c3a55" }}>3. 受講料無料の講座一覧（43件・分野別）</a></li>
+              <li><a href="#sec3" className="hover:underline" style={{ color: "#7c3a55" }}>4. 無料で学べる講座の探し方（絞り込みの観点）</a></li>
+              <li><a href="#sec4" className="hover:underline" style={{ color: "#7c3a55" }}>5. 転職準備での活用法（資格・ポートフォリオとの組み合わせ）</a></li>
+              <li><a href="#sec5" className="hover:underline" style={{ color: "#7c3a55" }}>6. 無料の実践プログラム「マナビDX Quest」</a></li>
+              <li><a href="#sec6" className="hover:underline" style={{ color: "#7c3a55" }}>7. 他の公的支援との使い分け</a></li>
+              <li><a href="#sec7" className="hover:underline" style={{ color: "#7c3a55" }}>8. よくある質問</a></li>
             </ol>
           </div>
         </div>
@@ -211,15 +218,15 @@ export default function ArticlePage() {
                 </tr>
                 <tr>
                   <td className="border px-4 py-3 font-bold bg-white" style={{ borderColor: "#d9c7b8" }}>利用対象</td>
-                  <td className="border px-4 py-3 bg-white" style={{ borderColor: "#d9c7b8" }}>制限なし（性別・年齢・居住地・就業状況を問わない。個人申込可能な講座は739講座※）</td>
+                  <td className="border px-4 py-3 bg-white" style={{ borderColor: "#d9c7b8" }}>制限なし（性別・年齢・居住地・就業状況を問わない。個人申込可能な講座は762講座※）</td>
                 </tr>
                 <tr>
                   <td className="border px-4 py-3 font-bold" style={{ borderColor: "#d9c7b8" }}>掲載講座数</td>
-                  <td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}>809講座※（デジタルリテラシー講座178／デジタル実践講座631）</td>
+                  <td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}>858講座※（デジタルリテラシー講座175／デジタル実践講座683）</td>
                 </tr>
                 <tr>
                   <td className="border px-4 py-3 font-bold bg-white" style={{ borderColor: "#d9c7b8" }}>費用</td>
-                  <td className="border px-4 py-3 bg-white" style={{ borderColor: "#d9c7b8" }}>サイト利用は無料。講座は無料47／有料762※。有料講座の一部は教育訓練給付制度（272講座※）・第四次産業革命スキル習得講座（352講座※）の対象</td>
+                  <td className="border px-4 py-3 bg-white" style={{ borderColor: "#d9c7b8" }}>サイト利用は無料。講座は無料43／有料815※。有料講座の一部は教育訓練給付制度（276講座※）・第四次産業革命スキル習得講座（352講座※）の対象</td>
                 </tr>
                 <tr>
                   <td className="border px-4 py-3 font-bold" style={{ borderColor: "#d9c7b8" }}>スキル標準</td>
@@ -233,7 +240,61 @@ export default function ArticlePage() {
             </table>
           </div>
           <p className="text-xs text-text-light mt-4">
-            ※講座数はいずれも2026年12月1日確認時点の講座検索画面の表示値で、掲載の追加・終了により変動します。出典: <a href="https://manabi-dx.ipa.go.jp/" target="_blank" rel="noopener noreferrer" className="underline" style={{ color: "#7c3a55" }}>マナビDX 公式サイト</a>（2026年12月1日確認）
+            ※講座数はいずれも2026年12月30日確認時点の講座検索画面の表示値で、掲載の追加・終了により変動します。出典: <a href="https://manabi-dx.ipa.go.jp/" target="_blank" rel="noopener noreferrer" className="underline" style={{ color: "#7c3a55" }}>マナビDX 公式サイト</a>（2026年12月30日確認）
+          </p>
+        </div>
+      </section>
+
+      {/* 無料講座の一覧（2026-12-30 公式の講座検索で確認） */}
+      <section id="free-list" className="py-10">
+        <div className="mx-auto max-w-4xl px-4">
+          <h2 className="text-2xl font-bold mb-6">受講料無料の講座一覧（43件・分野別）</h2>
+          <div className="space-y-4 text-text-light leading-relaxed mb-6">
+            <p>
+              マナビDXで受講料が「無料」と表示される講座は、2026年12月30日の確認時点で<strong>43件</strong>です。60分以内が22件、1〜10時間が17件、10時間以上が4件で、短い動画やeラーニングが半分を占めます。35件が入門のレベル1、8件がレベル2で、レベル3以上の無料講座はありません。
+            </p>
+            <p>
+              申し込む前に、次の2点を確認してください。
+            </p>
+            <ul className="list-disc pl-5 space-y-2">
+              <li><strong>個人では申し込めない講座が4件あります。</strong>検索画面では43件すべてが「個人で申込み可能」に数えられていますが、株式会社SAMURAIの4件は講座の説明に「本講座は法人申し込みのみを対象としております」と書かれています。</li>
+              <li><strong>修了証が出るのは5件です。</strong>応募書類に受講歴を書きたい場合は、表の「修了証あり」を目安にしてください。</li>
+            </ul>
+            <p>
+              プログラミングを試したい方は、Pythonの入門講座（レベル1・1〜10時間）から始められます。クラウドの資格を目指す方には、AWS認定資格の演習コース（レベル2・10時間以上）があります。
+            </p>
+          </div>
+          {FREE_COURSES.map((g) => (
+            <div key={g.name} className="mb-8">
+              <h3 className="text-lg font-bold mb-3" style={{ color: "#7c3a55" }}>{g.name}（{g.rows.length}件）</h3>
+              <div className="overflow-x-auto">
+                <table className="w-full min-w-[620px] text-sm border-collapse">
+                  <thead>
+                    <tr style={{ backgroundColor: "#efe3d8" }}>
+                      {["講座名", "提供", "学習時間", "レベル", "備考"].map((h) => (
+                        <th key={h} className="border px-3 py-2 text-left whitespace-nowrap" style={{ borderColor: "#d9c7b8" }}>{h}</th>
+                      ))}
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {g.rows.map((c) => (
+                      <tr key={c.id} className="bg-white">
+                        <td className="border px-3 py-2" style={{ borderColor: "#d9c7b8" }}>
+                          <a href={`https://manabi-dx.ipa.go.jp/courses/${c.id}`} target="_blank" rel="noopener noreferrer" className="underline" style={{ color: "#7c3a55" }}>{c.title}</a>
+                        </td>
+                        <td className="border px-3 py-2" style={{ borderColor: "#d9c7b8" }}>{c.by}</td>
+                        <td className="border px-3 py-2 whitespace-nowrap" style={{ borderColor: "#d9c7b8" }}>{c.time}</td>
+                        <td className="border px-3 py-2 text-center" style={{ borderColor: "#d9c7b8" }}>{c.lv}</td>
+                        <td className="border px-3 py-2 whitespace-nowrap" style={{ borderColor: "#d9c7b8" }}>{c.note || "—"}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          ))}
+          <p className="text-xs text-text-light">
+            出典: <a href="https://manabi-dx.ipa.go.jp/search?fee=2" target="_blank" rel="noopener noreferrer" className="underline" style={{ color: "#7c3a55" }}>マナビDX 講座検索（受講料：無料）</a>（2026年12月30日確認）。分野の分け方は当サイトによるもので、公式の分類とは異なります。講座は追加・終了することがあり、当サイトは各講座を受講していません。
           </p>
         </div>
       </section>
@@ -249,7 +310,7 @@ export default function ArticlePage() {
           </div>
           <div className="space-y-4">
             {[
-              ["観点1", "受講料「無料」で絞る", "検索条件の「受講料」で無料を選ぶと、費用ゼロで受講できる講座だけが表示されます（2026年12月1日確認時点で47講座）。数は多くありませんが、適性確認の入口として十分です。"],
+              ["観点1", "受講料「無料」で絞る", "検索条件の「受講料」で無料を選ぶと、費用ゼロで受講できる講座だけが表示されます（2026年12月30日確認時点で43講座。上の一覧にまとめました）。数は多くありませんが、適性確認の入口として十分です。"],
               ["観点2", "講座レベルを自分に合わせる", "レベル1（リテラシー）からレベル4まで段階表示されます。未経験ならレベル1のデジタルリテラシー講座から。DXの背景（Why）・データと技術（What）・利活用（How）を体系的に押さえられます。"],
               ["観点3", "標準学習時間で現実性を確認", "60分以内／1〜10時間／10時間以上で絞れます。働きながら・育児しながらの場合は、短時間講座で学習習慣を作ってから長時間講座に進むと挫折しにくくなります。"],
               ["観点4", "「国の指定・認定」で給付対象を探す", "有料講座でも、教育訓練給付制度（厚労省）や第四次産業革命スキル習得講座（経産省）の対象講座なら、条件を満たせば受講費用の一部給付・補助が受けられます。本格的な講座に進むときはこの条件で絞ると自己負担を抑えられます。"],
@@ -265,7 +326,7 @@ export default function ArticlePage() {
             ))}
           </div>
           <p className="text-xs text-text-light mt-4">
-            出典: マナビDX 講座検索（2026年12月1日確認）。絞り込み条件・講座数は変更される場合があります。
+            出典: マナビDX 講座検索（2026年12月30日確認）。絞り込み条件・講座数は変更される場合があります。
           </p>
         </div>
       </section>
@@ -368,9 +429,9 @@ export default function ArticlePage() {
           </div>
           <div className="space-y-4 text-text-light leading-relaxed mt-6">
             <p>
-              併用も現実的です。たとえば「マナビDXの無料リテラシー講座で適性を確認→合いそうなら教育訓練給付対象の実践講座（マナビDX上で272講座※）や<a href="/articles/tokyo-women-training/" className="underline" style={{ color: "#7c3a55" }}>東京都の育成事業</a>に応募」という流れなら、大きな出費や6か月のコミットの前に低リスクで試せます。給付の対象講座・支給要件はハローワークでの手続きが必要なため、<a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/jinzaikaihatsu/kyouiku.html" target="_blank" rel="noopener noreferrer" className="underline" style={{ color: "#7c3a55" }}>厚生労働省の教育訓練給付制度ページ</a>で最新の条件を確認してください（2026年7月参照）。
+              併用も現実的です。たとえば「マナビDXの無料リテラシー講座で適性を確認→合いそうなら教育訓練給付対象の実践講座（マナビDX上で276講座※）や<a href="/articles/tokyo-women-training/" className="underline" style={{ color: "#7c3a55" }}>東京都の育成事業</a>に応募」という流れなら、大きな出費や6か月のコミットの前に低リスクで試せます。給付の対象講座・支給要件はハローワークでの手続きが必要なため、<a href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/jinzaikaihatsu/kyouiku.html" target="_blank" rel="noopener noreferrer" className="underline" style={{ color: "#7c3a55" }}>厚生労働省の教育訓練給付制度ページ</a>で最新の条件を確認してください（2026年7月参照）。
             </p>
-            <p className="text-xs">※2026年12月1日確認時点のマナビDX講座検索の表示値。</p>
+            <p className="text-xs">※2026年12月30日確認時点のマナビDX講座検索の表示値。</p>
           </div>
         </div>
       </section>
@@ -415,7 +476,7 @@ export default function ArticlePage() {
         <div className="mx-auto max-w-4xl px-4">
           <h2 className="text-xl font-bold mb-4">出典・参考資料</h2>
           <ul className="space-y-2 text-sm text-text-light">
-            <li>出典: 経済産業省・IPA「マナビDX」公式サイト <a href="https://manabi-dx.ipa.go.jp/" target="_blank" rel="noopener noreferrer" className="underline" style={{ color: "#7c3a55" }}>https://manabi-dx.ipa.go.jp/</a>（2026年7月参照・講座数は2026年12月1日確認）</li>
+            <li>出典: 経済産業省・IPA「マナビDX」公式サイト <a href="https://manabi-dx.ipa.go.jp/" target="_blank" rel="noopener noreferrer" className="underline" style={{ color: "#7c3a55" }}>https://manabi-dx.ipa.go.jp/</a>（2026年7月参照・講座数は2026年12月30日確認）</li>
             <li>出典: マナビDX「マナビDXとは」 <a href="https://manabi-dx.ipa.go.jp/what" target="_blank" rel="noopener noreferrer" className="underline" style={{ color: "#7c3a55" }}>https://manabi-dx.ipa.go.jp/what</a>（2026年7月参照）</li>
             <li>出典: 経済産業省「マナビDX Quest」公式サイト <a href="https://dxq.manabi-dx.ipa.go.jp/" target="_blank" rel="noopener noreferrer" className="underline" style={{ color: "#7c3a55" }}>https://dxq.manabi-dx.ipa.go.jp/</a>（2026年10月21日確認）</li>
             <li>出典: IPA「デジタルスキル標準」 <a href="https://www.ipa.go.jp/jinzai/skill-standard/dss/index.html" target="_blank" rel="noopener noreferrer" className="underline" style={{ color: "#7c3a55" }}>https://www.ipa.go.jp/jinzai/skill-standard/dss/index.html</a>（2026年7月参照）</li>

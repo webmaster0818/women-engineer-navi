@@ -79,6 +79,27 @@ const supports = [
   },
 ];
 
+const firstThree = [
+  {
+    name: "レバテックキャリア",
+    href: "/reviews/levtech/",
+    reason: "求人の対象がIT・Web職種に絞られているため、使っている技術や希望の職種をもとに求人を比べやすいことが理由です。実務経験のある方に向いています。",
+    ask: "女性の担当者を希望できるか、紹介先の産休・育休の取得状況",
+  },
+  {
+    name: "type女性の転職エージェント",
+    href: "/reviews/type-woman/",
+    reason: "女性の転職に対象を絞ったサービスのため、働き方やライフイベントの希望を前提に相談しやすいことが理由です。",
+    ask: "エンジニア職の求人がどのくらいあるか",
+  },
+  {
+    name: "Geekly（ギークリー）",
+    href: "/reviews/geekly/",
+    reason: "IT・Web・ゲーム業界に特化しているため、ゲーム会社も含めて比べられることが理由です。",
+    ask: "リモート勤務の求人の割合、未経験の職種に応募できるか",
+  },
+];
+
 const roles = [
   { label: "クラウドエンジニア", href: "/articles/cloud-gcp-azure/" },
   { label: "データベースエンジニア", href: "/articles/sql-database/" },
@@ -285,6 +306,40 @@ export default function HomePage() {
               </Link>
             </div>
           </div>
+        </div>
+      </section>
+
+      {/* First three agents */}
+      <section className="pb-20 md:pb-28">
+        <div className="max-w-6xl mx-auto px-4">
+          <div className="max-w-2xl">
+            <p className="eyebrow">First Three</p>
+            <h2 className="mt-5 text-2xl md:text-[2.1rem] text-text leading-snug">
+              女性エンジニアの転職で、最初に比べたい3社と理由
+            </h2>
+            <p className="mt-4 text-text-light leading-[2]">
+              当サイトのランキング上位3社です。1社に絞らず、IT特化型と女性向けを組み合わせて比べてください。
+            </p>
+          </div>
+          <ol className="mt-12 grid md:grid-cols-3 gap-5">
+            {firstThree.map((a, i) => (
+              <li key={a.href} className="card">
+                <span className="numeral text-2xl">{i + 1}</span>
+                <h3 className="mt-3 text-lg text-text">
+                  <Link href={a.href} className="underline underline-offset-4">{a.name}</Link>
+                </h3>
+                <p className="mt-3 text-sm text-text-light leading-[2]">{a.reason}</p>
+                <p className="mt-3 text-xs text-text-light leading-relaxed">面談で確認：{a.ask}</p>
+              </li>
+            ))}
+          </ol>
+          <p className="mt-6 text-sm text-text-light leading-[2]">
+            実務未経験の方は、紹介できる求人が限られる場合があります。
+            <Link href="/articles/beginner/" className="underline">未経験から転職する方法</Link>
+            を先に読み、9社の違いは
+            <Link href="/ranking/" className="underline">女性エンジニアにおすすめの転職サイトランキング</Link>
+            で確認してください。
+          </p>
         </div>
       </section>
 
