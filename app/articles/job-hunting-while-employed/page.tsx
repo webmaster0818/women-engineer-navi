@@ -22,7 +22,7 @@ const structuredData = {
   "@type": "Article",
   headline: "在職中の転職活動と面接の進め方｜平日面接の日程調整・「いつから働けるか」の答え方・退職交渉【女性エンジニア】",
   datePublished: "2026-06-10",
-  dateModified: "2026-10-23",
+  dateModified: "2026-12-31",
   author: {
     "@type": "Organization",
     name: "CareeHUB for woman",
@@ -142,7 +142,7 @@ export default function ArticlePage() {
                 平日面接の日程調整・「いつから働けるか」の答え方・退職交渉まで
               </span>
             </h1>
-            <p className="mt-4 text-text-light">最終更新: 2026年10月23日</p>
+            <p className="mt-4 text-text-light">最終更新: 2026年12月31日</p>
           </div>
         </div>
       </section>
@@ -336,6 +336,10 @@ export default function ArticlePage() {
             <div className="rounded-xl border bg-white p-6" style={{ borderColor: "#7c3a55" }}>
               <h3 className="text-lg font-bold mb-3" style={{ color: "#7c3a55" }}>身だしなみと言動に注意</h3>
               <p className="text-text-light text-sm leading-relaxed">普段着が私服の職場で急にスーツ出社すると目立ちます。オフィスカジュアル可の企業を選ぶか着替えを持参。同僚や社内チャットで転職の話を絶対に漏らさないことも徹底します。</p>
+            </div>
+            <div className="rounded-xl border bg-white p-6" style={{ borderColor: "#d9c7b8" }}>
+              <h3 className="text-lg font-bold mb-3" style={{ color: "#7c3a55" }}>勤務中の電話・連絡の受け方</h3>
+              <p className="text-text-light text-sm leading-relaxed">応募先やエージェントからの電話は、勤務中だと席で出られないことがあります。登録や応募の段階で<strong>「平日は◯時以降なら電話に出られる」「連絡はメールを希望」</strong>と伝えておくと、取れない着信が減ります。勤務中にかかってきた電話はその場で出ず、休憩時間や終業後に<strong>席を外して折り返す</strong>形にすると周囲に気づかれにくくなります。連絡先に会社の電話番号やメールアドレスを書かないことも前の項目と同じく大切です。</p>
             </div>
           </div>
         </div>
