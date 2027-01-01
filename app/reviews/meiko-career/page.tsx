@@ -25,7 +25,7 @@ const structuredData = {
   "@type": "Article",
   headline: "明光キャリアパートナーズの評判・口コミ｜エンジニアからM&A・コンサル転職という選択肢を検証",
   datePublished: "2026-07-17",
-  dateModified: "2026-11-21",
+  dateModified: "2027-01-01",
   author: { "@type": "Organization", name: "CareeHUB for woman", url: "https://women-engineer.com" },
   publisher: { "@type": "Organization", name: "CareeHUB for woman", url: "https://women-engineer.com" },
   description:
@@ -58,7 +58,7 @@ const faqData = {
       name: "明光キャリアパートナーズの利用は無料ですか？",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "M&A転職LPの無料相談フォームなど、相談自体は無料と案内されています。人材紹介（転職エージェント）は採用企業から紹介手数料を受け取るビジネスモデルのため求職者は無料で利用できるのが一般的です。ただし、グループの「Reverse」は合格に向けたコーチングサービスであり、体験談でも有料サービスとして言及されています。コーチング系サービスの料金体系は公式サイトにまとまった掲載が確認できなかったため、利用前に無料相談などで直接確認することをおすすめします（2026年7月時点）。",
+        text: "M&A転職LPの無料相談フォームなど、相談自体は無料と案内されています。人材紹介（転職エージェント）は採用企業から紹介手数料を受け取るビジネスモデルのため求職者は無料で利用できるのが一般的です。ただし、グループの「Reverse」は合格に向けたコーチングサービスであり、人材紹介とは別の有料サービスです。Reverseの特定商取引法に基づく表記では、販売価格は「購入お手続きの際に画面に表示されます。」とだけ案内され、金額は載っていません。支払い方法はクレジットカードと銀行振込です。初回の無料カウンセリングから自動で課金されることはないと公式サイトに記載があります（2027年1月1日確認）。",
       },
     },
     {
@@ -66,7 +66,7 @@ const faqData = {
       name: "女性エンジニア向けのサポートはありますか？",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "女性専用プログラムや女性特化の窓口に関する記載は、公式サイトに確認できませんでした（2026年7月時点）。IT特化や女性特化のサポートを重視する方は、当サイトで紹介しているIT特化型・女性特化型エージェントとの併用・比較をおすすめします。",
+        text: "女性専用プログラムや女性特化の窓口に関する記載は、公式サイトに確認できませんでした（2027年1月1日時点）。IT特化や女性特化のサポートを重視する方は、当サイトで紹介しているIT特化型・女性特化型エージェントとの併用・比較をおすすめします。",
       },
     },
     {
@@ -100,7 +100,7 @@ export default function MeikoCareerReviewPage() {
                 エンジニアからM&A・コンサル転職という選択肢を検証
               </span>
             </h1>
-            <p className="mt-4 text-text-light">最終更新: 2026年11月21日（会社情報・サービス内容を公式サイトで同日確認）</p>
+            <p className="mt-4 text-text-light">最終更新: 2027年1月1日（会社情報・サービス内容・Reverseの申込条件を公式サイトで同日確認）</p>
           </div>
         </div>
       </section>
@@ -113,6 +113,11 @@ export default function MeikoCareerReviewPage() {
             <p className="text-sm text-text-light leading-relaxed">
               明光キャリアパートナーズは、コンサルティングファーム・M&Aブティック・ファンド領域を中心としたハイキャリア人材紹介の会社です。女性エンジニア向けのIT実務求人を扱うエージェントではなく、当サイトでは「エンジニア経験を活かしてM&A・コンサルティング・金融などのハイキャリア領域へキャリアチェンジしたい方」向けの選択肢として紹介します。エンジニアのまま転職したい方は、IT特化型の<Link href="/reviews/techgo/" className="underline hover:text-primary" style={{ color: "#7c3a55" }}>テックゴー</Link>や<Link href="/reviews/levtech/" className="underline hover:text-primary" style={{ color: "#7c3a55" }}>レバテックキャリア</Link>のレビューをご覧ください。
             </p>
+            <ul className="mt-4 list-disc pl-5 space-y-1 text-sm text-text-light leading-relaxed">
+              <li>評判：利用者の評点や件数を確認できる口コミサイトは見つかっていません。公式サイトの体験談は、人材紹介ではなくコーチング「Reverse」の利用者のものです</li>
+              <li>費用：人材紹介の相談は無料です。Reverseは有料で、金額は公式サイトに載っていません（<a href="#reverse-jouken" className="underline hover:text-primary" style={{ color: "#7c3a55" }}>申込条件を見る</a>）</li>
+              <li>向いている人：M&A仲介やコンサルティングファームへの転職を考えている人</li>
+            </ul>
           </div>
         </div>
       </section>
@@ -187,7 +192,7 @@ export default function MeikoCareerReviewPage() {
                   ["タイプ", "ハイキャリア領域（M&A・コンサル・ファンド）特化の人材紹介＋合格コーチング"],
                   ["主なサービス", "STRATEGY CAREER（ハイクラス人材紹介）／Reverse（外資系戦略コンサル・外資系投資銀行向け合格コーチング）"],
                   ["公表実績", "STRATEGY CAREER: 2023年上期内定率40%（公式は業界平均5%と対比）※1"],
-                  ["利用料金", "無料相談あり。人材紹介は求職者無料が一般的だが、コーチング系サービスの料金体系は公式サイトで要確認"],
+                  ["利用料金", "無料相談あり。人材紹介は求職者無料が一般的だが、コーチング（Reverse）は有料で、金額は公式サイトに掲載がなく購入手続きの画面で表示"],
                   ["公式サイト", "meiko-career.jp"],
                 ].map(([label, value], i) => (
                   <tr key={label} className={i % 2 === 0 ? "bg-white" : ""} style={i % 2 !== 0 ? { backgroundColor: "#f0e7dd" } : {}}>
@@ -199,7 +204,7 @@ export default function MeikoCareerReviewPage() {
             </table>
           </div>
           <p className="text-xs text-text-light mt-3">
-            ※1 明光キャリアパートナーズ公式サイト「事業紹介」ページの表記に基づく（2026年7月参照）。会社情報は公式サイト「会社概要」ページを2026年7月17日に確認したものです。
+            ※1 明光キャリアパートナーズ公式サイト「事業紹介」ページの表記に基づく（2027年1月1日確認）。会社情報は公式サイト「会社概要」ページを同日に確認したものです。
           </p>
         </div>
       </section>
@@ -219,14 +224,14 @@ export default function MeikoCareerReviewPage() {
               ハイキャリア人材紹介は2つのサービスで構成されています。ひとつは「STRATEGY CAREER」。コンサルティングファーム・M&Aブティックを中心としたハイクラス特化の人材紹介で、「人対人」のマッチングだけでなくリスキリング講座を用いた学習からスタートする点が特徴とされ、公式サイトは2023年上期の内定率40%（業界平均5%と対比）を掲げています。
             </p>
             <p>
-              もうひとつは「Reverse」。外資系戦略コンサルティングファーム・外資系投資銀行への合格に向けたコーチングサービスで、新卒・中途の両方を支援しています。明光キャリアパートナーズの事業紹介ページではNPS 82.2、外資系戦略コンサルの内定者・現役社員・OB約50名、外資系投資銀行の内定者・OB約20名のメンター体制を公表しています（なおReverse公式サイトの現行表記ではNPS 67.7となっており、計測時点により数値が異なります。2026年7月確認）。
+              もうひとつは「Reverse」。外資系戦略コンサルティングファーム・外資系投資銀行への合格に向けたコーチングサービスで、新卒・中途の両方を支援しています。明光キャリアパートナーズの事業紹介ページではNPS 82.2、外資系戦略コンサルの内定者・現役社員・OB約50名、外資系投資銀行の内定者・OB約20名のメンター体制を公表しています（なおReverse公式サイトの現行表記ではNPS 67.7となっており、2つの数値が異なる理由の説明は見当たりません。2027年1月1日確認）。
             </p>
             <p>
               M&A転職向けのランディングページでは、M&A転職決定年収平均880万円以上（公式表記）、大手コンサルティングファーム監修の動画コンテンツ50本以上、キャリアアドバイザーとメンターの2on1による面接対策、現役M&Aアドバイザーによる選考対策サポートが紹介されています。
             </p>
           </div>
           <p className="text-xs text-text-light mt-4">
-            出典: 明光キャリアパートナーズ公式サイト（会社概要・事業紹介・M&A転職LP）、2026年7月参照。
+            出典: 明光キャリアパートナーズ公式サイト（会社概要・事業紹介・M&A転職LP）、2027年1月1日確認。
           </p>
         </div>
       </section>
@@ -251,7 +256,7 @@ export default function MeikoCareerReviewPage() {
               },
               {
                 title: "IT特化・女性専用プログラムの記載はなし",
-                desc: "公式サイトに、IT職向けの特化サポートや女性専用プログラム・女性特化窓口の記載は確認できませんでした（2026年7月時点）。産休育休や時短など女性の働き方に関する情報を重視する方は、面談で個別に確認する必要があります。",
+                desc: "公式サイトに、IT職向けの特化サポートや女性専用プログラム・女性特化窓口の記載は確認できませんでした（2027年1月1日時点）。産休育休や時短など女性の働き方に関する情報を重視する方は、面談で個別に確認する必要があります。",
               },
             ].map((item) => (
               <div key={item.title} className="rounded-xl bg-white p-6" style={{ border: "1px solid #d9c7b8" }}>
@@ -348,7 +353,7 @@ export default function MeikoCareerReviewPage() {
               <li><a href="https://meiko-career.jp/business/" target="_blank" rel="noopener noreferrer nofollow" className="underline hover:text-primary">明光キャリアパートナーズ公式サイト - 事業紹介（STRATEGY CAREER・Reverse）</a></li>
               <li><a href="https://reverse-inc.jp/customer-reviews/" target="_blank" rel="noopener noreferrer nofollow" className="underline hover:text-primary">Reverse公式サイト - お客様体験談</a></li>
             </ul>
-            <p className="pt-1">いずれも2026年7月参照。掲載内容は調査時点のものであり、変更される場合があります。</p>
+            <p className="pt-1">会社概要・事業紹介・M&A転職LP・Reverseの申込条件は2027年1月1日に確認、体験談の記事は2026年7月に参照。掲載内容は調査時点のものであり、変更される場合があります。</p>
           </div>
         </div>
       </section>
@@ -382,7 +387,7 @@ export default function MeikoCareerReviewPage() {
                   "IT実務求人のエージェントではないため、エンジニアのまま転職したい人には不向き",
                   "女性専用プログラム・女性特化窓口の記載が公式サイトにない",
                   "設立2022年と新しく、第三者の口コミがまだ少ない",
-                  "コーチング系サービス（Reverse）の料金体系は公式サイトにまとまった掲載がなく、要確認",
+                  "コーチング（Reverse）の金額が公式サイトに掲載されておらず、申込み前に問い合わせが必要",
                 ].map((demerit, i) => (
                   <li key={i} className="flex gap-3 text-sm">
                     <span style={{ color: "#c15f47" }} className="font-bold shrink-0">△</span>
@@ -393,7 +398,50 @@ export default function MeikoCareerReviewPage() {
             </div>
           </div>
           <p className="text-xs text-text-light mt-3">
-            ※1 明光キャリアパートナーズ公式サイト「事業紹介」の表記　※2 M&A転職LP（meiko-career.jp/lp2/ma4/）の表記（いずれも2026年7月参照）
+            ※1 明光キャリアパートナーズ公式サイト「事業紹介」の表記　※2 M&A転職LP（meiko-career.jp/lp2/ma4/）の表記（いずれも2027年1月1日確認）
+          </p>
+        </div>
+      </section>
+
+      {/* Reverseの申込条件 */}
+      <section id="reverse-jouken" className="py-10">
+        <div className="mx-auto max-w-4xl px-4">
+          <h2 className="text-2xl font-bold mb-4">人材紹介とReverse（有料コーチング）の違いと申込条件</h2>
+          <p className="text-text-light leading-relaxed mb-6">
+            評判を調べるときに混同しやすいのが、人材紹介の「STRATEGY CAREER」と、面接対策コーチングの「Reverse」です。費用と契約の相手が異なるため、申し込む前にどちらの案内かを確かめてください。
+          </p>
+          <div className="overflow-x-auto">
+            <table className="w-full min-w-[560px] text-sm">
+              <thead>
+                <tr style={{ backgroundColor: "#efe3d8" }}>
+                  <th className="px-4 py-3 text-left">項目</th>
+                  <th className="px-4 py-3 text-left">STRATEGY CAREER（人材紹介）</th>
+                  <th className="px-4 py-3 text-left">Reverse（コーチング）</th>
+                </tr>
+              </thead>
+              <tbody>
+                {[
+                  ["運営会社", "株式会社明光キャリアパートナーズ", "株式会社Reverse（所在地は明光キャリアパートナーズと同じビルの3階）"],
+                  ["内容", "M&A仲介・コンサルティングファームなどの求人紹介と選考対策", "内定者や現役社員によるケース面接の1対1の指導と、LINEでの質問対応"],
+                  ["費用", "相談は無料", "有料。販売価格は「購入お手続きの際に画面に表示されます。」と記載"],
+                  ["支払い方法", "―", "クレジットカード、銀行振込"],
+                  ["無料で試せる範囲", "無料相談（3営業日以内に連絡）", "初回の無料カウンセリング。自動で継続課金されることはないと記載"],
+                  ["解約", "―", "プラン終了日の1週間前までにメールか公式LINEで連絡。解約手数料を差し引いて返金"],
+                ].map(([label, a, b]) => (
+                  <tr key={label} style={{ borderBottom: "1px solid #d9c7b8" }}>
+                    <th className="px-4 py-3 text-left align-top whitespace-nowrap" style={{ color: "#7c3a55" }}>{label}</th>
+                    <td className="px-4 py-3 align-top">{a}</td>
+                    <td className="px-4 py-3 align-top">{b}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="mt-4 text-sm text-text-light leading-relaxed">
+            Reverseを検討する場合は、無料カウンセリングの時点で、総額・期間・面談の回数・解約手数料の計算方法を書面かメッセージで受け取ってから決めると、後の行き違いを防げます。
+          </p>
+          <p className="mt-3 text-xs text-text-light">
+            出典: <a href="https://reverse-inc.jp/specifiedcommercialtransactiolaw/" target="_blank" rel="noopener noreferrer nofollow" className="underline hover:text-primary">Reverse 特定商取引法に基づく表記</a>、<a href="https://reverse-inc.jp/job-change/" target="_blank" rel="noopener noreferrer nofollow" className="underline hover:text-primary">Reverse 中途の方向けご提供サービス</a>、明光キャリアパートナーズ公式サイトの事業紹介・M&A転職LP（いずれも2027年1月1日確認）
           </p>
         </div>
       </section>
@@ -420,7 +468,7 @@ export default function MeikoCareerReviewPage() {
             ))}
           </div>
           <p className="text-xs text-text-light mt-6">
-            ※M&A転職LP「内定までの流れ」の記載に基づく（2026年7月参照）。キャリアチェンジ先の職種理解には「<Link href="/articles/it-consultant/" className="underline hover:text-primary" style={{ color: "#7c3a55" }}>ITコンサルタントの職種ガイド</Link>」もあわせてご覧ください。
+            ※M&A転職LP「内定までの流れ」の記載に基づく（2027年1月1日確認）。キャリアチェンジ先の職種理解には「<Link href="/articles/it-consultant/" className="underline hover:text-primary" style={{ color: "#7c3a55" }}>ITコンサルタントの職種ガイド</Link>」もあわせてご覧ください。
           </p>
         </div>
       </section>
