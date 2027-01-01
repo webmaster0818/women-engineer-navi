@@ -5,14 +5,14 @@ import Breadcrumb from "../../components/Breadcrumb";
 export const metadata: Metadata = {
   title: "Geekly(ギークリー)の口コミ・評判｜女性ITエンジニアの転職実績",
   description:
-    "Geekly(ギークリー)を女性エンジニア目線で検証。IT特化・独占求人3万件以上・マッチング精度の高さなど、公式サイトで確認できる情報をもとに解説します。書類通過率UPの実績も解説します。",
+    "Geekly(ギークリー)を女性エンジニア目線で検証。IT特化・転職支援実績25,500件以上（2026年11月時点）・マッチングの進め方など、公式サイトで確認できる情報をもとに解説します。",
   keywords:
     "Geekly 口コミ, ギークリー 評判, Geekly 女性, ギークリー エンジニア 転職",
   alternates: { canonical: "/reviews/geekly/" },
   openGraph: { images: ["/og-default.png"],
     title: "Geekly(ギークリー)の口コミ・評判｜女性ITエンジニアの転職実績",
     description:
-      "Geekly(ギークリー)を女性エンジニア目線で検証。IT特化・独占求人3万件以上・マッチング精度の高さなど、公式サイトで確認できる情報をもとに解説します。",
+      "Geekly(ギークリー)を女性エンジニア目線で検証。IT特化・転職支援実績25,500件以上（2026年11月時点）・マッチングの進め方など、公式サイトで確認できる情報をもとに解説します。",
     url: "https://women-engineer.com/reviews/geekly/",
     type: "article",
     siteName: "CareeHUB for woman",
@@ -25,7 +25,7 @@ const structuredData = {
   "@type": "Article",
   headline: "Geekly(ギークリー)の口コミ・評判｜女性ITエンジニアの転職実績",
   datePublished: "2026-04-27",
-  dateModified: "2026-11-21",
+  dateModified: "2027-01-01",
   author: {
     "@type": "Organization",
     name: "CareeHUB for woman",
@@ -37,7 +37,7 @@ const structuredData = {
     url: "https://women-engineer.com",
   },
   description:
-    "Geekly(ギークリー)を女性エンジニア目線で検証。IT特化・独占求人3万件以上・マッチング精度の高さを解説。",
+    "Geekly(ギークリー)を女性エンジニア目線で検証。IT特化・転職支援実績25,500件以上（2026年11月時点）・マッチングの進め方を解説。",
   mainEntityOfPage: {
     "@type": "WebPage",
     "@id": "https://women-engineer.com/reviews/geekly/",
@@ -58,10 +58,10 @@ const faqData = {
     },
     {
       "@type": "Question",
-      name: "Geeklyの独占求人とはどのようなものですか？",
+      name: "Geeklyの転職支援の実績はどのくらいですか？",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Geeklyだけが取り扱っている非公開求人です。メガベンチャーやゲーム会社、有名IT企業の求人が含まれており、他のエージェントでは出会えないポジションに応募できます。全体の求人のうち独占求人の割合が高い点がGeeklyの大きな強みです。",
+        text: "公式サイトのトップには、転職ご支援実績25,500件以上（2026年11月時点）、IT転職支援実績15年（2026年12月時点）、転職後活躍率90%（2026年2月時点）と表示されています（2027年1月1日確認）。独占求人の件数や割合は、公式サイトのトップでは確認できませんでした。",
       },
     },
     {
@@ -69,7 +69,7 @@ const faqData = {
       name: "Geeklyの書類通過率はどのくらいですか？",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Geeklyの書類添削サポートを受けることで、一般的な書類通過率と比較して大幅にアップしたという利用者の声が多くあります。企業ごとにカスタマイズした職務経歴書作成のサポートが評価されています。",
+        text: "書類通過率の数値は、公式サイトのトップでは確認できませんでした（2027年1月1日確認）。職務経歴書の添削を受けられるかどうかと、その範囲は、無料相談で確認してください。",
       },
     },
     {
@@ -131,7 +131,7 @@ export default function GeeklyReviewPage() {
                 女性ITエンジニアの転職実績を検証
               </span>
             </h1>
-            <p className="mt-4 text-text-light">最終更新: 2026年11月21日（口コミセクションを公式サイト掲載の声に基づき再構成）</p>
+            <p className="mt-4 text-text-light">最終更新: 2027年1月1日（独占求人・書類通過率の記載を、公式サイトで確認できる実績に差し替え）</p>
           </div>
         </div>
       </section>
@@ -153,13 +153,13 @@ export default function GeeklyReviewPage() {
                   ))}
                 </div>
                 <p className="text-text-light text-sm">
-                  IT・Web・ゲーム業界に特化し、独占求人の豊富さとマッチング精度の高さが際立つエージェント。書類通過率アップの実績も多数。
+                  IT・Web・ゲーム業界に特化したエージェント。公式サイトでは転職支援実績25,500件以上（2026年11月時点）を公表しています。
                 </p>
               </div>
               <div className="space-y-3">
                 {[
                   { label: "求人の質", score: 5 },
-                  { label: "独占求人", score: 5 },
+                  { label: "支援実績", score: 5 },
                   { label: "書類添削", score: 5 },
                   { label: "マッチング精度", score: 4 },
                   { label: "女性への配慮", score: 3 },
@@ -179,7 +179,7 @@ export default function GeeklyReviewPage() {
               <p className="text-xs leading-relaxed mb-2" style={{ color: "#8a7566" }}>
                 各項目は、下記を公式サイトで確認して編集部が5段階で付けています。総合評価は各項目を総合した編集部の判断で、利用者アンケートや当サイトの利用実績にもとづく数値ではありません。広告・提携の有無は評価に反映していません。
               </p>
-              <ul className="text-xs leading-relaxed list-disc list-inside" style={{ color: "#8a7566" }}><li>求人の質：公式が公開している取引企業・職種・提示年収の範囲</li><li>独占求人：公式に記載のある非公開・独占求人の扱い</li><li>書類添削：公式に記載のある職務経歴書の添削の有無と範囲</li><li>マッチング精度：公式が公開している紹介の進め方とアドバイザーの専門領域</li><li>女性への配慮：公式に記載のある女性専任の担当・産育休や時短求人の扱い</li></ul>
+              <ul className="text-xs leading-relaxed list-disc list-inside" style={{ color: "#8a7566" }}><li>求人の質：公式が公開している取引企業・職種・提示年収の範囲</li><li>支援実績：公式が公表している転職支援の実績（25,500件以上・2026年11月時点）</li><li>書類添削：公式に記載のある職務経歴書の添削の有無と範囲</li><li>マッチング精度：公式が公開している紹介の進め方とアドバイザーの専門領域</li><li>女性への配慮：公式に記載のある女性専任の担当・産育休や時短求人の扱い</li></ul>
             </div>
           </div>
         </div>
@@ -230,7 +230,7 @@ export default function GeeklyReviewPage() {
               最大の強みは求人の専門性です。46,000件以上（非公開含む・2026年6月時点の公式表記）の求人を保有しており、IT・Web・ゲーム業界に絞った提案を受けられます。メガベンチャーやゲーム会社、注目のIT企業など、他のエージェントでは出会えない求人に応募できるチャンスがあります。
             </p>
             <p>
-              コンサルタントはIT業界出身者が多く、技術的な会話がスムーズに行えます。書類添削サービスにも定評があり、企業ごとにカスタマイズした職務経歴書を一緒に作成することで、書類通過率を大幅にアップさせた実績があります。
+              コンサルタントはIT業界出身者が多く、技術的な会話がスムーズに行えます。書類添削の有無と範囲は、無料相談で確認してください。
             </p>
             <p>
               入社後の定着率が高い点も特徴的で、マッチング精度の高さを示しています。長期的なキャリア形成を考える方にとって、ミスマッチのリスクが低いことは大きな安心材料です。
@@ -246,16 +246,16 @@ export default function GeeklyReviewPage() {
           <div className="grid gap-6 md:grid-cols-2">
             {[
               {
-                title: "独占求人で選択肢が広がる",
-                desc: "他では見つからない優良IT企業の求人にアクセスできます。女性が活躍するIT企業の非公開求人も多く含まれており、選択肢が大幅に広がります。",
+                title: "IT転職の支援実績を公表",
+                desc: "公式サイトでは転職支援実績25,500件以上（2026年11月時点）・IT転職支援実績15年（2026年12月時点）を公表しています。",
               },
               {
-                title: "リモートワーク対応求人が55%",
+                title: "リモートワーク求人の特集がある",
                 desc: "リモートワーク対応求人の特集があり（割合は公式サイトで要確認）、フレックスタイム制の求人も豊富。育児や介護と両立しながら働きたい女性エンジニアにも適した環境が見つかります。",
               },
               {
-                title: "書類通過率UPの書類添削",
-                desc: "企業ごとにカスタマイズした職務経歴書の作成をサポート。技術スキルの効果的なアピール方法を提案してくれ、書類選考の通過率向上に直結します。",
+                title: "職務経歴書の作成をサポート",
+                desc: "企業ごとにカスタマイズした職務経歴書の作成をサポート。技術スキルの伝え方を相談できます。",
               },
               {
                 title: "高い定着率でミスマッチ防止",
@@ -406,8 +406,8 @@ export default function GeeklyReviewPage() {
               <h3 className="text-lg font-bold mb-4" style={{ color: "#7c3a55" }}>メリット</h3>
               <ul className="space-y-3">
                 {[
-                  "他では出会えない独占求人が豊富で、メガベンチャーやゲーム会社など人気企業への転職チャンスがある",
-                  "企業ごとにカスタマイズした書類添削で書類通過率が大幅にアップする",
+                  "IT・Web・ゲーム業界に特化しており、公式サイトで転職支援実績25,500件以上（2026年11月時点）を公表している",
+                  "企業ごとに職務経歴書の作成を相談できる",
                   "入社後の定着率が高く、マッチング精度の高さが実績として証明されている",
                 ].map((merit, i) => (
                   <li key={i} className="flex gap-3 text-sm">
@@ -443,7 +443,7 @@ export default function GeeklyReviewPage() {
             {[
               { step: "1", title: "無料会員登録", desc: "公式サイトから職歴・スキル・希望条件を入力して登録。約3分で完了します。" },
               { step: "2", title: "コンサルタントとの面談", desc: "IT業界に精通したコンサルタントと面談（オンライン可）。技術スキルの棚卸しと希望条件の詳細をヒアリングします。" },
-              { step: "3", title: "求人紹介・書類添削", desc: "マッチする求人（独占求人含む）を紹介。企業ごとにカスタマイズした職務経歴書の添削を行います。" },
+              { step: "3", title: "求人紹介・書類添削", desc: "マッチする求人を紹介。企業ごとにカスタマイズした職務経歴書の添削を行います。" },
               { step: "4", title: "面接対策・企業面接", desc: "技術面接・人物面接それぞれの対策を実施。企業ごとの面接傾向に基づいた準備ができます。" },
               { step: "5", title: "内定・入社", desc: "内定後の条件交渉をサポート。入社後のフォローアップも行い、長期的な定着をサポートします。" },
             ].map((item) => (
@@ -470,7 +470,7 @@ export default function GeeklyReviewPage() {
               <h3 className="text-lg font-bold mb-4" style={{ color: "#7c3a55" }}>おすすめの方</h3>
               <ul className="space-y-2">
                 {[
-                  "独占求人で他にはない選択肢を求める女性エンジニア",
+                  "IT・Web・ゲーム業界に絞って求人を探したい女性エンジニア",
                   "ゲーム業界やメガベンチャーへの転職を希望する方",
                   "書類選考に不安があり、書類添削を受けたい方",
                   "首都圏でIT転職を目指す経験者の方",
@@ -543,9 +543,9 @@ export default function GeeklyReviewPage() {
       {/* CTA */}
       <section className="py-12" style={{ backgroundColor: "#efe3d8" }}>
         <div className="mx-auto max-w-4xl px-4 text-center">
-          <h2 className="text-2xl font-bold mb-4">Geeklyで独占求人にアクセスしよう</h2>
+          <h2 className="text-2xl font-bold mb-4">Geeklyの無料相談で求人を確かめよう</h2>
           <p className="text-text-light mb-6">
-            IT・Web・ゲーム業界の独占求人多数。まずは無料相談から始めてみませんか？
+            IT・Web・ゲーム業界に特化したエージェントです。まずは無料相談から始めてみませんか？
           </p>
           <a href="https://www.geekly.co.jp/" target="_blank" rel="noopener noreferrer" className="btn-cta">
             Geeklyに無料相談する
