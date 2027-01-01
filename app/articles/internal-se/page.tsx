@@ -22,7 +22,7 @@ const structuredData = {
   "@type": "Article",
   headline: "女性の社内SE転職ガイド｜仕事内容・年収・向いている理由と未経験からの目指し方",
   datePublished: "2026-06-10",
-  dateModified: "2026-10-23",
+  dateModified: "2027-01-01",
   author: {
     "@type": "Organization",
     name: "CareeHUB for woman",
@@ -58,7 +58,15 @@ const faqData = {
       name: "なぜ社内SEは女性に人気なのですか？",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "残業が少なくワークライフバランスを取りやすいことが最大の理由です。社内SEはSIer（受託開発）と違って厳しい納期やクライアント都合に振り回されにくく、月の残業時間が平均8時間程度に収まる職場も多いとされます。業務がルーティン中心で計画的に進めやすく、突発対応が起きにくいため、子育てや介護とも両立しやすいのが魅力です。自社に腰を据えて長く働けるため離職率が低めで、産休育休からの復帰実績がある企業も多く、女性が安心してキャリアを継続できる職種として人気が高まっています。",
+        text: "社外の顧客に対する納期がなく、社内の予定に合わせて作業を組みやすいことが理由の一つです。客先常駐が基本的になく、同じ会社のシステムに続けて関われます。21世紀職業財団の調査では、情報システム・IT関連の女性の52.3%がテレワークなどの制度を「利用しやすい」と答えており、女性全体の26.1%を上回りました。ただし残業の時間や産休・育休の実績は会社ごとに違うため、応募前に確認してください。",
+      },
+    },
+    {
+      "@type": "Question",
+      name: "社内SEは女性でも重要な仕事を任されますか？",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "会社によって差があります。21世紀職業財団の2024年の調査では、ユーザー企業のIT技術職の女性のうち43.2%が「重要な仕事は男性が担当することが多い」、56.0%が「男女関係ない」と答えました。IT企業の女性ではそれぞれ35.1%と62.2%です。面接では、システムの企画やベンダーとの交渉を担当している女性がいるかを確認してください。",
       },
     },
     {
@@ -142,7 +150,23 @@ export default function ArticlePage() {
                 仕事内容・年収の目安・未経験からの目指し方
               </span>
             </h1>
-            <p className="mt-4 text-text-light">最終更新: 2026年10月19日</p>
+            <p className="mt-4 text-text-light">最終更新: 2027年1月1日</p>
+          </div>
+        </div>
+      </section>
+
+      {/* 要点 */}
+      <section className="pt-8">
+        <div className="mx-auto max-w-4xl px-4">
+          <div className="rounded-xl border p-6 bg-white" style={{ borderColor: "#7c3a55" }}>
+            <h2 className="text-lg font-bold mb-3">女性が社内SEを選ぶ前に知っておきたいこと</h2>
+            <ul className="space-y-2 text-sm text-text-light leading-relaxed list-disc pl-5">
+              <li>社内SEは、自社の業務システムやインフラ、ヘルプデスクを担う職種です。取引先ではなく社内の同僚が相手になります。</li>
+              <li>情報システム・IT関連の女性の52.3%が、テレワークなどの制度を「利用しやすい」と答えています。女性全体では26.1%です。</li>
+              <li>一方、ユーザー企業のIT技術職の女性は43.2%が「重要な仕事は男性が担当することが多い」と答えました。IT企業の35.1%より高い割合です。</li>
+              <li>未経験の場合は、ヘルプデスクや運用の仕事で1〜2年の経験を積んでから移る道が現実的です。</li>
+            </ul>
+            <p className="mt-3 text-sm"><a href="#sec-survey" className="underline" style={{ color: "#7c3a55" }}>調査の内容と出典を見る</a></p>
           </div>
         </div>
       </section>
@@ -155,14 +179,15 @@ export default function ArticlePage() {
             <ol className="space-y-2 text-sm">
               <li><a href="#sec1" className="hover:underline" style={{ color: "#7c3a55" }}>1. 社内SEとは（仕事内容）</a></li>
               <li><a href="#sec2" className="hover:underline" style={{ color: "#7c3a55" }}>2. 社内SEが女性に人気の理由</a></li>
-              <li><a href="#sec3" className="hover:underline" style={{ color: "#7c3a55" }}>3. 必要なスキルと資格</a></li>
-              <li><a href="#sec4" className="hover:underline" style={{ color: "#7c3a55" }}>4. 社内SEの年収相場（年代別）</a></li>
-              <li><a href="#sec5" className="hover:underline" style={{ color: "#7c3a55" }}>5. 求人動向と将来性</a></li>
-              <li><a href="#sec6" className="hover:underline" style={{ color: "#7c3a55" }}>6. 未経験から目指すロードマップ</a></li>
-              <li><a href="#sec7" className="hover:underline" style={{ color: "#7c3a55" }}>7. 社内SEのキャリアパス</a></li>
-              <li><a href="#sec8" className="hover:underline" style={{ color: "#7c3a55" }}>8. おすすめ転職エージェント</a></li>
-              <li><a href="#sec-women" className="hover:underline" style={{ color: "#7c3a55" }}>9. 女性が社内SEとして働くリアル</a></li>
-              <li><a href="#sec10" className="hover:underline" style={{ color: "#7c3a55" }}>10. よくある質問</a></li>
+              <li><a href="#sec-survey" className="hover:underline" style={{ color: "#7c3a55" }}>3. 調査で見る女性の社内SE：IT企業との違い</a></li>
+              <li><a href="#sec3" className="hover:underline" style={{ color: "#7c3a55" }}>4. 必要なスキルと資格</a></li>
+              <li><a href="#sec4" className="hover:underline" style={{ color: "#7c3a55" }}>5. 社内SEの年収相場（年代別）</a></li>
+              <li><a href="#sec5" className="hover:underline" style={{ color: "#7c3a55" }}>6. 求人動向と将来性</a></li>
+              <li><a href="#sec6" className="hover:underline" style={{ color: "#7c3a55" }}>7. 未経験から目指すロードマップ</a></li>
+              <li><a href="#sec7" className="hover:underline" style={{ color: "#7c3a55" }}>8. 社内SEのキャリアパス</a></li>
+              <li><a href="#sec8" className="hover:underline" style={{ color: "#7c3a55" }}>9. おすすめ転職エージェント</a></li>
+              <li><a href="#sec-women" className="hover:underline" style={{ color: "#7c3a55" }}>10. 女性が社内SEとして働くリアル</a></li>
+              <li><a href="#sec10" className="hover:underline" style={{ color: "#7c3a55" }}>11. よくある質問</a></li>
             </ol>
           </div>
         </div>
@@ -208,12 +233,12 @@ export default function ArticlePage() {
           </div>
           <div className="grid gap-6 md:grid-cols-2 mt-6">
             <div className="rounded-xl border bg-white p-6" style={{ borderColor: "#d9c7b8" }}>
-              <h3 className="text-lg font-bold mb-3" style={{ color: "#7c3a55" }}>1. 残業が少なくWLBが良好</h3>
-              <p className="text-text-light text-sm leading-relaxed">SIerのような厳しい納期やクライアント対応に振り回されにくく、月の残業が平均8時間程度に収まる職場も。ルーティン中心で計画的に働け、子育て・介護とも両立しやすいのが最大の魅力です。</p>
+              <h3 className="text-lg font-bold mb-3" style={{ color: "#7c3a55" }}>1. 社内の予定に合わせて働きやすい</h3>
+              <p className="text-text-light text-sm leading-relaxed">社外の顧客に対する納期がなく、社内の予定に合わせて作業を組みやすい職種です。残業の時間は会社の人員体制で変わるため、応募先の実績を確認してください。</p>
             </div>
             <div className="rounded-xl border bg-white p-6" style={{ borderColor: "#d9c7b8" }}>
               <h3 className="text-lg font-bold mb-3" style={{ color: "#7c3a55" }}>2. 自社に腰を据えて長く働ける</h3>
-              <p className="text-text-light text-sm leading-relaxed">客先常駐や頻繁な現場異動がなく、同じ会社・同じシステムに継続して関われます。離職率が低めで産休育休からの復帰実績がある企業も多く、キャリアを途切れさせにくい環境です。</p>
+              <p className="text-text-light text-sm leading-relaxed">客先常駐や頻繁な現場異動がなく、同じ会社・同じシステムに継続して関われます。産休・育休から復帰した人がいるかは会社ごとに違うため、面接で人数を聞いておくと判断しやすくなります。</p>
             </div>
             <div className="rounded-xl border bg-white p-6" style={{ borderColor: "#d9c7b8" }}>
               <h3 className="text-lg font-bold mb-3" style={{ color: "#7c3a55" }}>3. コミュニケーション力が活きる</h3>
@@ -229,6 +254,45 @@ export default function ArticlePage() {
               <strong style={{ color: "#7c3a55" }}>注意：</strong>人気職ゆえに「楽すぎる」というイメージが先行しがちですが、情シスの人員が少ない企業では一人に負担が集中することも。求人を選ぶ際は<strong>残業の実態・人員体制・産休育休の取得実績</strong>を必ずご確認ください。
             </p>
           </div>
+        </div>
+      </section>
+
+      <section id="sec-survey" className="py-10">
+        <div className="mx-auto max-w-4xl px-4">
+          <h2 className="text-2xl font-bold mb-6">調査で見る女性の社内SE：IT企業との違い</h2>
+          <div className="space-y-4 text-text-light leading-relaxed">
+            <p>
+              21世紀職業財団は2024年6〜8月に、IT技術職の一般社員2,821人（うち女性983人）と管理職1,179人へWEBアンケートを行いました。女性の一般社員の28.0%は、IT企業や派遣会社ではなく「ITのユーザー企業」に勤めています。ユーザー企業で働くIT技術職は、社内SEにあたる人を多く含む区分です。IT企業に勤める女性と答えを比べると、次のようになります。
+            </p>
+          </div>
+          <div className="overflow-x-auto mt-6">
+            <table className="w-full text-sm border-collapse">
+              <thead>
+                <tr style={{ backgroundColor: "#efe3d8" }}><th className="border px-4 py-3 text-left" style={{ borderColor: "#d9c7b8" }}>質問への答え</th><th className="border px-4 py-3 text-left" style={{ borderColor: "#d9c7b8" }}>ユーザー企業</th><th className="border px-4 py-3 text-left" style={{ borderColor: "#d9c7b8" }}>IT企業</th></tr>
+              </thead>
+              <tbody className="text-text-light">
+                <tr><td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}>「重要な仕事は男性が担当することが多い」と答えた女性</td><td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}>43.2%（273人）</td><td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}>35.1%（658人）</td></tr>
+                <tr><td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}>「重要な仕事の担当は男女関係ない」と答えた女性</td><td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}>56.0%（273人）</td><td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}>62.2%（658人）</td></tr>
+                <tr><td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}>40代の女性で「重要な仕事は男性が担当することが多い」と答えた人</td><td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}>60.0%（70人）</td><td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}>39.0%（123人）</td></tr>
+                <tr><td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}>20代の女性で「育成が計画的に行われている」と答えた人</td><td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}>56.6%（53人）</td><td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}>59.3%（258人）</td></tr>
+                <tr><td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}>30代の女性で「育成が計画的に行われている」と答えた人</td><td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}>43.7%（112人）</td><td className="border px-4 py-3" style={{ borderColor: "#d9c7b8" }}>41.5%（217人）</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="mt-4 text-sm text-text-light leading-relaxed">
+            カッコ内は回答者数です。「IT企業」にはIT関連のコンサルティング企業を含みます。育成の行は「そう思う」と「どちらかと言えばそう思う」の合計です。ユーザー企業の20代と40代は回答者が少ないため、目安として見てください。
+          </p>
+          <div className="space-y-4 text-text-light leading-relaxed mt-6">
+            <p>
+              育成の計画性には大きな差がありません。差が出たのは仕事の任され方で、ユーザー企業のほうが「重要な仕事は男性」と感じている女性が多くなっています。働きやすさだけで選ばず、システムの企画やベンダーとの交渉を女性が担当しているかを面接で聞いておくと、入社後の違いを減らせます。
+            </p>
+            <p>
+              柔軟な働き方については、同財団の「DE&amp;I推進状況調査2024」に職種別の結果があります。テレワークやフレックスタイムなどの「制度があり、利用しやすい」と答えた女性は、情報システム・IT関連で52.3%（155人）、女性全体で26.1%（2,148人）でした。この区分は社内SEに限らず、IT企業の社員も含みます。
+            </p>
+          </div>
+          <p className="mt-4 text-sm text-text-light">
+            出典：<a href="https://www.jiwe.or.jp/research-report/2025/" target="_blank" rel="noopener noreferrer" className="underline" style={{ color: "#7c3a55" }}>21世紀職業財団「IT技術職の働き方に関する調査研究」（2025年3月）</a>（2027年1月1日確認）
+          </p>
         </div>
       </section>
 
