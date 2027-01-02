@@ -3,14 +3,14 @@ import Link from "next/link";
 import Breadcrumb from "../../components/Breadcrumb";
 
 export const metadata: Metadata = {
-  title: "テックゴーの無料キャリア面談とは？内容・流れ・準備を解説【2026年】",
+  title: "テックゴーの無料キャリア面談とは？ITエンジニア特化の転職エージェントの面談内容・流れ・準備【2026年】",
   description:
     "テックゴー（TechGo）の無料キャリア面談を公式情報をもとに解説。面談で聞かれること、キャリア面談が無料の理由、登録（最短60秒）から内定・入社までの5ステップ、面談前の準備、女性エンジニアが面談で確認したいポイントまで紹介します。",
   keywords:
     "テックゴー 無料キャリア面談, テックゴー キャリア面談 無料, TechGo キャリア面談, テックゴー 面談 内容, テックゴー 登録",
   alternates: { canonical: "/articles/techgo-career-mendan/" },
   openGraph: { images: ["/og-default.png"],
-    title: "テックゴーの無料キャリア面談とは？内容・流れ・準備を解説【2026年】",
+    title: "テックゴーの無料キャリア面談とは？ITエンジニア特化の転職エージェントの面談内容・流れ・準備【2026年】",
     description:
       "テックゴー（TechGo）の無料キャリア面談を公式情報をもとに解説。面談で聞かれること、無料の理由、登録から内定までの5ステップ、面談前の準備まで紹介。",
     url: "https://women-engineer.com/articles/techgo-career-mendan/",
