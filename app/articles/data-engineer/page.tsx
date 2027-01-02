@@ -182,6 +182,9 @@ export default function ArticlePage() {
             <p>
               データ基盤は一般に、<strong>ETL層（データ連携）→ DWH層（データ蓄積）→ BI層（データ活用）</strong>の3層で考えます。データエンジニアはこの全体を見渡し、どこにどんな構造でデータを置き、どう流すかを設計します。地味に見えて、企業のデータ活用そのものを左右する基盤的な仕事です。
             </p>
+            <p>
+              名前の似た<strong>データベースエンジニア</strong>は、業務システムが使うデータベースそのものの設計・構築・運用（性能調整やバックアップなど）を担う職種で、データエンジニアとは担当範囲が異なります。データベースエンジニアの仕事内容と女性の働き方は<a href="/articles/sql-database/" className="underline" style={{ color: "#7c3a55" }}>女性データベースエンジニアの働き方と年収ガイド</a>にまとめています。
+            </p>
             <div className="rounded-xl border p-6 mt-6" style={{ borderColor: "#d9c7b8" }}>
               <h3 className="text-lg font-bold mb-4" style={{ color: "#7c3a55" }}>データエンジニアの主な担当領域</h3>
               <ul className="space-y-3">
